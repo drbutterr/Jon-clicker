@@ -1,0 +1,37 @@
+.weather-briefing{display:grid;grid-template-columns:1.05fr 1.4fr 1fr;gap:12px;flex:none;padding:10px 16px;border:1px solid #344b62;border-radius:11px;background:#152739b3}
+.weather-briefing>div{min-width:0;border-right:1px solid #344b62;padding-right:10px}.weather-briefing>div:last-child{border:0}
+.weather-briefing label{display:block;font-size:9px;letter-spacing:.11em;color:#9fb7ca;margin-bottom:4px}
+.weather-briefing strong{display:block;font-size:15px;font-weight:550;color:#dff4fc}.weather-briefing small{font-size:9px;color:#a8bccd;display:block;margin-top:3px}
+html .station-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+html .station-actions button{font-size:10px}.station-feed-dialog{width:min(620px,85vw);max-height:85vh;overflow:auto}
+.station-feed-dialog h2{font-size:24px;margin:0 0 10px}.station-feed-dialog p{font-size:12px;line-height:1.6;color:#b4c8d7}
+.station-feed-table{width:100%;border-collapse:collapse;font-size:12px;margin:15px 0}.station-feed-table td,.station-feed-table th{text-align:left;border-bottom:1px solid #344b62;padding:10px 8px}.station-feed-table th{font-size:10px;color:#8fdaeb;letter-spacing:.07em}.station-feed-table td:last-child{color:#a7c1d3}.station-feed-table .fresh{color:#98e0c2}.station-feed-table .stale,.station-feed-table .unavailable,.station-feed-table .unverified{color:#ffc88f}
+html .hour[role=button],html .day[role=button]{cursor:pointer;border-radius:6px;transition:background .15s}.hour[role=button]:hover,.day[role=button]:hover{background:#8bdcf014}.hour[role=button]:focus-visible,.day[role=button]:focus-visible{outline:2px solid #8bdcf0;outline-offset:-2px}
+html .station-feed-dialog button{margin-right:8px}.station-refresh-note{font-size:10px;color:#a8c7d9}
+/* Make room for the briefing without squeezing the county alert panel. */
+html aside .weather-wind{display:none}
+html .current>.weather-wind{display:none}
+html aside .temperature{height:78px}
+html aside .temperature strong{font-size:70px}
+html aside .metrics{gap:8px;margin-bottom:11px}
+html aside .metrics b{font-size:17px}
+html aside .metrics label{font-size:9px;margin-bottom:3px}
+html aside .current h2{font-size:18px;margin-top:4px;margin-bottom:4px}
+html aside #station{margin-bottom:12px}
+html aside .section-label{padding-top:10px;padding-bottom:10px}
+html aside .rain-nowcast{margin-bottom:10px;padding-top:9px}
+html aside .rain-source{font-size:8px;margin-top:5px}
+html aside .skydata{padding-top:4px;padding-bottom:8px}
+html aside .skydata b{font-size:11px}
+html main:not(:has(.radar-panel)) .current-hero{padding-top:10px;padding-bottom:8px}
+html main:not(:has(.radar-panel)) .current-hero #temperature{font-size:66px}
+html main:not(:has(.radar-panel)) .metrics{padding-top:8px;padding-bottom:8px;gap:7px}
+html .station-feed-dialog{background:#132334;color:#edf4fa;border-color:#547a93}
+html .station-planner{width:min(820px,88vw)}
+.planner-highlights{display:grid;gap:10px;margin:15px 0}
+.planner-highlights section{padding:12px 14px;border:1px solid #39536a;border-radius:9px;background:#1c34464a}
+.planner-highlights label{display:block;font-size:9px;letter-spacing:.1em;color:#9ccbdc;margin-bottom:6px}
+.planner-highlights strong{display:block;font-size:17px;font-weight:550}.planner-highlights small{display:block;color:#a7bece;font-size:10px;margin-top:5px}
+.planner-alert{border-left:3px solid #efbd7a;padding:9px 12px;background:#efbd7a0d;color:#f5d5a9;font-size:12px;line-height:1.6}.planner-clear{border-color:#88ccbf;color:#b1e3d5}
+.planner-hours{max-height:210px;overflow:auto;scrollbar-width:thin}.planner-hours table{margin:0}.planner-hours th{position:sticky;top:0;background:#132334}.station-planner h3{font-size:14px;color:#9fdfed}
+@media(max-width:1450px){.weather-briefing strong{font-size:12px}.weather-briefing{gap:8px;padding:9px 12px}}

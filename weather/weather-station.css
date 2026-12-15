@@ -1,0 +1,156 @@
+/* Ohio Valley / Weather Station — December 2026. Shared by both displays. */
+html:root{--accent:#78d9ef;--muted:#9baebf;--border:#304356;--panel:#111f2d;--bg:#070d16;color-scheme:dark}
+html body{color:#edf3fa;background:radial-gradient(ellipse at 78% -15%,#254a68 0,transparent 55%),linear-gradient(150deg,#101c2b,#070d16 75%)!important;font-family:'Segoe UI',sans-serif}
+html body:after{content:''!important;position:fixed!important;inset:0!important;width:auto!important;height:auto!important;border:0!important;border-radius:0!important;background:linear-gradient(90deg,#07101bba,transparent 27%),repeating-linear-gradient(0deg,transparent 0 79px,#b7def205 80px),repeating-linear-gradient(90deg,transparent 0 79px,#b7def205 80px)!important;pointer-events:none;z-index:1}
+html #dashboard{padding:var(--weather-top,22px) 26px var(--taskbar-space,var(--bottom,72px)) var(--desktop-left,var(--left,330px));gap:16px}
+html header{height:112px;min-height:112px;flex-wrap:nowrap;gap:20px;border-bottom:1px solid #65809a45;padding-bottom:18px}
+html header .brand{font-family:inherit!important;display:block;min-width:0}
+html header .brand:before,html .eyebrow:after,html .brandmark{display:none!important}
+html .eyebrow{font:700 10px/1.4 'Segoe UI',sans-serif;letter-spacing:.25em;color:#78d9ef;margin:0 0 9px}
+html header h1,html .brand h1{font:600 41px/1.05 'Segoe UI',sans-serif!important;letter-spacing:-1.8px!important;color:#f0f5fc!important;text-transform:none!important;text-shadow:none!important;background:none!important;-webkit-text-fill-color:initial!important;filter:none!important;margin:0}
+html h1 span{font:400 16px/1.2 'Segoe UI',sans-serif;color:#a5b8ca;margin-left:14px;letter-spacing:0}
+html .subtitle{font-size:10px;letter-spacing:.16em;color:#8ba4bd;margin:9px 0 0}
+html .headright{min-width:240px;text-align:right;display:flex;flex-direction:column;align-items:flex-end}
+html #clock{font:300 43px/1.1 'Segoe UI',sans-serif;letter-spacing:-1px;font-variant-numeric:tabular-nums}
+html #date{font-size:12px;color:#a5b8ca;margin-top:6px}
+html .holiday-tools,html .controls{margin-left:auto;max-width:33%;order:initial;width:auto}
+html #christmasCountdown{color:#d0cbb9;font-size:11px;letter-spacing:.02em}
+html .panel,html[data-wallpaper-theme] .panel{background:linear-gradient(130deg,#16283aeF,#101b29f5)!important;border:1px solid #344b62!important;border-radius:16px!important;box-shadow:0 12px 32px #0003,inset 0 1px #ffffff06!important;min-width:0;min-height:0}
+html .section-label,html .panelhead{font-size:11px;font-weight:700;letter-spacing:.12em;color:#83d9ee;padding:13px 16px;border-bottom:1px solid #314559;background:#a8d8ff03;flex:none}
+html .section-label span,html .panelhead small{font-size:9px;color:#9db0c4;letter-spacing:.04em}
+html button,html select{background:#1a2d40;color:#b9e8f5;border:1px solid #466079;border-radius:7px;font:500 11px/1.4 'Segoe UI',sans-serif;padding:5px 10px}
+html button:hover{background:#29465e;border-color:#84d9ee}
+html button:focus-visible,html a:focus-visible{outline:2px solid #f6cf82;outline-offset:3px}
+html .panel label{font-size:10px;color:#9bafc3;letter-spacing:.07em}
+html .metrics b{font-size:18px;color:#eff6fc;font-weight:500}
+html .notice{color:#afc0cf;font-size:12px;line-height:1.6}
+html .clear-status{background:#81d9e90a;border:1px solid #4a788a;border-radius:10px;padding:16px}
+html .clear-status strong{color:#9be4ed;font-size:16px}
+html .clear-status p{color:#b4c6d3;font-size:12px;line-height:1.6}
+html .alert-card{border-radius:9px}
+html .alert-card.warning{border-left:4px solid #ff778a;background:#64263866}
+html .weather-warning-banner{font-size:14px;padding:10px 16px}
+html footer{font-size:9px;color:#8fa7bd;gap:12px;flex-wrap:wrap}
+html #health{color:#9bd9d9}
+html .weather-atmosphere{opacity:.45}
+html #snow{opacity:.3}
+html .weather-wind{font-size:12px;color:#9cdeed;margin:0 16px 10px}
+html .rain-nowcast{border-color:#344b62;margin:0 16px 14px;padding-top:12px}
+html .rain-timing span{font-size:9px;letter-spacing:.1em;color:#a6b8c8}
+html .rain-timing strong{font-size:14px;color:#ddecf6}
+html .rain-source{font-size:9px;line-height:1.5;color:#8fa7bd}
+html .weather-map-note{color:#9eb4c8;border-color:#344b62;font-size:9px;padding:7px 14px}
+/* Radar display: large map, readable forecasts, a single conditions rail. */
+html main:has(.radar-panel){grid-template-columns:minmax(0,1fr) 345px;grid-template-rows:minmax(280px,1fr) 128px 194px;gap:14px;overflow:visible}
+html main:has(.radar-panel)>aside{grid-column:2;grid-row:1/4;gap:14px;min-height:0}
+html .radar-panel,html .hourly-panel,html .forecast-panel{grid-column:1}
+html .radar-panel{grid-row:1}
+html .panelhead small{display:inline;margin-left:10px}
+html #map{min-height:120px;background:#0c1725}
+html .radar-basemap{filter:brightness(.85) contrast(1.06)}
+html .radar-bottom{padding:8px 14px;font-size:11px;flex-wrap:wrap}
+html .radar-tools{padding:7px 14px;border-color:#344b62}
+html .radar-tools button{font-size:10px}
+html .temperature{height:110px;padding:8px 18px;gap:13px}
+html .temperature strong{font-size:88px;font-weight:250;letter-spacing:-5px}
+html .temperature>span{font-size:38px;width:55px}
+html .temperature sup{font-size:22px;margin-top:10px}
+html .current h2{font-size:20px;margin:5px 17px}
+html #station{font-size:11px;margin:6px 17px 17px}
+html aside .metrics{gap:16px;margin:0 17px 18px}
+html aside .metrics b{font-size:19px}
+html .skydata{padding:10px 16px 15px;gap:8px;grid-template-columns:repeat(3,1fr)}
+html .skydata b{font-size:12px}
+html .skydata label{font-size:9px}
+html .hourly{padding:9px 8px 5px;grid-template-columns:repeat(12,minmax(0,1fr))}
+html .hour .time{font-size:10px}
+html .hour .symbol{font-size:19px;line-height:1.6}
+html .hour strong{font-size:18px}
+html .hour .rain{font-size:10px;color:#85d2f1}
+html .daily{padding:10px 6px;height:calc(100% - 42px)}
+html .day .dayname{font-size:12px}
+html .day .symbol{font-size:25px;margin:7px 0}
+html .day .temps{font-size:19px}
+html .day .temps span{font-size:14px}
+html .day .desc{font-size:10px;margin:7px 0;line-height:1.4}
+html .day .rain{font-size:10px;color:#85d2f1}
+html .radar-expanded{inset:18px 24px var(--taskbar-space,72px) var(--desktop-left,330px)}
+/* Companion: weather first, school retained as supporting information. */
+html main:not(:has(.radar-panel)){grid-template-columns:1.12fr .95fr 1.03fr;grid-template-rows:minmax(0,1.17fr) minmax(0,1fr);grid-template-areas:'current school outlook' 'trend calendar alerts';gap:14px;overflow:visible;direction:ltr!important;padding:0}
+html main:not(:has(.radar-panel))>.current{grid-area:current}
+html .school-panel{grid-area:school}
+html .outlook{grid-area:outlook}
+html .trend{grid-area:trend}
+html .calendar-panel{grid-area:calendar}
+html main:not(:has(.radar-panel))>.alerts{grid-area:alerts}
+html .current-hero{flex-wrap:nowrap;justify-content:flex-start;padding:20px 18px 15px;gap:18px}
+html .current-hero #temperature{font-size:85px;letter-spacing:-5px;font-weight:250}
+html .current-hero #conditionIcon{font-size:35px;margin-right:9px}
+html .current-hero h2{font-size:19px;margin:0 0 8px}
+html .current-hero p,html .current-hero small{font-size:10px}
+html main:not(:has(.radar-panel)) .metrics{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 7px;padding:14px 18px;align-content:space-between;flex:1}
+html main:not(:has(.radar-panel)) .metrics b{font-size:15px}
+html main:not(:has(.radar-panel)) .metrics label{font-size:9px}
+html .inline-note{font-size:9px;line-height:1.4;margin:4px 0 9px;padding:0 18px}
+html .school-top{padding:14px 17px 0}
+html .school-top p{font-size:12px}
+html .guess{padding:17px 18px 6px;gap:10px}
+html .guess h2{font-size:20px}
+html .guess p{font-size:11px;line-height:1.4}
+html .guess strong{font-size:56px;color:#e7d59f}
+html .school-disclaimer{color:#e7d59f;font-size:11px;margin:8px 0;padding:0 18px}
+html .reason{font-size:12px;line-height:1.6;padding:0 18px}
+html .school-method{font-size:10px;line-height:1.6;padding:0 18px}
+html #schoolStatus{font-size:11px;padding:10px 18px;line-height:1.6}
+html .source-row{padding:10px 16px;gap:7px;border-color:#344b62;font-size:10px}
+html .source-row small{font-size:9px}
+html a{color:#8ddbec}
+html .morning{padding:14px 10px;gap:5px}
+html .morning .icon{font-size:25px}
+html .morning b{font-size:21px}
+html .morning small{font-size:9px}
+html .rain-nowcast-full{margin:8px 16px 10px}
+html .rain-graph{height:65px}
+html .rain-graph-title{font-size:9px;margin-top:12px}
+html .second-label{padding:10px 16px;font-size:10px}
+html .narrative{padding:0 16px}
+html .narrative article{padding:10px 0}
+html .narrative h3{color:#9dddeb;font-size:13px}
+html .narrative p{font-size:11px;line-height:1.6}
+html #calendar{padding:7px 16px}
+html #calendar li{grid-template-columns:105px 1fr;font-size:11px;padding:10px 8px;line-height:1.5;border-radius:0 7px 7px 0}
+html .trend #chart{min-height:100px;padding:16px 10px 8px}
+html .trend #chart svg{max-height:190px}
+html .daylight{padding:14px 16px;grid-template-columns:repeat(2,1fr);gap:14px;border-color:#344b62}
+html .daylight b{font-size:14px}
+html #alertList{padding:10px 16px}
+html .update{font-size:9px;padding:10px 16px;border-color:#344b62}
+/* Keep legacy seasonal colors from competing with the new station palette. */
+html[data-theme] .section-label,html[data-theme] .panelhead{background:#a8d8ff03;color:#83d9ee;border-bottom-color:#314559}
+html[data-theme] .section-label span,html[data-theme] .panelhead small,html[data-theme] .panelhead .status{color:#9db0c4}
+html[data-theme] button{background:#1a2d40;color:#b9e8f5;border-color:#466079}
+html[data-theme] .metrics label,html[data-theme] .skydata label{color:#9bafc3}
+html[data-theme] .metrics b,html[data-theme] .skydata b,html[data-theme] .temperature strong{color:#eff6fc}
+html[data-theme] .clear-status{background:#81d9e90a;border-color:#4a788a}
+html[data-theme] .clear-status p{color:#b4c6d3}
+html[data-theme] .radar-bottom{background:transparent}
+html[data-theme] header:after{display:none}
+html main:has(.radar-panel){grid-template-rows:minmax(260px,1fr) 145px 210px}
+html .temperature{height:95px}
+html aside .metrics{gap:12px;margin-bottom:14px}
+html .hour .symbol{line-height:1.35}
+html .day .symbol{margin:4px 0}
+html .skydata{padding-top:7px;padding-bottom:10px}
+html main:not(:has(.radar-panel)){grid-template-rows:minmax(0,1.2fr) minmax(0,.55fr) minmax(0,.45fr);grid-template-areas:'current school outlook' 'trend calendar outlook' 'trend alerts outlook'}
+html .current-hero{padding:14px 18px 10px}
+html .current-hero #temperature{font-size:76px}
+html main:not(:has(.radar-panel)) .metrics{gap:9px 7px;padding:11px 18px}
+html .outlook .narrative{min-height:100px;flex:1}
+html .outlook .morning{padding-top:22px;padding-bottom:22px}
+html .outlook .rain-graph{height:90px}
+html main:not(:has(.radar-panel)) .alerts .clear-status{margin:0;padding:9px 12px}
+html main:not(:has(.radar-panel)) .alerts .clear-status p{margin:5px 0 0;font-size:10px}
+html main:not(:has(.radar-panel)) .alerts .clear-status strong{font-size:13px}
+html .alerts .section-label{padding-top:10px;padding-bottom:10px}
+@media(max-height:850px){html header{height:85px;min-height:85px}html main:has(.radar-panel){grid-template-rows:minmax(200px,1fr) 115px 165px}html .temperature{height:75px}html .temperature strong{font-size:65px}html aside .metrics{gap:9px}html .current-hero #temperature{font-size:62px}html .current-hero{padding:12px}html .rain-graph{height:45px}}
+@media(max-width:1450px){html #dashboard{padding-left:min(var(--desktop-left,var(--left,330px)),17vw)}html main:has(.radar-panel){grid-template-columns:minmax(0,1fr) 290px}html header h1{font-size:34px!important}html main:not(:has(.radar-panel)){grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,420px);grid-template-areas:'current outlook' 'trend school' 'calendar alerts';overflow:auto}html .current-hero{flex-wrap:wrap}html .panelhead small{display:none}}

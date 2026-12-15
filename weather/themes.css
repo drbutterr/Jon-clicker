@@ -1,0 +1,52 @@
+/* Optional millennium-era chrome skin. Weather and warning colors remain semantic. */
+html[data-theme="y2k"]{--accent:#80f4ff;--bg:#070b2b;--muted:#aabbe1;--border:#7491de}
+html[data-theme="y2k"] body{font-family:Tahoma,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 85% 4%,#4456dc66,transparent 48%),radial-gradient(ellipse at 44% 92%,#b534bd33,transparent 45%),linear-gradient(125deg,#06091c,#0b163c 65%,#121136)}
+html[data-theme="y2k"] body::before{content:"";position:fixed;inset:0;pointer-events:none;background-image:linear-gradient(#8cacff06 1px,transparent 1px),linear-gradient(90deg,#8cacff06 1px,transparent 1px);background-size:32px 32px}
+html[data-theme="y2k"] #dashboard{position:relative}
+html[data-theme="y2k"] .brandmark{color:#d7f7ff;transform:rotate(-22deg) scaleX(1.25);text-shadow:0 0 4px #fff,4px 3px 0 #3b64de,-3px -2px 0 #f08dff,0 0 25px #62bcff80}
+html[data-theme="y2k"] .eyebrow{font-family:"Courier New",monospace;color:#f8a8ed;letter-spacing:.17em;text-shadow:0 0 10px #fd8cff66}
+html[data-theme="y2k"] h1{font-family:"Arial Black",Arial,sans-serif;font-style:italic;font-weight:900;letter-spacing:-.065em;color:#d8e7ff;background:linear-gradient(#fff 10%,#c6e5ff 42%,#6279bc 49%,#f0f6ff 54%,#9bafe1 84%,#fff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(2px 2px 0 #273e7a)}
+html[data-theme="y2k"] h1 span{font-family:Tahoma,sans-serif;font-style:normal;letter-spacing:.05em;-webkit-text-fill-color:#f3a4e1}
+html[data-theme="y2k"] #clock{font-family:"Courier New",monospace;font-style:italic;font-weight:bold;color:#c5f9ff;text-shadow:2px 2px 0 #495ec7,0 0 18px #4edfff66}
+html[data-theme="y2k"] #date{color:#bbc9f1;font-family:"Courier New",monospace}
+html[data-theme="y2k"] .panel{border:2px solid #849ed5;border-radius:15px 15px 6px 6px;background:linear-gradient(145deg,#14284d,#111830 70%);box-shadow:inset 1px 1px 0 #dceaff77,inset -1px -1px 0 #020825,3px 4px 0 #02051b99,0 0 15px #4267ff18}
+html[data-theme="y2k"] .section-label,html[data-theme="y2k"] .panelhead{color:#10244e;background:linear-gradient(#fafcff 0%,#c6d7ef 39%,#9baed2 48%,#e4edfc 53%,#b9c9e8 100%);border-bottom:1px solid #526ba5;text-shadow:0 1px 0 #fff9;font-family:Tahoma,sans-serif;font-weight:800;letter-spacing:.09em}
+html[data-theme="y2k"] .section-label{padding-top:1.15vh;padding-bottom:1.15vh;margin-bottom:.6vh}
+html[data-theme="y2k"] .section-label span,html[data-theme="y2k"] .panelhead small,html[data-theme="y2k"] .panelhead .status{color:#334f79;text-shadow:none}
+html[data-theme="y2k"] .dot{background:#0049c7;box-shadow:0 0 0 2px #fff9}
+html[data-theme="y2k"] .temperature strong{font-family:"Arial Black",Arial,sans-serif;font-style:italic;color:#e4f6ff;text-shadow:3px 3px 0 #3659a0}
+html[data-theme="y2k"] .temperature>span{color:#9af6ff;text-shadow:0 0 13px #7cecff80}
+html[data-theme="y2k"] .metrics label,html[data-theme="y2k"] .skydata label{color:#aebfe4;font-family:"Courier New",monospace}
+html[data-theme="y2k"] .metrics b,html[data-theme="y2k"] .skydata b{color:#e6edff}
+html[data-theme="y2k"] .hour,html[data-theme="y2k"] .day{border-right-color:#7895de33}
+html[data-theme="y2k"] .hour strong,html[data-theme="y2k"] .day .temps{color:#f1d4ff;font-family:Tahoma,sans-serif}
+html[data-theme="y2k"] .hour .time,html[data-theme="y2k"] .day .dayname{color:#d3e0ff}
+html[data-theme="y2k"] .hour .rain,html[data-theme="y2k"] .day .rain{color:#87edff}
+html[data-theme="y2k"] .day .desc,html[data-theme="y2k"] #station{color:#b4c6e9}
+html[data-theme="y2k"] button,html[data-theme="y2k"] .leaflet-control-zoom a{color:#102e6f!important;background:linear-gradient(#f7fbff,#b4c9e9 48%,#e6f0ff 52%,#91afe2)!important;border-color:#7c9edc!important;box-shadow:inset 1px 1px 0 #fff;font-weight:bold}
+html[data-theme="y2k"] button:hover{filter:brightness(1.12)}
+html[data-theme="y2k"] #timeline{accent-color:#fa96ea}
+html[data-theme="y2k"] .radar-bottom{background:#0c1730}
+html[data-theme="y2k"] .clear-status{background:linear-gradient(135deg,#143c4b,#172d46);border-color:#77d7df;box-shadow:inset 0 0 15px #55d8e911}
+html[data-theme="y2k"] .clear-status strong{color:#98f4dc}
+html[data-theme="y2k"] .clear-status p{color:#bedee5}
+html[data-theme="y2k"] .update{border-color:#7895de55;color:#acbfdd}
+html[data-theme="y2k"] footer{color:#a5b8de;font-family:"Courier New",monospace}
+html[data-theme="y2k"] dialog{background:linear-gradient(135deg,#1b2b51,#12182f);border:2px solid #9eb8ef;box-shadow:0 0 40px #717aff44}
+.holiday-tools{text-align:center;flex:0 1 34%;min-width:0}.holiday-tools button{font-size:max(10px,calc(.62 * var(--unit)));padding:4px 10px}#christmasCountdown{font-size:max(11px,calc(.85 * var(--unit)));margin-top:6px;font-variant-numeric:tabular-nums;color:#f5db9f;white-space:nowrap}.temp-controls{padding:0 1.1vw}.temp-controls button{font-size:max(10px,calc(.62 * var(--unit)));padding:3px 8px}button:focus-visible{outline:2px solid #f4d38b;outline-offset:3px}[hidden]{display:none!important}
+html[data-theme="christmas"]{--accent:#f2d695;--bg:#081914;--muted:#aac1b5;--border:#375c49;--panel:#102b22}
+html[data-theme="christmas"] body{background:radial-gradient(ellipse at 80% 0,#8e2c3233,transparent 55%),radial-gradient(ellipse at 20% 100%,#365d3f44,transparent 60%),#081914}
+html[data-theme="christmas"] #dashboard{position:relative}
+html[data-theme="christmas"] header{position:relative;border-bottom:1px solid #a8794355;padding-bottom:10px}
+html[data-theme="christmas"] header::after{content:"";position:absolute;bottom:0;left:0;right:0;height:8px;background:radial-gradient(circle at 6px 4px,#f4d487 0 2px,transparent 3px),radial-gradient(circle at 26px 4px,#df6a70 0 2px,transparent 3px),radial-gradient(circle at 46px 4px,#84bd8d 0 2px,transparent 3px);background-size:60px 8px;pointer-events:none}
+html[data-theme="christmas"] .brandmark{color:#ebcd8d;font-size:calc(3.7 * var(--unit))}html[data-theme="christmas"] .brandmark::after{content:"❄";font-size:calc(1.4 * var(--unit));color:#f4e9d1;margin-left:4px}
+html[data-theme="christmas"] h1{color:#fff4dd;text-shadow:0 2px 15px #e7c78e22}
+html[data-theme="christmas"] .panel{background:linear-gradient(135deg,#15362b,#0e241d);border-color:#49654a;box-shadow:0 5px 25px #0003,inset 0 1px 0 #f4d48e18}
+html[data-theme="christmas"] .section-label,html[data-theme="christmas"] .panelhead{background:linear-gradient(100deg,#58272d,#402125);color:#f9dfaa;border-bottom:1px solid #b4855355}
+html[data-theme="christmas"] .section-label span,html[data-theme="christmas"] .panelhead small,html[data-theme="christmas"] .panelhead .status{color:#d8bcab}
+html[data-theme="christmas"] .temperature strong{color:#fff3db}html[data-theme="christmas"] button{background:#652e33;color:#ffe4a7;border-color:#bc8a54}html[data-theme="christmas"] button[aria-pressed="true"]{background:#b87f43;color:#101d16}
+html[data-theme="christmas"] .metrics label,html[data-theme="christmas"] .skydata label{color:#a9c1ae}html[data-theme="christmas"] .metrics b,html[data-theme="christmas"] .skydata b{color:#f4e8d0}
+html[data-theme="christmas"] .radar-bottom{background:#0b211a}html[data-theme="christmas"] .clear-status{background:#173d2d;border-color:#548460}html[data-theme="christmas"] .clear-status p{color:#c0d0bf}html[data-theme="christmas"] footer{color:#9eb3a7}
+@media(max-width:1450px){.holiday-tools{flex-basis:31%}#christmasCountdown{font-size:10px}.brandmark{display:none}.holiday-tools button{padding:3px 6px}header .brand{gap:0}}
+
+.section-label>#hourlyModeLabel,.section-label>#dailyModeLabel{font-size:inherit;color:inherit;text-align:left;letter-spacing:inherit}
