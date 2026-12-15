@@ -61,7 +61,7 @@ try{
  await page.goto(base+'#jon');await page.waitForSelector('#classic-shops');
  assert.equal(await page.locator('.classic-shop-list').count(),3);assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('jonClickerBackupBeforeClassic')).points),5000);
  await page.getByRole('button',{name:'Buy Mini Jon Clone',exact:true}).click();await page.getByRole('button',{name:'Buy Kyle’s Questionable Boost',exact:true}).click();assert.ok(Number(await page.locator('#souls').innerText())<50);
- await page.locator('#jon-rain').click();assert.ok(await page.locator('.classic-rain').count()>0);await page.locator('a[data-nav="library"]').click();assert.equal(await page.locator('.classic-rain').count(),0);
+ await page.locator('#jon-rain').click();assert.ok(await page.locator('.classic-rain').count()>0);await page.locator('a[data-nav="library"]').click();await page.waitForFunction(()=>document.querySelectorAll(".classic-rain").length===0);assert.equal(await page.locator('.classic-rain').count(),0);
  await page.locator('a[data-nav="jon"]').click();await page.setViewportSize({width:390,height:844});assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);await page.screenshot({path:'qa-output/classic-mobile.png',fullPage:true});
  results.push({game:'Deluxe layout, save backup, all shops, rain cleanup, mobile',passed:true});await page.close();
 }finally{await browser.close();await writeFile('qa-output/hosted-results.json',JSON.stringify(results,null,2))}
