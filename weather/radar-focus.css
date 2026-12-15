@@ -1,0 +1,22 @@
+/* Main-screen forecasts and sidebar; no top summary bars. */
+html.radar-focus .weather-briefing,html.radar-focus .commute-strip{display:none!important}
+html.radar-focus main:has(.radar-panel){grid-template-columns:minmax(0,1fr) 310px;grid-template-rows:minmax(280px,1fr) 120px 180px;overflow:visible;padding-right:0}
+html.radar-focus main>aside{grid-row:1/4;overflow:auto;scrollbar-width:thin;scrollbar-color:#55758a transparent;padding-right:2px;gap:14px}
+html.radar-focus main>aside>.panel{flex-shrink:0}
+html.radar-focus main>aside>.alerts{flex:1 0 155px}
+html.radar-focus #dashboard>header{height:88px;min-height:88px;padding-bottom:12px}
+html.radar-focus .radar-panel>*:not(#map){flex-shrink:0}
+html.radar-focus #map{min-height:180px}
+html.radar-focus .radar-tools>div{flex-wrap:wrap;gap:6px}
+html.radar-focus .radar-tools button{font-size:11px;padding:5px 9px}
+html.radar-focus #map:not(.show-map-labels) .town-label,html.radar-focus #map:not(.show-map-labels) .county-label{display:none}
+html.radar-focus .commute-map-label{font-size:11px!important}
+html.radar-focus .leaflet-interactive{cursor:help}
+html.radar-focus main>aside>.current .temperature{height:90px}
+html.radar-focus main>aside>.current h2{margin:6px 18px 10px;font-size:16px;line-height:1.4}
+html.radar-focus main>aside>.current .metrics{margin:0 18px 16px;gap:13px 18px}
+html.radar-focus main>aside #station{margin:8px 18px 18px;line-height:1.5;font-size:11px}
+html.radar-focus main>aside .clear-status{padding:14px 12px}
+html.radar-focus main>aside .alerts .section-label{padding-top:12px;padding-bottom:12px}
+@media(max-height:950px){html.radar-focus #dashboard{gap:12px}html.radar-focus #dashboard>header{height:74px;min-height:74px}html.radar-focus main:has(.radar-panel){grid-template-rows:minmax(285px,1fr) 110px 165px;overflow:auto;scrollbar-width:thin}html.radar-focus .section-label{padding-top:9px;padding-bottom:9px}}
+@media(max-width:1450px){html.radar-focus main:has(.radar-panel){grid-template-columns:minmax(0,1fr) 275px}html.radar-focus .radar-tools button{font-size:10px;padding:4px 7px}}

@@ -1,0 +1,48 @@
+name: Validate and deploy arcade
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node --test tests/core.test.mjs tests/static.test.mjs
+      - run: node --check app.js && node --check games.js && node --check core.js && node --check wallpaper.js
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/configure-pages@v5
+      - name: Stage browser files
+        run: |
+          mkdir _site
+          cp index.html app.js core.js games.js styles.css wallpaper.html wallpaper.js .nojekyll _site/
+          cp jon.jpg jon2.jpg IMG_0197.jpg IMG_0228-removebg-preview.png _site/
+          cp -r assets weather _site/
+          rm _site/assets/generate.mjs
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

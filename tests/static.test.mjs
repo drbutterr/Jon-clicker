@@ -1,0 +1,8 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile,readdir,stat} from 'node:fs/promises';
+import {resolve,dirname} from 'node:path';
+const root=resolve('.');
+test('HTML and SVG reference existing local assets',async()=>{const paths=['index.html','wallpaper.html','weather/index.html',...(await readdir('assets')).filter(p=>p.endsWith('.svg')).map(p=>'assets/'+p)];for(const path of paths){const source=await readFile(path,'utf8');for(const match of source.matchAll(/(?:src|href)="([^"]+)"/g)){const url=match[1];if(/^(?:https?:|#|about:|data:)/.test(url))continue;const asset=resolve(dirname(resolve(root,path)),url.split('?')[0]);assert.ok((await stat(asset)).isFile(),`${path}: ${url}`)}}});
+test('all nine game covers exist and preserve original character assets',async()=>{for(const id of ['jon','drive','krillion','happy','getaway','snake','2048','breakout','memory'])assert.ok((await stat('assets/'+id+'.svg')).size>100);for(const path of ['jon.jpg','jon2.jpg','IMG_0197.jpg','IMG_0228-removebg-preview.png'])assert.ok((await stat(path)).size>100)});
+test('web wallpaper uses public references and retains attribution and licenses',async()=>{for(const file of (await readdir('weather')).filter(x=>/\.(js|html|json)$/.test(x))){const source=await readFile('weather/'+file,'utf8');assert.equal(/Address point for|You are here/.test(source),false,file)}const app=await readFile('weather/app.js','utf8');assert.ok(app.includes('Belmont town center'));assert.ok(app.includes('Iowa Environmental Mesonet'));assert.ok((await stat('weather/vendor/LICENSE.txt')).isFile());assert.ok((await stat('weather/vendor/SunCalc-LICENSE.txt')).isFile())});

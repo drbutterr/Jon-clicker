@@ -1,0 +1,8 @@
+node_modules/
+qa-output/
+tests/*.png
+tests/*results.json
+.DS_Store
+_site/
+.env
+.env.*

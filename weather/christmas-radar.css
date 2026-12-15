@@ -1,0 +1,53 @@
+/* Christmas styling wins only when the existing seasonal theme is enabled. */
+html[data-theme=christmas]{--accent:#f2d695;--bg:#081914;--muted:#aac1b5;--border:#49654a;--panel:#102b22}
+html[data-theme=christmas] body{background:radial-gradient(ellipse at 80% 0,#8e2c3233,transparent 55%),radial-gradient(ellipse at 20% 100%,#365d3f44,transparent 60%),#081914!important;color:#f4eee0}
+html[data-theme=christmas] body:after{background:linear-gradient(90deg,#06160fba,transparent 27%),repeating-linear-gradient(0deg,transparent 0 79px,#e8cf8a04 80px),repeating-linear-gradient(90deg,transparent 0 79px,#e8cf8a04 80px)!important}
+html[data-theme=christmas] .panel{background:linear-gradient(135deg,#15362b,#0e241d)!important;border-color:#49654a!important;box-shadow:0 5px 25px #0003,inset 0 1px #f4d48e18!important}
+html[data-theme=christmas] .section-label,html[data-theme=christmas] .panelhead{background:linear-gradient(100deg,#58272d,#402125);color:#f9dfaa;border-bottom-color:#b4855355}
+html[data-theme=christmas] .section-label span,html[data-theme=christmas] .panelhead small,html[data-theme=christmas] .panelhead .status{color:#d8bcab}
+html[data-theme=christmas] header{border-bottom-color:#a8794355}
+html[data-theme=christmas] header:after{display:block;height:8px}
+html[data-theme=christmas] .eyebrow,html[data-theme=christmas] #christmasCountdown{color:#f5db9f}
+html[data-theme=christmas] .brand h1{color:#fff4dd!important}
+html[data-theme=christmas] h1 span,html[data-theme=christmas] #date,html[data-theme=christmas] .subtitle{color:#bbccbe}
+html[data-theme=christmas] button,html[data-theme=christmas] select{background:#652e33;color:#ffe4a7;border-color:#bc8a54}
+html[data-theme=christmas] button:hover{background:#7c3940;border-color:#e2bd79}
+html[data-theme=christmas] button[aria-pressed=true]{background:#b87f43;color:#101d16}
+html[data-theme=christmas] .metrics label,html[data-theme=christmas] .skydata label,html[data-theme=christmas] .panel label{color:#a9c1ae}
+html[data-theme=christmas] .metrics b,html[data-theme=christmas] .skydata b,html[data-theme=christmas] .temperature strong,html[data-theme=christmas] #temperature{color:#fff3db}
+html[data-theme=christmas] .clear-status{background:#173d2d;border-color:#548460}
+html[data-theme=christmas] .clear-status strong{color:#b5e5bb}
+html[data-theme=christmas] .clear-status p{color:#c0d0bf}
+html[data-theme=christmas] .radar-bottom{background:#0b211a}
+html[data-theme=christmas] .radar-tools,html[data-theme=christmas] .weather-map-note,html[data-theme=christmas] .source-row,html[data-theme=christmas] .update,html[data-theme=christmas] .daylight,html[data-theme=christmas] .rain-nowcast{border-color:#49654a}
+html[data-theme=christmas] .rain-timing strong,html[data-theme=christmas] .narrative h3,html[data-theme=christmas] .daylight b{color:#f3dfa9}
+html[data-theme=christmas] .rain-source,html[data-theme=christmas] .weather-map-note,html[data-theme=christmas] .inline-note,html[data-theme=christmas] .source-row small,html[data-theme=christmas] footer{color:#a9c1b1}
+html[data-theme=christmas] .weather-briefing{background:linear-gradient(110deg,#193b2ce8,#10271ee8);border-color:#65714c}
+html[data-theme=christmas] .weather-briefing>div{border-color:#65714c}
+html[data-theme=christmas] .weather-briefing label{color:#e5c88e}
+html[data-theme=christmas] .weather-briefing strong{color:#fff0cb}
+html[data-theme=christmas] .weather-briefing small{color:#b6c9b9}
+html[data-theme=christmas] dialog,html[data-theme=christmas] .station-feed-dialog{background:#112a20;color:#f4eee0;border-color:#9a8051}
+html[data-theme=christmas] dialog p,html[data-theme=christmas] .station-feed-table td:last-child,html[data-theme=christmas] .planner-highlights small{color:#bed0c0}
+html[data-theme=christmas] .planner-highlights section{background:#1f3d2a;border-color:#63734b}
+html[data-theme=christmas] .planner-highlights label,html[data-theme=christmas] .station-feed-table th,html[data-theme=christmas] .station-planner h3{color:#f1d39a}
+html[data-theme=christmas] .station-feed-table td,html[data-theme=christmas] .station-feed-table th{border-color:#49654a}
+html[data-theme=christmas] .planner-hours th{background:#112a20}
+html[data-theme=christmas] a{color:#e8d49f}
+/* Symbol colors and radar imagery stay semantic in every theme. */
+html .radar-key-dialog{width:min(860px,90vw);max-height:85vh;overflow:auto}
+.radar-key-close{float:right;position:sticky;top:0;z-index:2}
+.radar-key-dialog h2{font-size:24px;margin:0 0 10px}.radar-key-dialog h3{font-size:14px;color:var(--accent);margin:20px 0 10px}.radar-key-dialog p{font-size:12px;line-height:1.6;color:#bbced9}
+.radar-key-swatches{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin:12px 0}
+.radar-key-swatches span{display:block;text-align:center;font-size:11px;color:inherit}.radar-key-swatches i{display:block;height:18px;border:1px solid #ffffff40;border-radius:4px;margin-bottom:5px;background:var(--echo)}
+.radar-symbol-key{display:grid;grid-template-columns:66px 1fr;gap:11px 14px;align-items:center;font-size:12px;line-height:1.5}
+.radar-symbol-key strong{display:block;color:inherit}.radar-symbol-key small{display:block;font-size:11px;color:#aabfc9}
+.key-sample{height:32px;display:flex;align-items:center;justify-content:center;gap:6px}
+.key-arrow{color:#fff8ac;font:bold 30px/1 'Segoe UI',sans-serif;text-shadow:0 1px 3px #000}
+.key-ring{width:16px;height:16px;display:inline-block;border:2px solid var(--ring);border-radius:50%;background:transparent}
+.key-location{display:inline-block;width:15px;height:15px;border:3px solid #fff;border-radius:50%;background:#ff3b77}
+.key-county{width:40px;height:22px;border:2px dashed #8bf1e0;background:#74dac50a}
+.key-warning{width:25px;height:19px;border:2px solid #ff657e;background:#ff657e14}.key-advisory{width:25px;height:19px;border:2px solid #f5c567;background:#f5c56714}
+.key-town{width:6px;height:6px;border-radius:50%;background:#b3d7d6}
+html[data-theme=christmas] .radar-symbol-key small{color:#b9cdbb}
+html .legend i{background:linear-gradient(90deg,#4568a6,#43d67e,#0b840e,#ffe200,#f80000,#ffeaff,#a400f7)}

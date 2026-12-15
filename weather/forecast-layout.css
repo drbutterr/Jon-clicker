@@ -1,0 +1,24 @@
+/* Forecasts use air temperatures, with room for complete forecast cards. */
+html.radar-focus main:has(.radar-panel){grid-template-rows:minmax(280px,1fr) max-content max-content;overflow:auto;scrollbar-width:thin}
+html .hourly-panel{min-height:148px}
+html .forecast-panel{min-height:246px}
+html .hourly-panel .section-label,html .forecast-panel .section-label{flex-wrap:wrap;row-gap:4px}
+html .hourly-panel .section-label span,html .forecast-panel .section-label span{min-width:0;white-space:normal;overflow-wrap:anywhere}
+html .hourly{padding:10px 8px 12px;min-width:0}
+html .daily{height:auto;flex:1;padding:10px 6px 14px;align-items:stretch}
+html .day{display:flex;flex-direction:column;min-width:0}
+html .day .desc{display:block;-webkit-line-clamp:unset;overflow:visible;white-space:normal;overflow-wrap:anywhere;line-height:1.45;flex:1}
+html .day .temps{white-space:nowrap}
+html .day .rain{white-space:normal;margin-top:4px}
+html main:not(:has(.radar-panel)){overflow:auto;scrollbar-width:thin}
+html main:not(:has(.radar-panel))>.panel{min-height:0}
+html .outlook{overflow-y:auto;scrollbar-width:thin}
+html .outlook>*{flex-shrink:0}
+html .outlook .morning{padding:14px 12px;flex-wrap:wrap}
+html .outlook .morning>div{min-width:70px}
+html .outlook .narrative{overflow:visible;flex:0 0 auto;min-height:0;padding-bottom:14px}
+@media(max-height:950px){html.radar-focus main:has(.radar-panel){grid-template-rows:minmax(240px,1fr) max-content max-content}html .hourly-panel{min-height:140px}html .forecast-panel{min-height:238px}}
+
+html .trend #chart{min-height:0;flex:1;padding:8px 14px;overflow:hidden}
+html .trend #chart svg{height:100%;max-height:100%;width:100%}
+html .trend .daylight,html .trend .inline-note{flex-shrink:0}
