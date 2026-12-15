@@ -19,17 +19,14 @@ jobs:
           node-version: '24'
       - run: node --test tests/core.test.mjs tests/static.test.mjs
       - run: node --check app.js && node --check games.js && node --check core.js && node --check wallpaper.js && node --check catalog.js && node --check classic-clicker.js
-  deploy:
+  build:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: validate
     runs-on: ubuntu-latest
     permissions:
       contents: read
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      pages: read
+      actions: read
     steps:
       - uses: actions/checkout@v6
       - uses: actions/configure-pages@v5
@@ -43,6 +40,29 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
+      - name: Wait for artifact metadata
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in $(seq 1 12); do
+            count=$(gh api repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts --jq '[.artifacts[] | select(.name == "github-pages" and .expired == false)] | length')
+            if [ "$count" = "1" ]; then exit 0; fi
+            sleep 5
+          done
+          echo "Pages artifact metadata did not become available"
+          exit 1
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
