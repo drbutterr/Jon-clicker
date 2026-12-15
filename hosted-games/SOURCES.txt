@@ -15,3 +15,77 @@ Tetris: https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b40
 Existing source credits and license files are retained in each game directory. Integration edits remove remote analytics and optional external decorations, add a local-only content policy, and adapt the Getaway Shootout HTML loader. Engine binaries and game logic are not modified to bypass domain restrictions.
 
 Racer integration also starts music after a user gesture and handles browsers that block playback. Getaway Shootout keeps its original wide game aspect ratio with letterboxing. Tic Tac Toe uses a local background and fits small touch screens.
+
+Edge Surf: https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/play/edge-surf
+
+Pac-Man: https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/play/pacman
+
+Core Ball: https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/play/core-ball
+
+Connect 3: https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/play/connect3
+
+Evil Glitch: https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/play/evil-glitch
+
+A Dark Room: https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/play/adarkroom
+
+Tower Master: https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/play/towermaster
+
+Whac-a-Mole: https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/play/whac-a-mole
+
+Fluid Playground: https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/play/webgl-fluid-simulation
+
+2048 Cupcakes: https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/play/cupcakes
+
+2048 Multitasking: https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/play/2048-multitask
+
+2048: Beyond: https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/play/9007199254740992
+
+Expansion integration: A Dark Room resolves its original audio files relative to its document URL, including when opened through index.html. Optional remote fonts, social widgets, and tracking snippets were removed from the added wrappers. A missing font import was removed from 2048: Beyond. Whac-a-Mole audio starts on a user gesture and handles playback rejection.
+
+1 on 1 Soccer: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/1-on-1-soccer.html
+
+1 on 1 Tennis: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/1-on-1-tennis.html
+
+Basket Random: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/basket-random.html
+
+Boxing Random: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/boxing-random.htm
+
+Soccer Random: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/soccer-random.htm
+
+Volley Random: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/volley-random.html
+
+Bloxorz: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/bloxorz.html
+
+Bubble Shooter: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/bubble-shooter.html
+
+Chess: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/chess.html
+
+Big Tower Tiny Square: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/big-tower-tiny-square.html
+
+OvO 2: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/ovo-2.html
+
+Retro Ping Pong: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/retro-ping-pong.html
+
+1 on 1 Soccer: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/1-on-1-soccer.html
+
+1 on 1 Tennis: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/1-on-1-tennis.html
+
+Basket Random: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/basket-random.html
+
+Boxing Random: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/boxing-random.htm
+
+Soccer Random: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/soccer-random.htm
+
+Volley Random: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/volley-random.html
+
+Bloxorz: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/bloxorz.html
+
+Bubble Shooter: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/bubble-shooter.html
+
+Chess: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/chess.html
+
+Big Tower Tiny Square: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/big-tower-tiny-square.html
+
+OvO 2: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/ovo-2.html
+
+Retro Ping Pong: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/retro-ping-pong.html

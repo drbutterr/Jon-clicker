@@ -1,0 +1,278 @@
+[
+  {
+    "id": "snake",
+    "name": "Neon Snake",
+    "url": "https://richardbuckinghamapps.wordpress.com/wp-content/uploads/2013/08/itunesartwork2x-1.png",
+    "page": "https://richardbuckinghamapps.wordpress.com/snake/",
+    "note": "Illustrative Snake artwork for the original Neon Snake implementation.",
+    "file": "assets/covers/snake.webp"
+  },
+  {
+    "id": "2048",
+    "name": "2048",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/2048.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons",
+    "file": "assets/covers/2048.webp"
+  },
+  {
+    "id": "breakout",
+    "name": "Orbit Breaker",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/breakout.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons",
+    "file": "assets/covers/breakout.webp"
+  },
+  {
+    "id": "memory",
+    "name": "Match Point",
+    "url": "https://static.keygames.com/5/116765/102770/672x448/memory-match-puzzle.webp",
+    "page": "https://keygames.com/game/memory-match-puzzle/",
+    "note": "Illustrative memory-card artwork for the original Match Point implementation.",
+    "file": "assets/covers/memory.webp"
+  },
+  {
+    "id": "getaway",
+    "name": "Getaway Shootout",
+    "url": "https://raw.githubusercontent.com/broplsss/Getaway-Shootout/56df1bca43c7edff270fbb8b8de38ea2817fb31b/img/index.jpg",
+    "page": "https://github.com/broplsss/Getaway-Shootout",
+    "file": "assets/covers/getaway.webp"
+  },
+  {
+    "id": "racer",
+    "name": "Racer",
+    "url": "https://jakesgordon.com/writing/javascript-racer/racer.png",
+    "page": "https://jakesgordon.com/writing/javascript-racer/",
+    "file": "assets/covers/racer.webp"
+  },
+  {
+    "id": "hextris",
+    "name": "Hextris",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/hextrt.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons",
+    "file": "assets/covers/hextris.webp"
+  },
+  {
+    "id": "spaceinvaders",
+    "name": "Space Invaders",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/spaceinv.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons",
+    "file": "assets/covers/spaceinvaders.webp"
+  },
+  {
+    "id": "dino",
+    "name": "Chrome Dino",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/chrom.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons",
+    "file": "assets/covers/dino.webp"
+  },
+  {
+    "id": "flappy",
+    "name": "Flappy Bird",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/flappy.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons",
+    "file": "assets/covers/flappy.webp"
+  },
+  {
+    "id": "breaklock",
+    "name": "BreakLock",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/breaklock.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons",
+    "file": "assets/covers/breaklock.webp"
+  },
+  {
+    "id": "tictactoe",
+    "name": "Tic Tac Toe",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/toe.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons",
+    "file": "assets/covers/tictactoe.webp"
+  },
+  {
+    "id": "radiusraid",
+    "name": "Radius Raid",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/raid.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons",
+    "file": "assets/covers/radiusraid.webp"
+  },
+  {
+    "id": "stack",
+    "name": "Stack",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/stack.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons",
+    "file": "assets/covers/stack.webp"
+  },
+  {
+    "id": "tetris",
+    "name": "Tetris",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/tetris.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons",
+    "file": "assets/covers/tetris.webp"
+  },
+  {
+    "id": "edgesurf",
+    "name": "Edge Surf",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/edge-surf.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons",
+    "file": "assets/covers/edgesurf.webp"
+  },
+  {
+    "id": "pacman",
+    "name": "Pac-Man",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/pacman.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons",
+    "file": "assets/covers/pacman.webp"
+  },
+  {
+    "id": "coreball",
+    "name": "Core Ball",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/coreball.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons",
+    "file": "assets/covers/coreball.webp"
+  },
+  {
+    "id": "connect3",
+    "name": "Connect 3",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/con3.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons",
+    "file": "assets/covers/connect3.webp"
+  },
+  {
+    "id": "evilglitch",
+    "name": "Evil Glitch",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/evil-glitch.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons",
+    "file": "assets/covers/evilglitch.webp"
+  },
+  {
+    "id": "adarkroom",
+    "name": "A Dark Room",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/adarkroom.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons",
+    "file": "assets/covers/adarkroom.webp"
+  },
+  {
+    "id": "towermaster",
+    "name": "Tower Master",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/towermaster.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons",
+    "file": "assets/covers/towermaster.webp"
+  },
+  {
+    "id": "whacamole",
+    "name": "Whac-a-Mole",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/Whac-A-Mole.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons",
+    "file": "assets/covers/whacamole.webp"
+  },
+  {
+    "id": "fluids",
+    "name": "Fluid Playground",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/webgl-fluid-simulation.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons",
+    "file": "assets/covers/fluids.webp"
+  },
+  {
+    "id": "cupcakes",
+    "name": "2048 Cupcakes",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/cupcakes.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons",
+    "file": "assets/covers/cupcakes.webp"
+  },
+  {
+    "id": "multitask2048",
+    "name": "2048 Multitasking",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/multit.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons",
+    "file": "assets/covers/multitask2048.webp"
+  },
+  {
+    "id": "power2048",
+    "name": "2048: Beyond",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/900.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons",
+    "file": "assets/covers/power2048.webp"
+  },
+  {
+    "id": "onesoccer",
+    "name": "1 on 1 Soccer",
+    "url": "https://static.spele.be/0/60740/35614/1200x630/1-tegen-1-voetbal.webp",
+    "page": "https://spele.be/1-tegen-1-voetbal-spel/",
+    "file": "assets/covers/onesoccer.webp"
+  },
+  {
+    "id": "onetennis",
+    "name": "1 on 1 Tennis",
+    "url": "https://www.playfg.com/assets/covers/1-on-1-tennis.webp",
+    "page": "https://www.playfg.com/1-on-1-tennis-game.html",
+    "file": "assets/covers/onetennis.webp"
+  },
+  {
+    "id": "basketrandom",
+    "name": "Basket Random",
+    "url": "https://images.twoplayergames.org/files/games/other/Basket_Random/basket-random-the-game.jpg?auto=format&w=600",
+    "page": "https://www.twoplayergames.org/game/basket-random",
+    "file": "assets/covers/basketrandom.webp"
+  },
+  {
+    "id": "boxingrandom",
+    "name": "Boxing Random",
+    "url": "https://images.twoplayergames.org/files/games/other/Boxing_Random/boxing-random-the-game.jpg?auto=format&w=600",
+    "page": "https://www.twoplayergames.org/game/boxing-random",
+    "file": "assets/covers/boxingrandom.webp"
+  },
+  {
+    "id": "soccerrandom",
+    "name": "Soccer Random",
+    "url": "https://images.twoplayergames.org/files/games/other/Soccer_Random/soccer-random-the-game.jpg?auto=format&w=600",
+    "page": "https://www.twoplayergames.org/game/soccer-random",
+    "file": "assets/covers/soccerrandom.webp"
+  },
+  {
+    "id": "volleyrandom",
+    "name": "Volley Random",
+    "url": "https://images.twoplayergames.org/files/games/o1/Volley_random/volley-random-the-game.jpg?auto=format&w=600",
+    "page": "https://www.twoplayergames.org/game/volley-random",
+    "file": "assets/covers/volleyrandom.webp"
+  },
+  {
+    "id": "bloxorz",
+    "name": "Bloxorz",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/bloxorz.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons",
+    "file": "assets/covers/bloxorz.webp"
+  },
+  {
+    "id": "bubbleshooter",
+    "name": "Bubble Shooter",
+    "url": "https://images.twoplayergames.org/files/games/other/Bubble-Shooter.jpg?auto=format&w=600",
+    "page": "https://www.twoplayergames.org/game/bubble-shooter",
+    "file": "assets/covers/bubbleshooter.webp"
+  },
+  {
+    "id": "chess",
+    "name": "Chess",
+    "url": "https://images.twoplayergames.org/files/games/other/Ultimate_Chess/ultimate-chess.jpg?auto=format&w=600",
+    "page": "https://www.twoplayergames.org/game/chess",
+    "note": "Illustrative chess artwork.",
+    "file": "assets/covers/chess.webp"
+  },
+  {
+    "id": "bigtower",
+    "name": "Big Tower Tiny Square",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/btts.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons",
+    "file": "assets/covers/bigtower.webp"
+  },
+  {
+    "id": "ovo2",
+    "name": "OvO 2",
+    "url": "https://images.rocketgames.io/uploads/games/o/ovo-2/ovo-2.aedfcd.jpg",
+    "page": "https://www.rocketgames.io/game/ovo-2",
+    "file": "assets/covers/ovo2.webp"
+  },
+  {
+    "id": "retropingpong",
+    "name": "Retro Ping Pong",
+    "url": "https://www.coolmathgames.com/sites/default/files/RetroPingPong_OG-logo.jpg",
+    "page": "https://www.coolmathgames.com/0-retro-ping-pong",
+    "file": "assets/covers/retropingpong.webp"
+  }
+]

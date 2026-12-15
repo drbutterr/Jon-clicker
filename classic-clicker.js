@@ -11,6 +11,7 @@ export function classicMarkup(saveBlocked){return `
   </div>
   <div class="classic-actions">
     <button class="secondary" id="rebirth">Rebirth</button>
+    <button class="secondary" id="reset-jon">Restore Original Jon</button><button class="secondary" id="toggle-forrest" aria-pressed="false">Forrest Mode: Off</button>
     <button class="secondary" id="jon-rain" aria-pressed="false">Activate Jon Rain</button>
     <button class="secondary" id="export">Download Save</button>
     <label class="secondary file-label">Upload Save<input id="import" type="file" accept=".json,application/json" hidden></label>
@@ -25,7 +26,7 @@ export function classicMarkup(saveBlocked){return `
   <details class="classic-extras"><summary>The improvements · achievements, looks &amp; save protection</summary>
     <div class="classic-improvements">
       <section class="panel"><h2>A little extra progress</h2><p><b id="gems">0</b> gems · <b id="lifetime">0</b> lifetime points</p><div class="save-actions"><button class="secondary" id="daily">Daily gift</button><button class="secondary" id="ascend">Ascend</button></div><p>Ascension spends souls for a permanent +50% production bonus and 25 gems. Keeps your machines and points.</p><div id="classic-achievements" class="classic-achievements"></div></section>
-      <section class="panel"><h2>The wardrobe</h2><p>Earn gems for more looks. The original Forrest secret still works.</p><div id="skins" class="unlock-grid"></div></section>
+      <section class="panel"><h2>The wardrobe</h2><p>Earn gems for more looks. Choose a Jon look, or turn Forrest Mode on explicitly.</p><div id="skins" class="unlock-grid"></div></section>
       <section class="panel"><h2>Your progress, protected</h2><p>Autosaves every 5 seconds. Offline machines earn at half speed for up to 8 hours. Old Deluxe and V2 saves both work.</p><p id="save-status">${saveBlocked?'Previous save unreadable; autosave paused.':'Your save is ready. Download a backup before switching browsers.'}</p><div class="save-actions"><a class="secondary" href="#settings">Save backups &amp; settings</a></div></section>
     </div>
   </details>
