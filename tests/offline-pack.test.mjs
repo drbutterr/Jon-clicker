@@ -16,7 +16,7 @@ try{
    if(await host.count()){await host.click({delay:100});await p.waitForTimeout(3500);canvas=frame.locator('canvas').first()}
    await canvas.waitFor({state:'visible'});const box=await canvas.boundingBox();assert.ok(box.width>100&&box.height>100);const shotBefore=await canvas.screenshot();
    if(game.id==='onesoccer'){await p.mouse.click(box.x+box.width*.16,box.y+box.height*.43,{delay:80});await p.waitForTimeout(600);await p.mouse.click(box.x+box.width*.50,box.y+box.height*.80,{delay:80});await p.keyboard.press('ArrowRight')}
-   else if(game.id==='onetennis'){await p.mouse.click(box.x+box.width*.5,box.y+box.height*.5,{delay:80});await p.keyboard.press('Space');await p.keyboard.press('ArrowRight')}
+   else if(game.id==='onetennis'){await p.mouse.click(box.x+box.width*.5,box.y+box.height*.58,{delay:80});await p.keyboard.press('Space');await p.keyboard.press('ArrowRight')}
    else if(['basketrandom','boxingrandom','soccerrandom','volleyrandom'].includes(game.id)){await p.mouse.click(box.x+box.width*.5,box.y+box.height*.5,{delay:80});await p.keyboard.press('Space');await p.keyboard.down('ArrowUp');await p.waitForTimeout(250);await p.keyboard.up('ArrowUp')}
    else if(game.id==='bloxorz'){await p.mouse.click(box.x+box.width*.91,box.y+box.height*.91,{delay:80});await p.waitForTimeout(500);await p.mouse.click(box.x+box.width*.5,box.y+box.height*.5,{delay:80});await p.keyboard.press('ArrowRight')}
    else if(game.id==='bubbleshooter'){await p.mouse.click(box.x+box.width*.5,box.y+box.height*.5,{delay:80});await p.mouse.click(box.x+box.width*.3,box.y+box.height*.3,{delay:80})}
