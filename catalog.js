@@ -1,4 +1,4 @@
-// All listed games run within Jon Arcade. Imported games retain their source notices.
+// All listed games run within Jon Arcade. Image sources: assets/covers/SOURCES.json.
 export const catalog=[
   {
     "id": "jon",
@@ -18,7 +18,8 @@ export const catalog=[
     "color": "#244638",
     "art": "snake",
     "description": "A fresh coat of neon on an all-time classic. Grab food, grow longer, and chase your personal best.",
-    "controls": "Arrow keys, WASD, swipe, or touch buttons. Space to pause."
+    "controls": "Arrow keys, WASD, swipe, or touch buttons. Space to pause.",
+    "cover": "assets/covers/snake.webp"
   },
   {
     "id": "2048",
@@ -28,7 +29,8 @@ export const catalog=[
     "color": "#a77d49",
     "art": "2048",
     "description": "Slide, combine, repeat. Merge matching tiles and see how far past 2048 you can go.",
-    "controls": "Arrow keys, WASD, swipe, or touch buttons."
+    "controls": "Arrow keys, WASD, swipe, or touch buttons.",
+    "cover": "assets/covers/2048.webp"
   },
   {
     "id": "breakout",
@@ -38,7 +40,8 @@ export const catalog=[
     "color": "#564a80",
     "art": "breakout",
     "description": "Find your rhythm and clear the neon wall. Three lives, faster rebounds, and endless levels.",
-    "controls": "Move your mouse, drag on the court, or use Left / Right. Space to pause."
+    "controls": "Move your mouse, drag on the court, or use Left / Right. Space to pause.",
+    "cover": "assets/covers/breakout.webp"
   },
   {
     "id": "memory",
@@ -48,7 +51,8 @@ export const catalog=[
     "color": "#4b737c",
     "art": "memory",
     "description": "A little focus goes a long way. Match all eight pairs in as few moves as you can.",
-    "controls": "Tap cards, or Tab and Enter to flip."
+    "controls": "Tap cards, or Tab and Enter to flip.",
+    "cover": "assets/covers/memory.webp"
   },
   {
     "id": "getaway",
@@ -59,7 +63,8 @@ export const catalog=[
     "art": "getaway",
     "src": "hosted-games/Getaway-Shootout/index.html",
     "description": "Hop, scramble, and race your rivals to the getaway. Play solo or with a friend.",
-    "controls": "Player 1: W / E to jump, R for an item. Player 2: I / O, P. Desktop keyboard recommended."
+    "controls": "Player 1: W / E to jump, R for an item. Player 2: I / O, P. Desktop keyboard recommended.",
+    "cover": "assets/covers/getaway.webp"
   },
   {
     "id": "racer",
@@ -70,7 +75,8 @@ export const catalog=[
     "art": "racer",
     "src": "hosted-games/racer/index.html",
     "description": "Hit the highway, dodge traffic, and chase your best lap.",
-    "controls": "Arrow keys to accelerate, brake, and steer. Desktop keyboard."
+    "controls": "Arrow keys to accelerate, brake, and steer. Desktop keyboard.",
+    "cover": "assets/covers/racer.webp"
   },
   {
     "id": "hextris",
@@ -81,7 +87,8 @@ export const catalog=[
     "art": "hextris",
     "src": "hosted-games/hextris/index.html",
     "description": "Rotate the hexagon and match three blocks of one color before the stack reaches the edge.",
-    "controls": "Left / Right or A / D to rotate. Down speeds up blocks. Tap on touchscreens."
+    "controls": "Left / Right or A / D to rotate. Down speeds up blocks. Tap on touchscreens.",
+    "cover": "assets/covers/hextris.webp"
   },
   {
     "id": "spaceinvaders",
@@ -92,7 +99,8 @@ export const catalog=[
     "art": "spaceinvaders",
     "src": "hosted-games/spaceinvaders/index.html",
     "description": "Defend the planet against waves of alien invaders.",
-    "controls": "Space to start and shoot. Arrow keys to move. Desktop keyboard."
+    "controls": "Space to start and shoot. Arrow keys to move. Desktop keyboard.",
+    "cover": "assets/covers/spaceinvaders.webp"
   },
   {
     "id": "dino",
@@ -103,7 +111,8 @@ export const catalog=[
     "art": "dino",
     "src": "hosted-games/chrome-dino/index.html",
     "description": "Jump the cacti and keep the dinosaur running for a new high score.",
-    "controls": "Space / Up or tap to jump. Down to duck."
+    "controls": "Space / Up or tap to jump. Down to duck.",
+    "cover": "assets/covers/dino.webp"
   },
   {
     "id": "flappy",
@@ -114,7 +123,8 @@ export const catalog=[
     "art": "flappy",
     "src": "hosted-games/flappy/index.html",
     "description": "Keep flapping through the pipes. How far can you get?",
-    "controls": "Click or tap the bird, or focus the game and press Space / Up."
+    "controls": "Click or tap the bird, or focus the game and press Space / Up.",
+    "cover": "assets/covers/flappy.webp"
   },
   {
     "id": "breaklock",
@@ -125,7 +135,8 @@ export const catalog=[
     "art": "breaklock",
     "src": "hosted-games/breaklock/index.html",
     "description": "Crack the hidden pattern using the clues from your previous attempts.",
-    "controls": "Mouse or touch to connect the dots. Choose a difficulty to begin."
+    "controls": "Mouse or touch to connect the dots. Choose a difficulty to begin.",
+    "cover": "assets/covers/breaklock.webp"
   },
   {
     "id": "tictactoe",
@@ -136,7 +147,8 @@ export const catalog=[
     "art": "tictactoe",
     "src": "hosted-games/tic-tac-toe/index.html",
     "description": "A quick local two-player classic. Take turns and make three in a row.",
-    "controls": "Click or tap an empty square. Two players share the same screen."
+    "controls": "Click or tap an empty square. Two players share the same screen.",
+    "cover": "assets/covers/tictactoe.webp"
   },
   {
     "id": "radiusraid",
@@ -147,7 +159,8 @@ export const catalog=[
     "art": "radiusraid",
     "src": "hosted-games/radiusraid/index.html",
     "description": "Survive a neon arena of enemies and collect power-ups.",
-    "controls": "WASD / arrows to move, mouse to aim and shoot. Desktop keyboard and mouse."
+    "controls": "WASD / arrows to move, mouse to aim and shoot. Desktop keyboard and mouse.",
+    "cover": "assets/covers/radiusraid.webp"
   },
   {
     "id": "stack",
@@ -158,7 +171,8 @@ export const catalog=[
     "art": "stack",
     "src": "hosted-games/stack/index.html",
     "description": "Time each block drop and build the tallest tower you can.",
-    "controls": "Click, tap, or press Space to place a block."
+    "controls": "Click, tap, or press Space to place a block.",
+    "cover": "assets/covers/stack.webp"
   },
   {
     "id": "tetris",
@@ -169,6 +183,295 @@ export const catalog=[
     "art": "tetris",
     "src": "hosted-games/tetris/index.html",
     "description": "Rotate the falling pieces and clear complete lines.",
-    "controls": "Arrow keys to move and rotate; Space to drop. Desktop keyboard."
+    "controls": "Arrow keys to move and rotate; Space to drop. Desktop keyboard.",
+    "cover": "assets/covers/tetris.webp"
+  },
+  {
+    "id": "edgesurf",
+    "name": "Edge Surf",
+    "category": "Arcade",
+    "tag": "New · Play here",
+    "color": "#50a3be",
+    "art": "edgesurf",
+    "src": "hosted-games/edge-surf/index.html",
+    "description": "Ride the snowy slopes and dodge obstacles in an endless run.",
+    "controls": "Space to start. Arrow keys or WASD to steer; touch controls are included.",
+    "cover": "assets/covers/edgesurf.webp"
+  },
+  {
+    "id": "pacman",
+    "name": "Pac-Man",
+    "category": "Arcade",
+    "tag": "New · Play here",
+    "color": "#506da7",
+    "art": "pacman",
+    "src": "hosted-games/pacman/index.html",
+    "description": "Clear the maze, collect power pellets, and keep away from the ghosts.",
+    "controls": "N starts a new game. Arrow keys to move, P to pause. Desktop keyboard.",
+    "cover": "assets/covers/pacman.webp"
+  },
+  {
+    "id": "coreball",
+    "name": "Core Ball",
+    "category": "Arcade",
+    "tag": "New · Play here",
+    "color": "#6c7a60",
+    "art": "coreball",
+    "src": "hosted-games/core-ball/index.html",
+    "description": "Pin every ball to the spinning core without hitting another pin.",
+    "controls": "Click GO, then click or tap to launch each ball.",
+    "cover": "assets/covers/coreball.webp"
+  },
+  {
+    "id": "connect3",
+    "name": "Connect 3",
+    "category": "Puzzle",
+    "tag": "New · Play here",
+    "color": "#9c5c89",
+    "art": "connect3",
+    "src": "hosted-games/connect3/index.html",
+    "description": "Swap neighboring tiles and match three colors to clear the board.",
+    "controls": "Click or tap a tile, then a neighboring tile to swap.",
+    "cover": "assets/covers/connect3.webp"
+  },
+  {
+    "id": "evilglitch",
+    "name": "Evil Glitch",
+    "category": "Action",
+    "tag": "New · Play here",
+    "color": "#8f4e85",
+    "art": "evilglitch",
+    "src": "hosted-games/evil-glitch/index.html",
+    "description": "Survive a retro neon arena full of glitchy enemies.",
+    "controls": "Click or press a key at the title screen. Mouse and keyboard; see the on-screen tutorial.",
+    "cover": "assets/covers/evilglitch.webp"
+  },
+  {
+    "id": "adarkroom",
+    "name": "A Dark Room",
+    "category": "Adventure",
+    "tag": "New · Play here",
+    "color": "#786c5b",
+    "art": "adarkroom",
+    "src": "hosted-games/adarkroom/index.html",
+    "description": "Light a fire and build a world in this minimalist text adventure.",
+    "controls": "Click the available actions. Your progress saves in this browser.",
+    "cover": "assets/covers/adarkroom.webp"
+  },
+  {
+    "id": "towermaster",
+    "name": "Tower Master",
+    "category": "Arcade",
+    "tag": "New · Play here",
+    "color": "#b87848",
+    "art": "towermaster",
+    "src": "hosted-games/towermaster/index.html",
+    "description": "Drop the swinging floors at the right moment to build a taller tower.",
+    "controls": "Press the large play button, then click or tap to drop floors.",
+    "cover": "assets/covers/towermaster.webp"
+  },
+  {
+    "id": "whacamole",
+    "name": "Whac-a-Mole",
+    "category": "Arcade",
+    "tag": "New · Play here",
+    "color": "#658356",
+    "art": "whacamole",
+    "src": "hosted-games/whac-a-mole/index.html",
+    "description": "Catch the moles before the clock runs out and beat your score.",
+    "controls": "Click or tap a mole when it appears. Restart game above the player for a new round.",
+    "cover": "assets/covers/whacamole.webp"
+  },
+  {
+    "id": "fluids",
+    "name": "Fluid Playground",
+    "category": "Creative",
+    "tag": "New · Play here",
+    "color": "#5b5599",
+    "art": "fluids",
+    "src": "hosted-games/webgl-fluid-simulation/index.html",
+    "description": "Paint swirling colors and experiment with a real-time fluid simulation.",
+    "controls": "Click and drag or use touch to stir the fluid. Adjust the controls to change the effect. Requires WebGL.",
+    "cover": "assets/covers/fluids.webp"
+  },
+  {
+    "id": "cupcakes",
+    "name": "2048 Cupcakes",
+    "category": "Puzzle",
+    "tag": "New · Play here",
+    "color": "#a66d84",
+    "art": "cupcakes",
+    "src": "hosted-games/cupcakes/index.html",
+    "description": "Combine matching cupcakes and discover the next colorful treat.",
+    "controls": "Arrow keys or swipe to slide the cupcakes.",
+    "cover": "assets/covers/cupcakes.webp"
+  },
+  {
+    "id": "multitask2048",
+    "name": "2048 Multitasking",
+    "category": "Puzzle",
+    "tag": "New · Play here",
+    "color": "#a07f4c",
+    "art": "multitask2048",
+    "src": "hosted-games/2048-multitask/index.html",
+    "description": "Challenge yourself with the 2048 multitasking variant.",
+    "controls": "Arrow keys to move and merge the numbered tiles. Desktop recommended.",
+    "cover": "assets/covers/multitask2048.webp"
+  },
+  {
+    "id": "power2048",
+    "name": "2048: Beyond",
+    "category": "Puzzle",
+    "tag": "New · Play here",
+    "color": "#588b87",
+    "art": "power2048",
+    "src": "hosted-games/9007199254740992/index.html",
+    "description": "Take the familiar number-merging puzzle toward a much larger target.",
+    "controls": "Arrow keys or swipe. Combine matching numbers to keep climbing.",
+    "cover": "assets/covers/power2048.webp"
+  },
+  {
+    "id": "onesoccer",
+    "name": "1 on 1 Soccer",
+    "category": "Sports",
+    "tag": "New · Offline pack",
+    "color": "#52747d",
+    "art": "onesoccer",
+    "src": "hosted-games/offline-pack/1-on-1-soccer.html",
+    "description": "Play a quick head-to-head football match against the computer or a friend.",
+    "controls": "Click the large play triangle, then use the in-game menu. WASD and arrow keys for local two-player controls.",
+    "cover": "assets/covers/onesoccer.webp"
+  },
+  {
+    "id": "onetennis",
+    "name": "1 on 1 Tennis",
+    "category": "Sports",
+    "tag": "New · Offline pack",
+    "color": "#52747d",
+    "art": "onetennis",
+    "src": "hosted-games/offline-pack/1-on-1-tennis.html",
+    "description": "Choose a player and serve up a one-on-one tennis match.",
+    "controls": "Click the play triangle and follow the menu. Arrow keys to move and Space to serve or hit.",
+    "cover": "assets/covers/onetennis.webp"
+  },
+  {
+    "id": "basketrandom",
+    "name": "Basket Random",
+    "category": "Sports",
+    "tag": "New · Offline pack",
+    "color": "#52747d",
+    "art": "basketrandom",
+    "src": "hosted-games/offline-pack/basket-random.html",
+    "description": "One-button basketball with wild physics and changing courts.",
+    "controls": "Player 1: W. Player 2: Up Arrow. Select one or two players in the game.",
+    "cover": "assets/covers/basketrandom.webp"
+  },
+  {
+    "id": "boxingrandom",
+    "name": "Boxing Random",
+    "category": "Sports",
+    "tag": "New · Offline pack",
+    "color": "#52747d",
+    "art": "boxingrandom",
+    "src": "hosted-games/offline-pack/boxing-random.html",
+    "description": "Bounce into a boxing match where every round changes the rules.",
+    "controls": "Player 1: W. Player 2: Up Arrow. Keyboard recommended.",
+    "cover": "assets/covers/boxingrandom.webp"
+  },
+  {
+    "id": "soccerrandom",
+    "name": "Soccer Random",
+    "category": "Sports",
+    "tag": "New · Offline pack",
+    "color": "#52747d",
+    "art": "soccerrandom",
+    "src": "hosted-games/offline-pack/soccer-random.html",
+    "description": "A silly one-button football match for one or two players.",
+    "controls": "Player 1: W. Player 2: Up Arrow. Select a mode to start.",
+    "cover": "assets/covers/soccerrandom.webp"
+  },
+  {
+    "id": "volleyrandom",
+    "name": "Volley Random",
+    "category": "Sports",
+    "tag": "New · Offline pack",
+    "color": "#52747d",
+    "art": "volleyrandom",
+    "src": "hosted-games/offline-pack/volley-random.html",
+    "description": "Keep the ball airborne through unpredictable volleyball rounds.",
+    "controls": "Player 1: W. Player 2: Up Arrow. Keyboard recommended.",
+    "cover": "assets/covers/volleyrandom.webp"
+  },
+  {
+    "id": "bloxorz",
+    "name": "Bloxorz",
+    "category": "Puzzle",
+    "tag": "New · Offline pack",
+    "color": "#52747d",
+    "art": "bloxorz",
+    "src": "hosted-games/offline-pack/bloxorz.html",
+    "description": "Roll the block across switches and narrow platforms to reach the hole.",
+    "controls": "Click the play triangle, skip the intro if desired, and use the arrow keys.",
+    "cover": "assets/covers/bloxorz.webp"
+  },
+  {
+    "id": "bubbleshooter",
+    "name": "Bubble Shooter",
+    "category": "Puzzle",
+    "tag": "New · Offline pack",
+    "color": "#52747d",
+    "art": "bubbleshooter",
+    "src": "hosted-games/offline-pack/bubble-shooter.html",
+    "description": "Aim carefully and pop groups of matching colored bubbles.",
+    "controls": "Click the play triangle, then aim with the mouse and click to shoot.",
+    "cover": "assets/covers/bubbleshooter.webp"
+  },
+  {
+    "id": "chess",
+    "name": "Chess",
+    "category": "Puzzle",
+    "tag": "New · Offline pack",
+    "color": "#52747d",
+    "art": "chess",
+    "src": "hosted-games/offline-pack/chess.html",
+    "description": "Take your time, plan a few moves ahead, and play a game of chess.",
+    "controls": "Click the play triangle, then choose single-player or local two-player. Click pieces and destination squares. The online multiplayer option is unavailable.",
+    "cover": "assets/covers/chess.webp"
+  },
+  {
+    "id": "bigtower",
+    "name": "Big Tower Tiny Square",
+    "category": "Platformer",
+    "tag": "New · Offline pack",
+    "color": "#52747d",
+    "art": "bigtower",
+    "src": "hosted-games/offline-pack/big-tower-tiny-square.html",
+    "description": "Climb a huge tower as a tiny square and master its tricky jumps.",
+    "controls": "Arrow keys or WASD to move, Space or Up to jump. Desktop keyboard.",
+    "cover": "assets/covers/bigtower.webp"
+  },
+  {
+    "id": "ovo2",
+    "name": "OvO 2",
+    "category": "Platformer",
+    "tag": "New · Offline pack",
+    "color": "#52747d",
+    "art": "ovo2",
+    "src": "hosted-games/offline-pack/ovo-2.html",
+    "description": "Run, jump, slide, and wall-jump through minimalist parkour levels.",
+    "controls": "Use the arrow keys; follow the tutorial prompts for jumps and slides. Desktop keyboard.",
+    "cover": "assets/covers/ovo2.webp"
+  },
+  {
+    "id": "retropingpong",
+    "name": "Retro Ping Pong",
+    "category": "Sports",
+    "tag": "New · Offline pack",
+    "color": "#52747d",
+    "art": "retropingpong",
+    "src": "hosted-games/offline-pack/retro-ping-pong.html",
+    "description": "A classic paddle match with an action mode full of surprises.",
+    "controls": "Choose a mode and use the on-screen control instructions. Keyboard or mouse.",
+    "cover": "assets/covers/retropingpong.webp"
   }
 ];

@@ -22,15 +22,31 @@ Open http://127.0.0.1:4173. Use HTTP rather than opening `index.html` directly: 
 
 ### Games that play here
 
-The catalog has 16 games, all played within Jon Arcade. Drive Mad, Krillion, and Happy Wheels publisher launchers were removed. Getaway Shootout now uses the downloaded Unity build inside the site's game player.
+The catalog has 40 games, all played within Jon Arcade. Drive Mad, Krillion, and Happy Wheels publisher launchers were removed. Getaway Shootout now uses the downloaded Unity build inside the site's game player.
 
 The imported selection from the downloaded collection is Racer, Hextris, Space Invaders, Chrome Dino, Flappy Bird, BreakLock, Tic Tac Toe, Radius Raid, Stack, and Tetris. Sources and retained license files are recorded under `hosted-games/SOURCES.txt`. Wordle was excluded because the supplied copy did not render a working game; Doodle Jump was excluded because the supplied copy depends on missing external images.
 
 Imported games use local assets and an in-page player with restart, fullscreen, and per-game controls. Their pages block third-party network resources; optional analytics and remote decorations were removed. Unity's optional analytics attempts are blocked without modifying its engine binaries. Getaway Shootout needs WebGL and a desktop keyboard; Racer, Space Invaders, Radius Raid, and Tetris also expect desktop controls. Games retain their own audio settings.
 
+### Additional games and Jon / Forrest selection repair
+
+Twelve more local games were added: Edge Surf, Pac-Man, Core Ball, Connect 3, Evil Glitch, A Dark Room, Tower Master, Whac-a-Mole, Fluid Playground, 2048 Cupcakes, 2048 Multitasking, and 2048: Beyond. This brings the pre-pack selection to 28 games. A Dark Room's original audio is retained, with its URLs resolved correctly when loaded inside the arcade player. Optional external decorations are removed; every added game uses local files.
+
+Jon is the default character. A legacy save that selected Forrest without an explicit opt-in returns to Jon, with the original JSON preserved under `jonClickerBackupBeforeJonRepair`. Points, machines, souls, gems, rebirths, and unlocked looks remain intact. The visible Forrest Mode toggle is free, remembers an explicit choice across reloads, and changes the character image, background, and heading together. Restore Original Jon switches back immediately. The global typed-word shortcut is removed so unrelated keyboard input cannot switch characters. Customize can export the pre-repair backup.
+
+Application module and stylesheet URLs include a release version so browsers fetch the repaired files after receiving the updated HTML.
+
+### Offline pack and online cover art
+
+A further twelve games are included from [Offline HTML Games Pack](https://github.com/CoolDude2349/Offline-HTML-Games-Pack/tree/db039c7ff23c3d986ab35aebf6feda213485a27c): 1 on 1 Soccer, 1 on 1 Tennis, Basket Random, Boxing Random, Soccer Random, Volley Random, Bloxorz, Bubble Shooter, Chess, Big Tower Tiny Square, OvO 2, and Retro Ping Pong. The full library contains 40 games. Legacy Flash games run through the pack's included Ruffle emulator and show a play triangle first. Chess supports its local modes; the original online multiplayer option is unavailable. Some games can enter their own fullscreen view; Escape returns to the arcade controls.
+
+The pack's Blumgi Rocket, Retro Bowl, Table Tennis World Tour, and Big Ice Tower Tiny Square copies were excluded after missing-file or runtime checks. Selected source files are preserved unchanged outside the repository; hosted copies add a local-resource policy.
+
+Every non-Jon card now uses a downloaded image sourced online. Jon's existing cover remains unchanged. Image URLs, source pages, and illustrative-art notes are recorded in `assets/covers/SOURCES.json`. Images are hosted locally, so card rendering does not depend on a third-party image server. Settings show “Created by drbutterr & ChatGPT” and retain original game/image credits.
+
 ### Jon Clicker Deluxe, restored
 
-The Clicker returns to the original photo backdrop, floating Jon image, stats, three simultaneous shop columns, Buy 1/5/10 buttons, download/upload controls, Forrest secret, and Jon Rain. It keeps the V2 save engine, original progression and save key, offline earnings, permanent upgrades, and backup protections. Achievements, skins, daily gifts, and ascensions live in an optional improvements section below the original-style shops. The current save is backed up as `jonClickerBackupBeforeClassic` before first opening the restored layout.
+The Clicker returns to the original photo backdrop, floating Jon image, stats, three simultaneous shop columns, Buy 1/5/10 buttons, download/upload controls, Forrest toggle, and Jon Rain. It keeps the V2 save engine, original progression and save key, offline earnings, permanent upgrades, and backup protections. Achievements, skins, daily gifts, and ascensions live in an optional improvements section below the original-style shops. The current save is backed up as `jonClickerBackupBeforeClassic` before first opening the restored layout.
 
 ## Save compatibility and restoration
 
@@ -69,6 +85,8 @@ Browser regression checks use `playwright-core` and a locally installed browser.
 npm install
 npm run test:browser
 npm run test:hosted
+npm run test:expansion
+npm run test:offline-pack
 ```
 
 On Windows the browser test defaults to the standard Microsoft Edge path. Elsewhere, set `BROWSER_EXECUTABLE` to the installed Chromium or Chrome executable. `PLAYWRIGHT_MODULE` can point to an existing Playwright Core installation. QA screenshots and JSON results are written to ignored `qa-output/`.
