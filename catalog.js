@@ -1,5 +1,17 @@
 // All listed games run within Jon Arcade. Image sources: assets/covers/SOURCES.json.
 export const catalog=[
+{
+  "id": "polytrack",
+  "name": "PolyTrack",
+  "category": "Racing",
+  "tag": "New",
+  "color": "#28346a",
+  "art": "racer",
+  "description": "Kodub’s low-poly racing game: loops, jumps, time trials, and a track editor. Unofficial noncommercial reupload.",
+  "controls": "WASD or arrows to drive. R / Enter to reset; T / Backspace to restart; Space to pause. Click inside to focus. WebGL required. Online features depend on Kodub’s servers.",
+  "src": "hosted-games/polytrack/index.html",
+  "cover": "assets/covers/polytrack.webp"
+},
   {
     "id": "jon",
     "name": "Jon Clicker",

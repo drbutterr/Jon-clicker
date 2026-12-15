@@ -274,5 +274,13 @@
     "url": "https://www.coolmathgames.com/sites/default/files/RetroPingPong_OG-logo.jpg",
     "page": "https://www.coolmathgames.com/0-retro-ping-pong",
     "file": "assets/covers/retropingpong.webp"
+  },
+  {
+    "id": "polytrack",
+    "name": "PolyTrack",
+    "url": "https://app-polytrack.kodub.com/0.6.3/images/cover1920x1080.png",
+    "page": "https://www.kodub.com/apps/polytrack",
+    "file": "assets/covers/polytrack.webp",
+    "note": "Original cover artwork downloaded from Kodub’s official 0.6.3 web build."
   }
 ]

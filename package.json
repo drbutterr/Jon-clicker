@@ -9,7 +9,8 @@
     "test:browser": "node tests/browser.test.mjs",
     "test:hosted": "node tests/hosted.test.mjs",
     "test:expansion": "node tests/expansion.test.mjs",
-    "test:offline-pack": "node tests/offline-pack.test.mjs"
+    "test:offline-pack": "node tests/offline-pack.test.mjs",
+    "test:polytrack": "node tests/polytrack.test.mjs"
   },
   "devDependencies": {
     "playwright-core": "1.65.2"

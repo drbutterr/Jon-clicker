@@ -89,3 +89,9 @@ Big Tower Tiny Square: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/b
 OvO 2: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/ovo-2.html
 
 Retro Ping Pong: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/retro-ping-pong.html
+
+PolyTrack 0.6.3 — created by Kodub.
+Official source: https://app-polytrack.kodub.com/0.6.3/
+Official game: https://www.crazygames.com/game/polytrack
+Terms: https://www.kodub.com/terms/polytrack
+Downloaded from the official web host on 2026-12-15. Browser paths identified using StaticQuasar931/PolyTrack-0.6.3 at baa365faa7be059c746249f9d21e333652c89e78; all shipped game files fetched directly from Kodub. Original bundles, artwork, audio and outbound links retained. The HTML adds noindex and the developer-documented noncommercial reupload configuration. The automatic in-game unofficial notice remains intact. This copy is not affiliated with or endorsed by Kodub.com, CrazyGames, Poki or itch.io. Online services are not guaranteed on third-party hosts.

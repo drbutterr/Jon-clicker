@@ -22,7 +22,7 @@ Open http://127.0.0.1:4173. Use HTTP rather than opening `index.html` directly: 
 
 ### Games that play here
 
-The catalog has 40 games, all played within Jon Arcade. Drive Mad, Krillion, and Happy Wheels publisher launchers were removed. Getaway Shootout now uses the downloaded Unity build inside the site's game player.
+The catalog has 41 games, all played within Jon Arcade. Drive Mad, Krillion, and Happy Wheels publisher launchers were removed. Getaway Shootout now uses the downloaded Unity build inside the site's game player.
 
 The imported selection from the downloaded collection is Racer, Hextris, Space Invaders, Chrome Dino, Flappy Bird, BreakLock, Tic Tac Toe, Radius Raid, Stack, and Tetris. Sources and retained license files are recorded under `hosted-games/SOURCES.txt`. Wordle was excluded because the supplied copy did not render a working game; Doodle Jump was excluded because the supplied copy depends on missing external images.
 
@@ -38,11 +38,15 @@ Application module and stylesheet URLs include a release version so browsers fet
 
 ### Offline pack and online cover art
 
-A further twelve games are included from [Offline HTML Games Pack](https://github.com/CoolDude2349/Offline-HTML-Games-Pack/tree/db039c7ff23c3d986ab35aebf6feda213485a27c): 1 on 1 Soccer, 1 on 1 Tennis, Basket Random, Boxing Random, Soccer Random, Volley Random, Bloxorz, Bubble Shooter, Chess, Big Tower Tiny Square, OvO 2, and Retro Ping Pong. The full library contains 40 games. Legacy Flash games run through the pack's included Ruffle emulator and show a play triangle first. Chess supports its local modes; the original online multiplayer option is unavailable. Some games can enter their own fullscreen view; Escape returns to the arcade controls.
+A further twelve games are included from [Offline HTML Games Pack](https://github.com/CoolDude2349/Offline-HTML-Games-Pack/tree/db039c7ff23c3d986ab35aebf6feda213485a27c): 1 on 1 Soccer, 1 on 1 Tennis, Basket Random, Boxing Random, Soccer Random, Volley Random, Bloxorz, Bubble Shooter, Chess, Big Tower Tiny Square, OvO 2, and Retro Ping Pong. The full library contains 41 games. Legacy Flash games run through the pack's included Ruffle emulator and show a play triangle first. Chess supports its local modes; the original online multiplayer option is unavailable. Some games can enter their own fullscreen view; Escape returns to the arcade controls.
 
 The pack's Blumgi Rocket, Retro Bowl, Table Tennis World Tour, and Big Ice Tower Tiny Square copies were excluded after missing-file or runtime checks. Selected source files are preserved unchanged outside the repository; hosted copies add a local-resource policy.
 
 Every non-Jon card now uses a downloaded image sourced online. Jon's existing cover remains unchanged. Image URLs, source pages, and illustrative-art notes are recorded in `assets/covers/SOURCES.json`. Images are hosted locally, so card rendering does not depend on a third-party image server. Settings show “Created by drbutterr & ChatGPT” and retain original game/image credits.
+
+### PolyTrack
+
+PolyTrack 0.6.3 is hosted locally under `hosted-games/polytrack/`, with browser assets downloaded directly from Kodub’s official versioned host. The game retains its original bundles, links, and automatic unofficial notice; its HTML adds the developer-documented reupload configuration and noindex metadata. The arcade displays Kodub attribution, an official-game link, and the terms. WASD/arrows drive, R/Enter resets, and T/Backspace restarts. WebGL is required; online services depend on Kodub and may be unavailable on this host. The cover uses Kodub’s original online artwork. The arcade now has 41 games.
 
 ### Jon Clicker Deluxe, restored
 
