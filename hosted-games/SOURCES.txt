@@ -1,0 +1,17 @@
+Local game copies for Jon Arcade
+
+Getaway Shootout: https://github.com/broplsss/Getaway-Shootout/tree/56df1bca43c7edff270fbb8b8de38ea2817fb31b
+Racer: https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/play/racer
+Hextris: https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/play/hextris
+Space Invaders: https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/play/spaceinvaders
+Chrome Dino: https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/play/chrome-dino
+Flappy Bird: https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/play/flappy
+BreakLock: https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/play/breaklock
+Tic Tac Toe: https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/play/tic-tac-toe
+Radius Raid: https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/play/radiusraid
+Stack: https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/play/stack
+Tetris: https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/play/tetris
+
+Existing source credits and license files are retained in each game directory. Integration edits remove remote analytics and optional external decorations, add a local-only content policy, and adapt the Getaway Shootout HTML loader. Engine binaries and game logic are not modified to bypass domain restrictions.
+
+Racer integration also starts music after a user gesture and handles browsers that block playback. Getaway Shootout keeps its original wide game aspect ratio with letterboxing. Tic Tac Toe uses a local background and fits small touch screens.

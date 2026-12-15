@@ -15,27 +15,22 @@ Open http://127.0.0.1:4173. Use HTTP rather than opening `index.html` directly: 
 ## Current implementation
 
 - Responsive arcade library with categories, search, sorting, favorites and recently played games.
-- Jon Clicker V2: eight click upgrades, eight auto machines, seven permanent soul upgrades, rebirth and super-rebirth progression, ascensions, twelve achievements, gems, daily gifts, four cosmetic looks, sound effects, click feedback, and offline earnings (50% production, capped at eight hours).
-- Four additional games hosted entirely in this repository: Neon Snake, 2048, Orbit Breaker, and Match Point. Mouse, touch, and keyboard controls are included where appropriate. Games have saved personal bests and fullscreen support.
+- Jon Clicker Deluxe with improvements: eight click upgrades, eight auto machines, seven permanent soul upgrades, rebirth and super-rebirth progression, ascensions, twelve achievements, gems, daily gifts, four cosmetic looks, sound effects, click feedback, and offline earnings (50% production, capped at eight hours).
+- Four built-in arcade games: Neon Snake, 2048, Orbit Breaker, and Match Point. Mouse, touch, and keyboard controls are included where appropriate. Games have saved personal bests and fullscreen support.
 - Lime, Violet, Ocean and Daylight themes; reduced-motion and sound controls. Preferences are saved in the browser and synchronized between tabs.
 - The user's original Belmont County desktop weather station is adapted under `weather/`. `wallpaper.html` is its dedicated app, and Customize can enable it as the animated site background. Includes actual radar, station observations, forecasts, forecast details, feed health, and NWS alerts. It requires internet and the upstream services to be available.
 
-### Exact third-party games: integration blocker
+### Games that play here
 
-The requested Krillion, Drive Mad, Happy Wheels and Getaway Shootout currently have explicitly labeled publisher launchers, not fake embedded players. **This does not yet meet the later requirement that every named game run inside the GitHub Pages site.**
+The catalog has 16 games, all played within Jon Arcade. Drive Mad, Krillion, and Happy Wheels publisher launchers were removed. Getaway Shootout now uses the downloaded Unity build inside the site's game player.
 
-On December 15, 2026, the official endpoints returned these restrictions:
+The imported selection from the downloaded collection is Racer, Hextris, Space Invaders, Chrome Dino, Flappy Bird, BreakLock, Tic Tac Toe, Radius Raid, Stack, and Tetris. Sources and retained license files are recorded under `hosted-games/SOURCES.txt`. Wordle was excluded because the supplied copy did not render a working game; Doodle Jump was excluded because the supplied copy depends on missing external images.
 
-| Game | Official endpoint | Observed restriction |
-| --- | --- | --- |
-| Krillion | https://krillion.io/ | `X-Frame-Options: SAMEORIGIN`, `frame-ancestors 'self'` |
-| Drive Mad | https://poki.com/en/g/drive-mad | CSP frame ancestors exclude GitHub Pages |
-| Getaway Shootout | https://poki.com/en/g/getaway-shootout | CSP frame ancestors exclude GitHub Pages |
-| Happy Wheels | https://totaljerkface.com/happy_wheels.tjf | `X-Frame-Options: SAMEORIGIN` |
+Imported games use local assets and an in-page player with restart, fullscreen, and per-game controls. Their pages block third-party network resources; optional analytics and remote decorations were removed. Unity's optional analytics attempts are blocked without modifying its engine binaries. Getaway Shootout needs WebGL and a desktop keyboard; Racer, Space Invaders, Radius Raid, and Tetris also expect desktop controls. Games retain their own audio settings.
 
-GitHub Pages is a static host and cannot override another site's frame policy. These four require publisher-approved embed URLs or authorized self-hostable builds to preserve the exact games. Alternatively, independently created games can be hosted locally under distinct names after that scope is accepted. Do not strip domain locks, proxy around these restrictions, or describe the outbound launchers as locally playable.
+### Jon Clicker Deluxe, restored
 
-Sources: [Krillion](https://krillion.io/), [Drive Mad on Poki](https://poki.com/en/g/drive-mad), [Getaway Shootout on Poki](https://poki.com/en/g/getaway-shootout), [Happy Wheels](https://totaljerkface.com/happy_wheels.tjf).
+The Clicker returns to the original photo backdrop, floating Jon image, stats, three simultaneous shop columns, Buy 1/5/10 buttons, download/upload controls, Forrest secret, and Jon Rain. It keeps the V2 save engine, original progression and save key, offline earnings, permanent upgrades, and backup protections. Achievements, skins, daily gifts, and ascensions live in an optional improvements section below the original-style shops. The current save is backed up as `jonClickerBackupBeforeClassic` before first opening the restored layout.
 
 ## Save compatibility and restoration
 
@@ -73,6 +68,7 @@ Browser regression checks use `playwright-core` and a locally installed browser.
 ```sh
 npm install
 npm run test:browser
+npm run test:hosted
 ```
 
 On Windows the browser test defaults to the standard Microsoft Edge path. Elsewhere, set `BROWSER_EXECUTABLE` to the installed Chromium or Chrome executable. `PLAYWRIGHT_MODULE` can point to an existing Playwright Core installation. QA screenshots and JSON results are written to ignored `qa-output/`.
