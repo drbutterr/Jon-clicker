@@ -41,3 +41,5 @@ body.theme-light{--bg:#f4f1ec;--surface:#fff;--surface2:#ebe7e0;--line:#d8d4ce;-
 
 /* Keep cover artwork completely clear. */
 .game-cover img,.game-card:hover .game-cover img{filter:none}.card-heading{display:flex;align-items:center;gap:8px}.card-heading h3{flex:1;min-width:0}.card-heading .favorite{position:relative;inset:auto;flex:0 0 27px;width:27px;height:27px;margin:0;background:var(--surface2);border-color:var(--line);color:var(--muted);backdrop-filter:none;z-index:3}.card-heading .favorite.saved{color:var(--accent)}.cover-overlay,.game-cover .card-badge{display:none!important}
+
+#player-wasd[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}@media(max-width:650px){#player .player-bar{flex-wrap:wrap}#player .player-bar>div:first-child{flex:1 0 100%}#player .player-bar>div:last-child{display:flex;flex-wrap:wrap;gap:5px}#player.browser-fill .player-bar h2{max-width:100%}}

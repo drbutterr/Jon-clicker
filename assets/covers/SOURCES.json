@@ -628,11 +628,59 @@
     "note": "Original online game artwork from the supplied collection."
   },
   {
-    "id": "parkingmaster",
-    "name": "Parking Master 5.0",
-    "url": "https://github.com/user-attachments/assets/3b830101-8ef4-40c6-8d04-d4becdc0fde9",
-    "page": "https://github.com/Parking-Master/Parking-Master-5.0",
-    "file": "assets/covers/parking-master.webp",
-    "note": "Original developer screenshot from the project README, cropped to a card."
+    "id": "american-racing",
+    "name": "American Racing",
+    "url": "https://prod.addictinggames.com/sites/default/files/american-racing_sp.png",
+    "page": "https://www.addictinggames.com/car/american-racing",
+    "file": "assets/covers/american-racing.webp",
+    "note": "Original publisher online game artwork, downloaded locally."
+  },
+  {
+    "id": "american-racing-2",
+    "name": "American Racing 2",
+    "url": "https://prod.addictinggames.com/sites/default/files/american-racing-2_sp.png",
+    "page": "https://www.addictinggames.com/car/american-racing-2",
+    "file": "assets/covers/american-racing-2.webp",
+    "note": "Original publisher online game artwork, downloaded locally."
+  },
+  {
+    "id": "formula-racer-2012",
+    "name": "Formula Racer 2012",
+    "url": "https://prod.addictinggames.com/sites/default/files/formularacer2012_sp.png",
+    "page": "https://www.addictinggames.com/car/formula-racer-2012",
+    "file": "assets/covers/formula-racer-2012.webp",
+    "note": "Original publisher online game artwork, downloaded locally."
+  },
+  {
+    "id": "grand-prix-go",
+    "name": "Grand Prix Go",
+    "url": "https://prod.addictinggames.com/sites/default/files/grandprixgo_sp.png",
+    "page": "https://www.addictinggames.com/car/grand-prix-go",
+    "file": "assets/covers/grand-prix-go.webp",
+    "note": "Original publisher online game artwork, downloaded locally."
+  },
+  {
+    "id": "grand-prix-go-2",
+    "name": "Grand Prix Go 2",
+    "url": "https://prod.addictinggames.com/sites/default/files/grand-prix-go-2_sp.png",
+    "page": "https://www.addictinggames.com/car/grand-prix-go-2",
+    "file": "assets/covers/grand-prix-go-2.webp",
+    "note": "Original publisher online game artwork, downloaded locally."
+  },
+  {
+    "id": "heat-rush-usa",
+    "name": "Heat Rush USA",
+    "url": "https://prod.addictinggames.com/sites/default/files/heat-rush-usa_sp.png",
+    "page": "https://www.addictinggames.com/car/heat-rush-usa",
+    "file": "assets/covers/heat-rush-usa.webp",
+    "note": "Original publisher online game artwork, downloaded locally."
+  },
+  {
+    "id": "blockblast",
+    "name": "Block Blast — Classic",
+    "url": "https://www.hoodamath.com/large/blockblast_300x225.jpg",
+    "page": "https://github.com/negriniainda/block-blast-classic",
+    "file": "assets/covers/block-blast.webp",
+    "note": "Online Block Blast illustrative game art. Hosted game is the separately credited independent HTML fan edition."
   }
 ]

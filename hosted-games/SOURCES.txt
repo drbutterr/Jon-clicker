@@ -141,3 +141,15 @@ Original Git blob verified before staging. Retains self-contained engine, game d
 PARKING MASTER 5.0 — original single-player browser game
 https://github.com/Parking-Master/Parking-Master-5.0/tree/716ce4615f38289618c19b5c09c0dd44df417725
 Original creator Parking Master, MIT license retained. Local single-player integration: relative assets, local guest adapter, local start/help page, removed optional analytics and namespaced storage. Original 3D models, physics, levels and credits retained. Online accounts, lobbies, leaderboard and cloud rewards are unavailable. Notiflix 3.2.8 (MIT) is bundled locally with license. Detailed source: parking-master/SOURCE.json.
+
+RACING COLLECTION — six classic browser games
+American Racing; American Racing 2; Formula Racer 2012; Grand Prix Go; Grand Prix Go 2; Heat Rush USA. TurboNuke / LongAnimals / RobotJam. Original binaries downloaded from TurboNuke and AddictingGames distribution URLs. Local HTML player uses the already bundled Ruffle emulator; binaries and original credits are retained. Detailed URLs and SHA-256 hashes: racing/*/SOURCE.json. These are stock-car, circuit and road racing games, not official NASCAR releases or verified Coolmath-hosted editions.
+
+BLOCK BLAST — CLASSIC FAN EDITION
+https://github.com/negriniainda/block-blast-classic/tree/632c7b148c83776caa91a203c9f160f9234052c1
+Independent MIT-licensed HTML implementation; original license/README retained. Original game logic preserved; namespaced browser storage, attribution/fan label and local-resource policy added. Separate from the official mobile app.
+
+KRILLION ONLINE ROOM SERVICE
+The previous PeerJS direct-connection layer is no longer active. Online Play now uses the owned HTTPS room service documented in services/krillion-room-relay/README.md. Host-side game rules, live typing, turn order, room settings and optional lives are preserved. Public deployment was explicitly authorized by the user.
+
+REMOVAL: Parking Master 5.0 is no longer shipped. Original source and restoration backup remain outside this repository and in Git history.

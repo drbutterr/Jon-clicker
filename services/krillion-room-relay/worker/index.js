@@ -1,0 +1,39 @@
+const ORIGINS=new Set(['https://drbutterr.github.io','http://127.0.0.1:4173']);
+const LIFE=7200000,ID=/^[a-zA-Z0-9-]{1,90}$/,CODE=/^[A-Z2-9]{8}$/;
+const json=(data,status=200)=>new Response(JSON.stringify(data),{status,headers:{'content-type':'application/json','cache-control':'no-store'}});
+async function digest(text){return [...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(text)))].map(n=>n.toString(16).padStart(2,'0')).join('')}
+const secret=()=>crypto.randomUUID()+crypto.randomUUID();
+async function put(db,room,to,from,event){await db.prepare('INSERT INTO messages(room,to_id,from_id,payload,created_at) VALUES(?,?,?,?,?)').bind(room,to,from,JSON.stringify(event),Date.now()).run()}
+async function api(request,env){
+ const url=new URL(request.url),db=env.DB,now=Date.now();
+ if(url.pathname==='/health')return json({ok:true,service:'Jon Arcade room relay',transport:'HTTPS polling',version:1});
+ if(url.pathname==='/')return new Response('<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Jon Arcade room service</title><style>body{background:#101722;color:#f5f3e8;font:18px/1.7 system-ui;max-width:650px;margin:12vh auto;padding:24px}a{color:#ffd08b}</style><h1>Jon Arcade room service</h1><p>This service connects Krillion Fan Edition players over HTTPS. Start a room from Jon Arcade and share its code with friends.</p><p>Names, answers, live typing and scores are shared with your room. Use a nickname and avoid personal information. Room data is temporary and expires automatically.</p><a href="https://drbutterr.github.io/Jon-clicker/#play-krillionfan">Open Jon Arcade</a></html>',{headers:{'content-type':'text/html;charset=utf-8'}});
+ let body={};if(request.method==='POST'){if(Number(request.headers.get('content-length'))>65536)return json({error:'Message too large'},413);const raw=await request.text();if(raw.length>65536)return json({error:'Message too large'},413);try{body=JSON.parse(raw)}catch{return json({error:'Invalid JSON'},400)}}
+ const room=String(body.room||url.searchParams.get('room')||''),id=String(body.id||url.searchParams.get('id')||'');if(!CODE.test(room)||!ID.test(id))return json({error:'Invalid room or player'},400);
+ if(url.pathname==='/api/create'&&request.method==='POST'){
+  if(id!=='jon-krillion-room-v1-'+room)return json({error:'Invalid host'},400);
+  await db.batch([db.prepare('DELETE FROM messages WHERE created_at<?').bind(now-120000),db.prepare('DELETE FROM peers WHERE room IN (SELECT code FROM rooms WHERE expires_at<?)').bind(now),db.prepare('DELETE FROM rooms WHERE expires_at<?').bind(now)]);
+  const count=await db.prepare('SELECT count(*) AS n FROM rooms WHERE created_at>?').bind(now-60000).first();if(count.n>=30)return json({error:'Too many rooms being created. Try again shortly.'},429);
+  const token=secret();try{await db.batch([db.prepare('INSERT INTO rooms(code,host_id,created_at,expires_at) VALUES(?,?,?,?)').bind(room,id,now,now+LIFE),db.prepare('INSERT INTO peers(room,id,token,seen_at,closed) VALUES(?,?,?,?,0)').bind(room,id,await digest(token),now)])}catch{return json({error:'Room code is already in use'},409)}return json({id,token});
+ }
+ const found=await db.prepare('SELECT * FROM rooms WHERE code=? AND expires_at>?').bind(room,now).first();if(!found)return json({error:'Room not found or closed'},410);
+ if(url.pathname==='/api/join'&&request.method==='POST'){
+  const host=await db.prepare('SELECT seen_at FROM peers WHERE room=? AND id=? AND closed=0').bind(room,found.host_id).first();if(!host||host.seen_at<now-60000)return json({error:'The host is offline'},410);
+  const count=await db.prepare('SELECT count(*) AS n FROM peers WHERE room=? AND closed=0').bind(room).first();if(count.n>=8)return json({error:'Room is full'},409);
+  const token=secret();try{await db.prepare('INSERT INTO peers(room,id,token,seen_at,closed) VALUES(?,?,?,?,0)').bind(room,id,await digest(token),now).run()}catch{return json({error:'Player already joined'},409)}await put(db,room,found.host_id,id,{kind:'connect'});return json({id,token});
+ }
+ const token=request.headers.get('authorization')?.replace(/^Bearer /,'')||'';if(token.length>200)return json({error:'Invalid token'},401);
+ const player=await db.prepare('SELECT * FROM peers WHERE room=? AND id=? AND token=? AND closed=0').bind(room,id,await digest(token)).first();if(!player)return json({error:'Room access expired'},401);
+ await db.prepare('UPDATE peers SET seen_at=? WHERE room=? AND id=? AND seen_at<?').bind(now,room,id,now-3000).run();
+ if(url.pathname==='/api/poll'&&request.method==='GET'){
+  if(id!==found.host_id){const host=await db.prepare('SELECT seen_at FROM peers WHERE room=? AND id=? AND closed=0').bind(room,found.host_id).first();if(!host||host.seen_at<now-60000)return json({error:'The host disconnected'},410)}else{const stale=await db.prepare('SELECT id FROM peers WHERE room=? AND id<>? AND closed=0 AND seen_at<?').bind(room,id,now-45000).all();for(const p of stale.results){await db.prepare('UPDATE peers SET closed=1 WHERE room=? AND id=?').bind(room,p.id).run();await put(db,room,id,p.id,{kind:'close'})}}
+  const after=Number(url.searchParams.get('after')||0);if(!Number.isSafeInteger(after)||after<0)return json({error:'Invalid cursor'},400);await db.prepare('DELETE FROM messages WHERE room=? AND to_id=? AND seq<=?').bind(room,id,after).run();const rows=await db.prepare('SELECT seq,from_id,payload FROM messages WHERE room=? AND to_id=? AND seq>? ORDER BY seq LIMIT 100').bind(room,id,after).all();return json({messages:rows.results.map(row=>({seq:row.seq,from:row.from_id,event:JSON.parse(row.payload)}))});
+ }
+ if(url.pathname==='/api/send'&&request.method==='POST'){
+  const items=body.messages;if(!Array.isArray(items)||items.length>8)return json({error:'Invalid messages'},400);const recent=await db.prepare('SELECT count(*) AS n FROM messages WHERE room=? AND from_id=? AND created_at>?').bind(room,id,now-1000).first();if(recent.n>80)return json({error:'Please slow down'},429);
+  const statements=[];for(const item of items){if(!ID.test(String(item.to||''))||!item.event||typeof item.event!=='object'||JSON.stringify(item.event).length>32768)return json({error:'Invalid message'},400);if(id!==found.host_id&&item.to!==found.host_id)return json({error:'Guests can only send to the host'},403);const target=await db.prepare('SELECT id FROM peers WHERE room=? AND id=? AND closed=0').bind(room,item.to).first();if(target)statements.push(db.prepare('INSERT INTO messages(room,to_id,from_id,payload,created_at) VALUES(?,?,?,?,?)').bind(room,item.to,id,JSON.stringify(item.event),now))}if(statements.length)await db.batch(statements);return json({ok:true});
+ }
+ if(url.pathname==='/api/leave'&&request.method==='POST'){await db.prepare('UPDATE peers SET closed=1 WHERE room=? AND id=?').bind(room,id).run();if(id===found.host_id)await db.prepare('UPDATE rooms SET expires_at=? WHERE code=?').bind(now,room).run();else await put(db,room,found.host_id,id,{kind:'close'});return json({ok:true})}
+ return json({error:'Not found'},404);
+}
+export default {async fetch(request,env){const origin=request.headers.get('origin'),headers={'access-control-allow-origin':ORIGINS.has(origin)?origin:'https://drbutterr.github.io','access-control-allow-methods':'GET, POST, OPTIONS','access-control-allow-headers':'Content-Type, Authorization','access-control-max-age':'600',vary:'Origin','cache-control':'no-store','x-content-type-options':'nosniff'};if(origin&&!ORIGINS.has(origin))return json({error:'Origin not allowed'},403);if(request.method==='OPTIONS')return new Response(null,{status:204,headers});let response;try{response=await api(request,env)}catch{response=json({error:'Room service unavailable. Please retry.'},503)}for(const [k,v]of Object.entries(headers))response.headers.set(k,v);return response}};

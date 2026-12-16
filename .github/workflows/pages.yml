@@ -17,8 +17,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      - run: node --test tests/core.test.mjs tests/static.test.mjs tests/room-rules.test.mjs
-      - run: node --check app.js && node --check games.js && node --check core.js && node --check wallpaper.js && node --check catalog.js && node --check classic-clicker.js && node --check keyboard.js && node --check hosted-games/krillion-fan/js/rooms.js
+      - run: node --test tests/core.test.mjs tests/static.test.mjs tests/room-rules.test.mjs services/krillion-room-relay/tests/relay.test.mjs
+      - run: node --check app.js && node --check games.js && node --check core.js && node --check wallpaper.js && node --check catalog.js && node --check classic-clicker.js && node --check keyboard.js && node --check hosted-games/krillion-fan/js/rooms.js && node --check hosted-games/krillion-fan/js/relay-peer.js
   build:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: validate

@@ -1,16 +1,88 @@
 // Game sources and original creators: hosted-games/SOURCES.txt
 export const catalog=[
   {
-    "id": "parkingmaster",
-    "name": "Parking Master 5.0",
-    "category": "Driving",
-    "tag": "Single player",
-    "color": "#66958a",
+    "id": "blockblast",
+    "name": "Block Blast — Classic",
+    "category": "Puzzle",
+    "tag": "Fan edition",
+    "color": "#4b58a7",
+    "art": "2048",
+    "description": "An independent HTML Block Blast fan edition by negriniainda. Fit pieces onto an 8×8 board and clear full rows and columns.",
+    "controls": "Drag a piece from the tray onto the grid. Complete rows or columns to clear them. Includes mouse/touch, pause, restart and a saved best score. Independent fan edition, separate from the mobile app.",
+    "src": "hosted-games/block-blast/index.html",
+    "cover": "assets/covers/block-blast.webp"
+  },
+  {
+    "id": "american-racing",
+    "name": "American Racing",
+    "category": "Racing",
+    "tag": "Stock-car racing",
+    "color": "#8e3e39",
     "art": "racer",
-    "description": "A 3D parking simulator by Parking Master with original single-player levels, physics, and cockpit views.",
-    "controls": "Click Start driving. Up accelerates, Left/Right steer, B brakes, D selects drive, R reverse, P park, Enter confirms parking, V changes view. If WASD mapping is on, use the on-screen D shifter. Desktop keyboard recommended; online accounts/lobbies unavailable.",
-    "src": "hosted-games/parking-master/index.html",
-    "cover": "assets/covers/parking-master.webp"
+    "description": "Full-contact stock-car racing, crowded fields and upgrades from TurboNuke. A classic browser game, separate from official NASCAR games.",
+    "controls": "Click Start game, then the original Continue / Play button. Use arrow keys or WASD to drive; X / Space boosts where the game supports it. Follow each event’s original instructions. Classic game in an HTML player; original credits retained.",
+    "src": "hosted-games/racing/american-racing/index.html",
+    "cover": "assets/covers/american-racing.webp"
+  },
+  {
+    "id": "american-racing-2",
+    "name": "American Racing 2",
+    "category": "Racing",
+    "tag": "Stock-car racing",
+    "color": "#8e3e39",
+    "art": "racer",
+    "description": "Full-contact stock-car racing, crowded fields and upgrades from TurboNuke. A classic browser game, separate from official NASCAR games.",
+    "controls": "Click Start game, then the original Continue / Play button. Use arrow keys or WASD to drive; X / Space boosts where the game supports it. Follow each event’s original instructions. Classic game in an HTML player; original credits retained.",
+    "src": "hosted-games/racing/american-racing-2/index.html",
+    "cover": "assets/covers/american-racing-2.webp"
+  },
+  {
+    "id": "formula-racer-2012",
+    "name": "Formula Racer 2012",
+    "category": "Racing",
+    "tag": "Classic racer",
+    "color": "#8e3e39",
+    "art": "racer",
+    "description": "Classic circuit or road racing by TurboNuke / LongAnimals / RobotJam. Race, earn upgrades and follow the original event calendar.",
+    "controls": "Click Start game, then the original Continue / Play button. Use arrow keys or WASD to drive; X / Space boosts where the game supports it. Follow each event’s original instructions. Classic game in an HTML player; original credits retained.",
+    "src": "hosted-games/racing/formula-racer-2012/index.html",
+    "cover": "assets/covers/formula-racer-2012.webp"
+  },
+  {
+    "id": "grand-prix-go",
+    "name": "Grand Prix Go",
+    "category": "Racing",
+    "tag": "Classic racer",
+    "color": "#8e3e39",
+    "art": "racer",
+    "description": "Classic circuit or road racing by TurboNuke / LongAnimals / RobotJam. Race, earn upgrades and follow the original event calendar.",
+    "controls": "Click Start game, then the original Continue / Play button. Use arrow keys or WASD to drive; X / Space boosts where the game supports it. Follow each event’s original instructions. Classic game in an HTML player; original credits retained.",
+    "src": "hosted-games/racing/grand-prix-go/index.html",
+    "cover": "assets/covers/grand-prix-go.webp"
+  },
+  {
+    "id": "grand-prix-go-2",
+    "name": "Grand Prix Go 2",
+    "category": "Racing",
+    "tag": "Classic racer",
+    "color": "#8e3e39",
+    "art": "racer",
+    "description": "Classic circuit or road racing by TurboNuke / LongAnimals / RobotJam. Race, earn upgrades and follow the original event calendar.",
+    "controls": "Click Start game, then the original Continue / Play button. Use arrow keys or WASD to drive; X / Space boosts where the game supports it. Follow each event’s original instructions. Classic game in an HTML player; original credits retained.",
+    "src": "hosted-games/racing/grand-prix-go-2/index.html",
+    "cover": "assets/covers/grand-prix-go-2.webp"
+  },
+  {
+    "id": "heat-rush-usa",
+    "name": "Heat Rush USA",
+    "category": "Racing",
+    "tag": "Classic racer",
+    "color": "#8e3e39",
+    "art": "racer",
+    "description": "Classic circuit or road racing by TurboNuke / LongAnimals / RobotJam. Race, earn upgrades and follow the original event calendar.",
+    "controls": "Click Start game, then the original Continue / Play button. Use arrow keys or WASD to drive; X / Space boosts where the game supports it. Follow each event’s original instructions. Classic game in an HTML player; original credits retained.",
+    "src": "hosted-games/racing/heat-rush-usa/index.html",
+    "cover": "assets/covers/heat-rush-usa.webp"
   },
   {
     "id": "subwaysurfers",
@@ -31,9 +103,9 @@ export const catalog=[
     "tag": "Fan edition",
     "color": "#16485b",
     "art": "memory",
-    "description": "Rare-answer trivia by sammypars, with independent questions, local scores, and turn-based Nearby Play. Watch opponents type live during their turn.",
-    "controls": "Single player: choose a mode and type an answer. Nearby Play: create a room, share its code with 1–7 friends, and take turns. Everyone sees the current answer live as you type. Internet is needed to connect; some networks block direct connections. Independent fan edition; no official daily scores.",
-    "src": "hosted-games/krillion-fan/index.html?v=nearby-play-20261216",
+    "description": "Rare-answer trivia by sammypars, with independent questions, local scores, and turn-based Online Play. Watch opponents type live during their turn.",
+    "controls": "Single player: choose a mode and type an answer. Online Play: create a room, share its code with 1–7 friends, and take turns. Everyone sees the current answer live as you type. Internet is needed to connect; rooms use a hosted HTTPS service across networks. Independent fan edition; no official daily scores.",
+    "src": "hosted-games/krillion-fan/index.html?v=racing-online-20261216",
     "cover": "assets/covers/krillion-fan.webp"
   },
   {

@@ -1,0 +1,7 @@
+{
+  "source": "https://github.com/negriniainda/block-blast-classic",
+  "commit": "632c7b148c83776caa91a203c9f160f9234052c1",
+  "license": "MIT",
+  "edition": "Independent classic HTML fan edition, not the official mobile app",
+  "changes": "Namespaced local storage, added attribution/fan label and local-resource policy. Original game logic retained."
+}
