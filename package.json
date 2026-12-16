@@ -15,7 +15,9 @@
     "test:collections": "node tests/collections.test.mjs",
     "test:design": "node tests/arcade-design.test.mjs",
     "test:versions": "node tests/version-additions.test.mjs",
-    "test:papas": "node tests/papas-play.test.mjs"
+    "test:papas": "node tests/papas-play.test.mjs",
+    "test:player": "node tests/browser-player.test.mjs",
+    "test:web-games": "node tests/new-web-games.test.mjs"
   },
   "devDependencies": {
     "playwright-core": "1.65.2"

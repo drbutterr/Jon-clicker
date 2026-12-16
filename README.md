@@ -22,7 +22,7 @@ Open http://127.0.0.1:4173. Use HTTP rather than opening `index.html` directly: 
 
 ### Games that play here
 
-The catalog has 80 games, all played within Jon Arcade. The former Drive Mad outside-site launcher was replaced by a local playable HTML build. Krillion and Happy Wheels publisher launchers remain removed. Getaway Shootout now uses the downloaded Unity build inside the site's game player.
+The catalog has 82 games, all played within Jon Arcade. The former Drive Mad outside-site launcher was replaced by a local playable HTML build. The old outside-site launchers are replaced by locally hosted Happy Wheels classic demo and a clearly labeled Krillion fan edition. Getaway Shootout now uses the downloaded Unity build inside the site's game player.
 
 The imported selection from the downloaded collection is Racer, Hextris, Space Invaders, Chrome Dino, Flappy Bird, BreakLock, Tic Tac Toe, Radius Raid, Stack, and Tetris. Sources and retained license files are recorded under `hosted-games/SOURCES.txt`. Wordle was excluded because the supplied copy did not render a working game; Doodle Jump was excluded because the supplied copy depends on missing external images.
 
@@ -44,9 +44,17 @@ The pack's Blumgi Rocket, Retro Bowl, Table Tennis World Tour, and Big Ice Tower
 
 Every non-Jon card now uses a downloaded image sourced online. Jon's existing cover remains unchanged. Image URLs, source pages, and illustrative-art notes are recorded in `assets/covers/SOURCES.json`. Images are hosted locally, so card rendering does not depend on a third-party image server. Settings show “Created by drbutterr & ChatGPT” and retain original game/image credits.
 
+### Browser-sized player, Happy Wheels, and Krillion
+
+Games open in a player that fills the browser viewport without calling the Fullscreen API. A compact header offers Controls, Windowed/Fill browser, Fullscreen, and Close. Controls reveals instructions and Restart. Fullscreen is a separate opt-in: hosted games fullscreen the iframe itself; native games fullscreen their game mount. Escape returns from true fullscreen to the browser-sized player. Games retain their own aspect ratio and internal responsive behavior.
+
+Happy Wheels is the classic v1.10 demo, hosted through the shared Ruffle HTML player. Its included featured levels and original credits are retained; this is not the current full HTML5 release or its online user-level service. The original SWF was extracted unchanged from the supplied offline pack after checking its Git blob hash. Sources: hosted-games/happy-wheels/SOURCE.json.
+
+Krillion — Fan Edition is sammypars’s independent question bank and game implementation, clearly separated from the official krillion.io daily game. The hosted copy uses local assets, local progress, and a visible fan-edition notice. The source project’s external leaderboard adapter and service worker registration are disabled in this copy; nicknames and scores stay on this device. The original source README and font licenses are preserved. Source commit: 65ce7701772c57b244e07e0fd93b43dafcd2026e at https://github.com/sammypars/Krillion.
+
 ### Collection edition and visual refresh
 
-The arcade now contains 80 games. The new Discover page features Drive Mad, a dedicated Jon Clicker card, collection shortcuts, recent games, and an organized library with live counts. Collection/category filters combine with search, favorites, sorting, and history. The responsive layout uses a compact navigation rail on tablets and a drawer on phones; Daylight and the existing color themes remain available. Original Clicker controls and save migrations are preserved.
+The arcade now contains 82 games. The new Discover page features Drive Mad, a dedicated Jon Clicker card, collection shortcuts, recent games, and an organized library with live counts. Collection/category filters combine with search, favorites, sorting, and history. The responsive layout uses a compact navigation rail on tablets and a drawer on phones; Daylight and the existing color themes remain available. Original Clicker controls and save migrations are preserved.
 
 **Papa’s collection (17):** all 14 original restaurant web games — Pizzeria, Burgeria, Taco Mia!, Freezeria, Pancakeria, Wingeria, Hot Doggeria, Cupcakeria, Pastaria, Donuteria, Cheeseria, Bakeria, Sushiria, and Scooperia — plus Papa Louie 1, 2, and 3. Flipline explicitly supplies these games for other sites at https://www.flipline.com/freegames.html. Their original SWFs and gameinfo files are unchanged. A local HTML player uses shared Ruffle 0.8.0, with its MIT/Apache licenses and verified npm package integrity. Start game enables audio; original splash screens, credits, and game menus remain intact. These are classic web editions, not the newer paid mobile or Deluxe releases. Progress is local to the browser and the game’s own save slots.
 

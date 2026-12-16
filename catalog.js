@@ -1,5 +1,29 @@
-// All games play inside Jon Arcade. Original creators retain their credits.
+// Game sources and original creators: hosted-games/SOURCES.txt
 export const catalog=[
+  {
+    "id": "krillionfan",
+    "name": "Krillion — Fan Edition",
+    "category": "Trivia",
+    "tag": "Fan edition",
+    "color": "#16485b",
+    "art": "memory",
+    "description": "A fan-made rare-answer trivia dive by sammypars, with its own question bank and local scores. Separate from the official krillion.io daily game.",
+    "controls": "Choose a mode, type an answer, and press Enter. Rare answers score more. This fan edition has independent questions and local saves; no official daily scores or online leaderboards.",
+    "src": "hosted-games/krillion-fan/index.html",
+    "cover": "assets/covers/krillion-fan.webp"
+  },
+  {
+    "id": "happywheels",
+    "name": "Happy Wheels",
+    "category": "Driving",
+    "tag": "Classic demo",
+    "color": "#6b7d47",
+    "art": "racer",
+    "description": "Jim Bonacci’s classic physics obstacle game in a local HTML player. This is the classic browser demo; online user levels are not included.",
+    "controls": "Click Start game. Use arrow keys to drive, Space for the main action, and Z to eject. Follow the original character controls. Classic demo levels only.",
+    "src": "hosted-games/happy-wheels/index.html",
+    "cover": "assets/covers/happy-wheels.webp"
+  },
   {
     "id": "bitlife",
     "name": "BitLife",

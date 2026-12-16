@@ -602,5 +602,21 @@
     "page": "https://github.com/brunoiscool2/unblockedgames",
     "file": "assets/covers/bitlife.webp",
     "note": "Artwork included with the downloaded browser game collection."
+  },
+  {
+    "id": "happywheels",
+    "name": "Happy Wheels",
+    "url": "https://imgs.crazygames.com/games/happy-wheels/cover-1688034516340.png",
+    "page": "https://www.crazygames.com/game/happy-wheels",
+    "file": "assets/covers/happy-wheels.webp",
+    "note": "Original online game artwork."
+  },
+  {
+    "id": "krillionfan",
+    "name": "Krillion — Fan Edition",
+    "url": "https://raw.githubusercontent.com/sammypars/Krillion/65ce7701772c57b244e07e0fd93b43dafcd2026e/assets/icon-512.png",
+    "page": "https://github.com/sammypars/Krillion",
+    "file": "assets/covers/krillion-fan.webp",
+    "note": "Original artwork supplied with this fan-made edition."
   }
 ]

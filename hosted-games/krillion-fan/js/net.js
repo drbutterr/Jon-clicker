@@ -1,0 +1,2 @@
+// Local-only adapter: this copy never connects to the source author's server.
+(()=>{const disabled=async()=>{throw new Error('This fan edition stores scores on this device only.');};window.KNet={register:async name=>({id:'local',token:'local',name}),rename:async(id,token,name)=>({id,token,name}),daily:async()=>[],dailyCount:async()=>0,endless:async()=>[],answerStats:async()=>({answers:[],plays:0}),submitDaily:disabled,submitEndless:disabled,suggest:disabled};})();

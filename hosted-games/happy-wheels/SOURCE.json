@@ -1,0 +1,7 @@
+{
+  "creator": "Jim Bonacci / Fancy Force",
+  "source": "https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/happy-wheels.html",
+  "originalGitBlob": "34bf2be5915ea0a12380539e5100e89d395b3376",
+  "swfSha256": "53a4939e8d0b94c5f46036a45ab97a784995c61570d8462e60304e5276b1331f",
+  "note": "Original embedded SWF extracted without modification; local HTML wrapper uses the shared Ruffle emulator."
+}
