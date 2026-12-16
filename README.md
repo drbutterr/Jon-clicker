@@ -64,7 +64,7 @@ Drive Mad is hosted under `hosted-games/drive-mad/` from the pinned BluePotato10
 
 ### PolyTrack
 
-PolyTrack 0.5.2 is hosted locally under `hosted-games/polytrack/`, with browser assets downloaded directly from Kodub’s official versioned host. The game retains its original bundles, links, and automatic unofficial notice; its HTML adds the developer-documented reupload configuration and noindex metadata. The arcade displays Kodub attribution, an official-game link, and the terms. WASD/arrows drive, R/Enter resets, and T/Backspace restarts. WebGL is required; online services depend on Kodub and may be unavailable on this host. The cover uses Kodub’s original online artwork. The arcade now has 80 games.
+PolyTrack 0.5.2 is hosted locally under `hosted-games/polytrack-0.5.2/`, with browser assets downloaded directly from Kodub’s official versioned host. The game retains its original bundles, links, and automatic unofficial notice; its HTML adds the developer-documented reupload configuration and noindex metadata. The arcade displays Kodub attribution, an official-game link, and the terms. WASD/arrows drive, R/Enter resets, and T/Backspace restarts. WebGL is required; online services depend on Kodub and may be unavailable on this host. The cover uses Kodub’s original online artwork. The arcade now has 80 games.
 
 ### Jon Clicker Deluxe, restored
 

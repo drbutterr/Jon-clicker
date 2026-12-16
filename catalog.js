@@ -521,7 +521,7 @@ export const catalog=[
     "art": "racer",
     "description": "The older PolyTrack 0.5.2: classic time trials, loops, jumps, and a track editor. Created by Kodub; unofficial noncommercial reupload.",
     "controls": "PolyTrack 0.5.2. WASD / arrows to drive. R / Enter to reset; T / Backspace to restart; Space to pause. Online features may be unavailable.",
-    "src": "hosted-games/polytrack/index.html",
+    "src": "hosted-games/polytrack-0.5.2/index.html",
     "cover": "assets/covers/polytrack.webp"
   },
   {

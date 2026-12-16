@@ -119,4 +119,4 @@ POLYTRACK VERSION CHANGE — 0.5.2
 Current files: https://app-polytrack.kodub.com/0.5.2/
 Creator: Kodub. Official game: https://www.crazygames.com/game/polytrack
 Terms: https://www.kodub.com/terms/polytrack
-Replaces the 0.6.3 release listed above. The previous release is preserved outside the repo and in Git history. No engine code or outbound creator links were modified. Versioned source URLs and file hashes: polytrack/SOURCE.json.
+Replaces the 0.6.3 release listed above. The previous release is preserved outside the repo and in Git history. No engine code or outbound creator links were modified. Versioned source URLs and file hashes: polytrack-0.5.2/SOURCE.json.
