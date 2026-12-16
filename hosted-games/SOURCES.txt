@@ -95,3 +95,8 @@ Official source: https://app-polytrack.kodub.com/0.6.3/
 Official game: https://www.crazygames.com/game/polytrack
 Terms: https://www.kodub.com/terms/polytrack
 Downloaded from the official web host on 2026-12-15. Browser paths identified using StaticQuasar931/PolyTrack-0.6.3 at baa365faa7be059c746249f9d21e333652c89e78; all shipped game files fetched directly from Kodub. Original bundles, artwork, audio and outbound links retained. The HTML adds noindex and the developer-documented noncommercial reupload configuration. The automatic in-game unofficial notice remains intact. This copy is not affiliated with or endorsed by Kodub.com, CrazyGames, Poki or itch.io. Online services are not guaranteed on third-party hosts.
+
+Drive Mad — created by Martin Magni / Fancade.
+Source: https://github.com/BluePotato102/drive-mad/tree/8229656e85e8858ff44f6a15bdb46fe305a60714
+Official game: https://poki.com/en/g/drive-mad
+The downloaded engine, WebAssembly, game data and creator credit are retained. Hosted HTML removes the unrelated obfuscated Jump_Gamemonetize.js loader and adds noindex plus a local-resource policy. Original source is preserved outside the repository.

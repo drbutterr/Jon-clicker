@@ -1,7 +1,7 @@
-import {classicMarkup,classicShopMarkup} from './classic-clicker.js?v=polytrack-20261215';
-import {catalog} from './catalog.js?v=polytrack-20261215';
-import {SAVE_KEY,fresh,migrate,multipliers,earn,buy,rebirth,ascend,achievements,checkAchievements,offline,fmt} from './core.js?v=polytrack-20261215';
-import {launchGame} from './games.js?v=polytrack-20261215';
+import {classicMarkup,classicShopMarkup} from './classic-clicker.js?v=drive-mad-20261215';
+import {catalog} from './catalog.js?v=drive-mad-20261215';
+import {SAVE_KEY,fresh,migrate,multipliers,earn,buy,rebirth,ascend,achievements,checkAchievements,offline,fmt} from './core.js?v=drive-mad-20261215';
+import {launchGame} from './games.js?v=drive-mad-20261215';
 const $=s=>document.querySelector(s),main=$('#main');
 export function toast(message){const el=document.createElement('div');el.className='toast';el.textContent=message;$('#toasts').append(el);setTimeout(()=>el.remove(),4500);}
 const read=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key))??fallback}catch{return fallback}};

@@ -282,5 +282,13 @@
     "page": "https://www.kodub.com/apps/polytrack",
     "file": "assets/covers/polytrack.webp",
     "note": "Original cover artwork downloaded from Kodub’s official 0.6.3 web build."
+  },
+  {
+    "id": "drivemad",
+    "name": "Drive Mad",
+    "url": "https://raw.githubusercontent.com/BluePotato102/drive-mad/8229656e85e8858ff44f6a15bdb46fe305a60714/webapp/cover.jpg",
+    "page": "https://github.com/BluePotato102/drive-mad/tree/8229656e85e8858ff44f6a15bdb46fe305a60714",
+    "file": "assets/covers/drivemad.webp",
+    "note": "Drive Mad cover included with the downloaded web build."
   }
 ]

@@ -1,6 +1,18 @@
 // All listed games run within Jon Arcade. Image sources: assets/covers/SOURCES.json.
 export const catalog=[
 {
+  "id": "drivemad",
+  "name": "Drive Mad",
+  "category": "Racing",
+  "tag": "New",
+  "color": "#d7a951",
+  "art": "racer",
+  "description": "Martin Magni’s physics driving game. Balance the throttle, cross tricky obstacles, and keep your truck upright.",
+  "controls": "Arrow keys / WASD to drive forward and reverse, or use the touch controls. Click the game to focus. WebGL required.",
+  "src": "hosted-games/drive-mad/index.html",
+  "cover": "assets/covers/drivemad.webp"
+},
+{
   "id": "polytrack",
   "name": "PolyTrack",
   "category": "Racing",
