@@ -1,0 +1,7 @@
+{
+  "game": "Subway Surfers — Havana classic browser edition",
+  "creators": "SYBO / Kiloo",
+  "source": "https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/subway-surfers-havana.html",
+  "gitBlob": "370ab6751fe2a0d931b817a912668baad97a7f6e",
+  "changes": "Retained self-contained original game HTML, bundled engine, assets, credits and age selection. Removed optional missing loading slideshow and Torus webfont from bundled HTML loader; added local-resource policy and metadata. Original downloaded HTML preserved outside repo."
+}

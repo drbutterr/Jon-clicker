@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "start": "node server.mjs",
-    "test": "node --test tests/core.test.mjs tests/static.test.mjs",
+    "test": "node --test tests/core.test.mjs tests/static.test.mjs tests/room-rules.test.mjs",
     "test:browser": "node tests/browser.test.mjs",
     "test:hosted": "node tests/hosted.test.mjs",
     "test:expansion": "node tests/expansion.test.mjs",
@@ -17,7 +17,9 @@
     "test:versions": "node tests/version-additions.test.mjs",
     "test:papas": "node tests/papas-play.test.mjs",
     "test:player": "node tests/browser-player.test.mjs",
-    "test:web-games": "node tests/new-web-games.test.mjs"
+    "test:web-games": "node tests/new-web-games.test.mjs",
+    "test:nearby": "node tests/nearby-play.test.mjs",
+    "test:controls": "node tests/subway-and-controls.test.mjs"
   },
   "devDependencies": {
     "playwright-core": "1.65.2"

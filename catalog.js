@@ -1,15 +1,27 @@
 // Game sources and original creators: hosted-games/SOURCES.txt
 export const catalog=[
   {
+    "id": "subwaysurfers",
+    "name": "Subway Surfers",
+    "category": "Runner",
+    "tag": "Havana edition",
+    "color": "#5f8a9a",
+    "art": "racer",
+    "description": "Dash through Havana in this classic Subway Surfers browser build. Dodge trains, grab coins, and keep the run going.",
+    "controls": "Click or tap to start. Arrow keys or swipes (enable WASD → arrows in Customize) to change lanes, jump, and roll. Classic Havana browser edition.",
+    "src": "hosted-games/subway-surfers/index.html",
+    "cover": "assets/covers/subway-surfers.webp"
+  },
+  {
     "id": "krillionfan",
     "name": "Krillion — Fan Edition",
     "category": "Trivia",
     "tag": "Fan edition",
     "color": "#16485b",
     "art": "memory",
-    "description": "A fan-made rare-answer trivia dive by sammypars, with its own question bank and local scores. Separate from the official krillion.io daily game.",
-    "controls": "Choose a mode, type an answer, and press Enter. Rare answers score more. This fan edition has independent questions and local saves; no official daily scores or online leaderboards.",
-    "src": "hosted-games/krillion-fan/index.html",
+    "description": "Rare-answer trivia by sammypars, with independent questions, local scores, and turn-based Nearby Play. Watch opponents type live during their turn.",
+    "controls": "Single player: choose a mode and type an answer. Nearby Play: create a room, share its code with 1–7 friends, and take turns. Everyone sees the current answer live as you type. Internet is needed to connect; some networks block direct connections. Independent fan edition; no official daily scores.",
+    "src": "hosted-games/krillion-fan/index.html?v=nearby-play-20261216",
     "cover": "assets/covers/krillion-fan.webp"
   },
   {

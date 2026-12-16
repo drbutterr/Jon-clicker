@@ -130,3 +130,10 @@ KRILLION — FAN EDITION
 Fan implementation: sammypars, https://github.com/sammypars/Krillion/tree/65ce7701772c57b244e07e0fd93b43dafcd2026e
 Official original Krillion: https://krillion.io
 This is an independent fan-made question bank and game, not the official daily game. Original source README and bundled font licenses are retained. Hosted changes add visible attribution/fan notice, local-only score/profile storage, a local-resource policy and noindex; remove Google Fonts requests; replace the external leaderboard adapter with local-only behavior; and disable service worker registration in the embedded copy. The complete original source clone is preserved outside this repo.
+
+KRILLION NEARBY PLAY
+Custom turn-based room layer with live typing, host-authoritative answer scoring, optional lives and shared lobby settings. PeerJS 1.5.5: https://www.npmjs.com/package/peerjs and https://peerjs.com/ ; MIT license retained in krillion-fan/vendor/PeerJS-LICENSE. Package SHA-512 integrity verified before vendoring. Uses free PeerJS Cloud signaling and Google STUN; direct WebRTC data, no TURN or accounts. Single-player still uses local storage; room participants share names, typing, answers and scores.
+
+SUBWAY SURFERS — Havana classic browser edition
+Original game: SYBO / Kiloo. Supplied source: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/subway-surfers-havana.html
+Original Git blob verified before staging. Retains self-contained engine, game data, credits and age selection. Optional absent loading slideshow and Torus font removed from bundled HTML loader; added local-resource policy. Verification: subway-surfers/SOURCE.json. Original source preserved outside repo. This is a classic browser build, not the current mobile app.

@@ -618,5 +618,13 @@
     "page": "https://github.com/sammypars/Krillion",
     "file": "assets/covers/krillion-fan.webp",
     "note": "Original artwork supplied with this fan-made edition."
+  },
+  {
+    "id": "subwaysurfers",
+    "name": "Subway Surfers",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/subwaysurferbeijing.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/play/subwaysurfersbeijing",
+    "file": "assets/covers/subway-surfers.webp",
+    "note": "Original online game artwork from the supplied collection."
   }
 ]

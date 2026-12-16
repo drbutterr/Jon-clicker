@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {cleanName,cleanCode,resolveRound,applyRoundLives,roomRanking} from '../hosted-games/krillion-fan/js/room-rules.js';
+const players=()=>[{id:'a',name:'Alex',score:100,lives:3,connected:true},{id:'b',name:'Bea',score:20,lives:3,connected:true}];
+const tiers={rare:{pts:100},common:{pts:10}};
+const match=(_,answer)=>answer==='alias'||answer==='rare'?{id:'same',tier:'rare',display:'Rare'}:answer==='near'?{id:'same',tier:'rare',near:true}:null;
+test('canonical aliases cancel duplicate points and keep lives',()=>{const p=players(),rows=resolveRound(p,{a:'rare',b:'alias'},{},match,tiers);assert.deepEqual(rows.map(r=>[r.points,r.reason]),[[0,'duplicate'],[0,'duplicate']]);applyRoundLives(p,rows,3);assert.deepEqual(p.map(p=>p.lives),[3,3])});
+test('near matches and timeouts lose exactly one life per result',()=>{const p=players(),rows=resolveRound(p,{a:'near'},{},match,tiers);assert.deepEqual(rows.map(r=>r.reason),['not-listed','no-answer']);applyRoundLives(p,rows,3);assert.deepEqual(p.map(p=>p.lives),[2,2]);assert.ok(rows.every(r=>r.lostLife))});
+test('lives off preserves lives; disconnected and eliminated players lose none',()=>{const p=players(),rows=resolveRound(p,{}, {},match,tiers);applyRoundLives(p,rows,0);assert.deepEqual(p.map(p=>p.lives),[3,3]);p[0].lives=0;p[1].connected=false;applyRoundLives(p,rows,3);assert.deepEqual(p.map(p=>p.lives),[0,3])});
+test('life mode ranks survivors above eliminated players, points mode ranks by score',()=>{const p=players();p[0].lives=0;assert.equal(roomRanking(p,3)[0].id,'b');assert.equal(roomRanking(p,0)[0].id,'a');assert.equal(p[0].id,'a')});
+test('names and room codes reject control characters and excessive length',()=>{assert.equal(cleanName('  A\u0000lex\n '),'Alex');assert.equal(cleanName('x'.repeat(30)).length,20);assert.equal(cleanCode('ab-cd 2345!9'),'ABCD2345')});

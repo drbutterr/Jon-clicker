@@ -17,8 +17,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      - run: node --test tests/core.test.mjs tests/static.test.mjs
-      - run: node --check app.js && node --check games.js && node --check core.js && node --check wallpaper.js && node --check catalog.js && node --check classic-clicker.js
+      - run: node --test tests/core.test.mjs tests/static.test.mjs tests/room-rules.test.mjs
+      - run: node --check app.js && node --check games.js && node --check core.js && node --check wallpaper.js && node --check catalog.js && node --check classic-clicker.js && node --check keyboard.js && node --check hosted-games/krillion-fan/js/rooms.js
   build:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: validate
@@ -33,7 +33,7 @@ jobs:
       - name: Stage browser files
         run: |
           mkdir _site
-          cp index.html app.js catalog.js classic-clicker.js classic-clicker.css core.js games.js styles.css arcade.css wallpaper.html wallpaper.js .nojekyll _site/
+          cp index.html app.js catalog.js classic-clicker.js classic-clicker.css core.js games.js keyboard.js styles.css arcade.css wallpaper.html wallpaper.js .nojekyll _site/
           cp jon.jpg jon2.jpg IMG_0197.jpg IMG_0228-removebg-preview.png _site/
           cp -r assets weather hosted-games _site/
           rm _site/assets/generate.mjs
