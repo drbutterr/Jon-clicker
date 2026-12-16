@@ -137,3 +137,7 @@ Custom turn-based room layer with live typing, host-authoritative answer scoring
 SUBWAY SURFERS — Havana classic browser edition
 Original game: SYBO / Kiloo. Supplied source: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/blob/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/subway-surfers-havana.html
 Original Git blob verified before staging. Retains self-contained engine, game data, credits and age selection. Optional absent loading slideshow and Torus font removed from bundled HTML loader; added local-resource policy. Verification: subway-surfers/SOURCE.json. Original source preserved outside repo. This is a classic browser build, not the current mobile app.
+
+PARKING MASTER 5.0 — original single-player browser game
+https://github.com/Parking-Master/Parking-Master-5.0/tree/716ce4615f38289618c19b5c09c0dd44df417725
+Original creator Parking Master, MIT license retained. Local single-player integration: relative assets, local guest adapter, local start/help page, removed optional analytics and namespaced storage. Original 3D models, physics, levels and credits retained. Online accounts, lobbies, leaderboard and cloud rewards are unavailable. Notiflix 3.2.8 (MIT) is bundled locally with license. Detailed source: parking-master/SOURCE.json.

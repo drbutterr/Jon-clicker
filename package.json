@@ -19,7 +19,8 @@
     "test:player": "node tests/browser-player.test.mjs",
     "test:web-games": "node tests/new-web-games.test.mjs",
     "test:nearby": "node tests/nearby-play.test.mjs",
-    "test:controls": "node tests/subway-and-controls.test.mjs"
+    "test:controls": "node tests/subway-and-controls.test.mjs",
+    "test:parking": "node tests/parking-master.test.mjs"
   },
   "devDependencies": {
     "playwright-core": "1.65.2"

@@ -1,6 +1,18 @@
 // Game sources and original creators: hosted-games/SOURCES.txt
 export const catalog=[
   {
+    "id": "parkingmaster",
+    "name": "Parking Master 5.0",
+    "category": "Driving",
+    "tag": "Single player",
+    "color": "#66958a",
+    "art": "racer",
+    "description": "A 3D parking simulator by Parking Master with original single-player levels, physics, and cockpit views.",
+    "controls": "Click Start driving. Up accelerates, Left/Right steer, B brakes, D selects drive, R reverse, P park, Enter confirms parking, V changes view. If WASD mapping is on, use the on-screen D shifter. Desktop keyboard recommended; online accounts/lobbies unavailable.",
+    "src": "hosted-games/parking-master/index.html",
+    "cover": "assets/covers/parking-master.webp"
+  },
+  {
     "id": "subwaysurfers",
     "name": "Subway Surfers",
     "category": "Runner",

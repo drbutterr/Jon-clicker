@@ -1,0 +1,12 @@
+{
+  "source": "https://github.com/Parking-Master/Parking-Master-5.0",
+  "commit": "716ce4615f38289618c19b5c09c0dd44df417725",
+  "license": "MIT",
+  "edition": "Original single-player levels; account/cloud/online multiplayer not connected",
+  "changes": "Local relative asset URLs, removed optional analytics, local-only guest adapter, namespaced browser storage, local start/help page, retained original models, physics, credits and license. Added accessible gear buttons so WASD mapping can keep D as steering without preventing gear selection.",
+  "notiflix": {
+    "version": "3.2.8",
+    "url": "https://cdn.jsdelivr.net/npm/notiflix@3.2.8/dist/notiflix-notify-aio-3.2.8.min.js",
+    "sha256": "487682db7174434570d3e7a91145e8f117bbebc9b7dd82c8bf6eae3a13376576"
+  }
+}

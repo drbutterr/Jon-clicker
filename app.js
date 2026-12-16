@@ -1,8 +1,8 @@
-import {attachWasdMapping,releaseMappedKeys} from './keyboard.js?v=nearby-play-20261216';
-import {classicMarkup,classicShopMarkup} from './classic-clicker.js?v=nearby-play-20261216';
-import {catalog} from './catalog.js?v=nearby-play-20261216';
-import {SAVE_KEY,fresh,migrate,multipliers,earn,buy,rebirth,ascend,achievements,checkAchievements,offline,fmt} from './core.js?v=nearby-play-20261216';
-import {launchGame} from './games.js?v=nearby-play-20261216';
+import {attachWasdMapping,releaseMappedKeys} from './keyboard.js?v=parking-master-20261216';
+import {classicMarkup,classicShopMarkup} from './classic-clicker.js?v=parking-master-20261216';
+import {catalog} from './catalog.js?v=parking-master-20261216';
+import {SAVE_KEY,fresh,migrate,multipliers,earn,buy,rebirth,ascend,achievements,checkAchievements,offline,fmt} from './core.js?v=parking-master-20261216';
+import {launchGame} from './games.js?v=parking-master-20261216';
 const $=s=>document.querySelector(s),main=$('#main');
 export function toast(message){const el=document.createElement('div');el.className='toast';el.textContent=message;$('#toasts').append(el);setTimeout(()=>el.remove(),4500);}
 const read=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key))??fallback}catch{return fallback}};

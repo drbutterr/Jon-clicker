@@ -626,5 +626,13 @@
     "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/play/subwaysurfersbeijing",
     "file": "assets/covers/subway-surfers.webp",
     "note": "Original online game artwork from the supplied collection."
+  },
+  {
+    "id": "parkingmaster",
+    "name": "Parking Master 5.0",
+    "url": "https://github.com/user-attachments/assets/3b830101-8ef4-40c6-8d04-d4becdc0fde9",
+    "page": "https://github.com/Parking-Master/Parking-Master-5.0",
+    "file": "assets/covers/parking-master.webp",
+    "note": "Original developer screenshot from the project README, cropped to a card."
   }
 ]

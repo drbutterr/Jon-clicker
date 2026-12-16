@@ -22,7 +22,7 @@ Open http://127.0.0.1:4173. Use HTTP rather than opening `index.html` directly: 
 
 ### Games that play here
 
-The catalog has 83 games, all played within Jon Arcade. The former Drive Mad outside-site launcher was replaced by a local playable HTML build. The old outside-site launchers are replaced by locally hosted Happy Wheels classic demo and a clearly labeled Krillion fan edition. Getaway Shootout now uses the downloaded Unity build inside the site's game player.
+The catalog has 84 games, all played within Jon Arcade. The former Drive Mad outside-site launcher was replaced by a local playable HTML build. The old outside-site launchers are replaced by locally hosted Happy Wheels classic demo and a clearly labeled Krillion fan edition. Getaway Shootout now uses the downloaded Unity build inside the site's game player.
 
 The imported selection from the downloaded collection is Racer, Hextris, Space Invaders, Chrome Dino, Flappy Bird, BreakLock, Tic Tac Toe, Radius Raid, Stack, and Tetris. Sources and retained license files are recorded under `hosted-games/SOURCES.txt`. Wordle was excluded because the supplied copy did not render a working game; Doodle Jump was excluded because the supplied copy depends on missing external images.
 
@@ -52,6 +52,10 @@ Happy Wheels is the classic v1.10 demo, hosted through the shared Ruffle HTML pl
 
 Krillion — Fan Edition is sammypars’s independent question bank and game implementation, clearly separated from the official krillion.io daily game. The hosted copy uses local assets, local progress, and a visible fan-edition notice. The source project’s external leaderboard adapter and service worker registration are disabled in this copy; single-player nicknames and scores stay on this device. Nearby Play shares names, answers and scores only with the joined room. The original source README and font licenses are preserved. Source commit: 65ce7701772c57b244e07e0fd93b43dafcd2026e at https://github.com/sammypars/Krillion.
 
+### Parking Master 5.0
+
+Original open-source 3D browser single-player game by Parking Master, MIT licensed, from commit 716ce4615f38289618c19b5c09c0dd44df417725. Local models, levels, sounds and engine are retained. A local start/help page explains controls; account services, cloud rewards, online lobbies and leaderboard are not connected. Points and graphics settings use namespaced local storage. The project’s online screenshot supplies its cover. Source metadata and retained license are under hosted-games/parking-master/.
+
 ### Nearby Play, controls and clear covers
 
 Krillion Fan Edition has a new **Nearby Play** mode for 2–8 devices. The host creates a room; friends open the game on their own devices and enter its 8-character code. Keep the host tab open. Answers are turn-based and **everyone in the room sees the active player's typing live**. Only the active player can submit; turn order rotates each round. Valid duplicate answers cancel points. The host chooses 3/5/7 rounds, 15/25/40/60 seconds per turn, and optional 1/3/5 lives (off by default). A missed answer or timeout costs one life; a valid duplicate does not. Eliminated players spectate. The last survivor wins; otherwise surviving players rank by points. Settings are shared in the lobby and fixed during the match. Scores are checked by the host against this fan question bank. This is casual play, not cheat-proof competitive multiplayer.
@@ -60,11 +64,11 @@ Nearby Play requires internet to contact free PeerJS Cloud signaling and Google 
 
 Customize includes a saved **WASD → Arrow keys** toggle, off by default. It maps press/release events including legacy key codes in built-in and accessible embedded games, without remapping ordinary HTML text fields or modifier shortcuts. Cross-origin frames and games requiring trusted hardware events may not support it.
 
-Game artwork is unobstructed: badges and dark overlays are removed, and favorite buttons sit below the cover next to each title. Subway Surfers is the local **Havana classic browser edition**, bringing the catalog to 83 games. Its engine, age selection, original credits, and game data are retained; optional missing loading slideshow/font decorations are omitted. Source and verification hash: hosted-games/subway-surfers/SOURCE.json.
+Game artwork is unobstructed: badges and dark overlays are removed, and favorite buttons sit below the cover next to each title. Subway Surfers is the local **Havana classic browser edition**, bringing the catalog to 84 games. Its engine, age selection, original credits, and game data are retained; optional missing loading slideshow/font decorations are omitted. Source and verification hash: hosted-games/subway-surfers/SOURCE.json.
 
 ### Collection edition and visual refresh
 
-The arcade now contains 83 games. The new Discover page features Drive Mad, a dedicated Jon Clicker card, collection shortcuts, recent games, and an organized library with live counts. Collection/category filters combine with search, favorites, sorting, and history. The responsive layout uses a compact navigation rail on tablets and a drawer on phones; Daylight and the existing color themes remain available. Original Clicker controls and save migrations are preserved.
+The arcade now contains 84 games. The new Discover page features Drive Mad, a dedicated Jon Clicker card, collection shortcuts, recent games, and an organized library with live counts. Collection/category filters combine with search, favorites, sorting, and history. The responsive layout uses a compact navigation rail on tablets and a drawer on phones; Daylight and the existing color themes remain available. Original Clicker controls and save migrations are preserved.
 
 **Papa’s collection (17):** all 14 original restaurant web games — Pizzeria, Burgeria, Taco Mia!, Freezeria, Pancakeria, Wingeria, Hot Doggeria, Cupcakeria, Pastaria, Donuteria, Cheeseria, Bakeria, Sushiria, and Scooperia — plus Papa Louie 1, 2, and 3. Flipline explicitly supplies these games for other sites at https://www.flipline.com/freegames.html. Their original SWFs and gameinfo files are unchanged. A local HTML player uses shared Ruffle 0.8.0, with its MIT/Apache licenses and verified npm package integrity. Start game enables audio; original splash screens, credits, and game menus remain intact. These are classic web editions, not the newer paid mobile or Deluxe releases. Progress is local to the browser and the game’s own save slots.
 
