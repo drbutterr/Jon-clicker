@@ -33,7 +33,7 @@ jobs:
       - name: Stage browser files
         run: |
           mkdir _site
-          cp index.html app.js catalog.js classic-clicker.js classic-clicker.css core.js games.js styles.css wallpaper.html wallpaper.js .nojekyll _site/
+          cp index.html app.js catalog.js classic-clicker.js classic-clicker.css core.js games.js styles.css arcade.css wallpaper.html wallpaper.js .nojekyll _site/
           cp jon.jpg jon2.jpg IMG_0197.jpg IMG_0228-removebg-preview.png _site/
           cp -r assets weather hosted-games _site/
           rm _site/assets/generate.mjs

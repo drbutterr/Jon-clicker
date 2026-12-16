@@ -100,3 +100,23 @@ Drive Mad — created by Martin Magni / Fancade.
 Source: https://github.com/BluePotato102/drive-mad/tree/8229656e85e8858ff44f6a15bdb46fe305a60714
 Official game: https://poki.com/en/g/drive-mad
 The downloaded engine, WebAssembly, game data and creator credit are retained. Hosted HTML removes the unrelated obfuscated Jump_Gamemonetize.js loader and adds noindex plus a local-resource policy. Original source is preserved outside the repository.
+
+PAPA’S COLLECTION — original games by Flipline Studios
+Official hosting permission and packages: https://www.flipline.com/freegames.html
+The 14 classic restaurant games and Papa Louie 1, 2, 3 are included. Original SWFs and gameinfo.txt files are retained unchanged. Package URLs and SHA-256 hashes: papas/SOURCES.json.
+Emulator: Ruffle 0.8.0, https://ruffle.rs/ and https://www.npmjs.com/package/@ruffle-rs/ruffle; MIT / Apache-2.0 license files are retained under papas/ruffle/. The package integrity was verified before extraction. Games are wrapped in HTML and run locally with user-initiated audio.
+
+CLASSICS COLLECTION — 20 browser games
+Source collection: https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc
+Additional source: https://github.com/CoolDude2349/Offline-HTML-Games-Pack/tree/db039c7ff23c3d986ab35aebf6feda213485a27c
+Full provenance for extracted original SWFs: classics/SOURCES.json. Original pack HTML was checked against Git blob hashes before extraction. Game binaries are unchanged. Creators include Wix Games (Duck Life), Ninja Kiwi (Bloons), Light Bringer Games (Learn to Fly), John Cooney / Armor Games (Achievement Unlocked), Nitrome (Bad Ice Cream), Tom Hermans / Auroriax (Edge Not Found), Ayla Myers (Just One Boss), Dreamon Studios (Bouncy Basketball), Oslo Albet (Fireboy and Watergirl), and Joseph Cloutier (Run 2). Other creator notices remain in their games. Optional remote decorations/analytics were removed from hosted HTML; original downloaded sources remain outside the repo.
+
+BITLIFE — legacy browser build
+https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/play/bitlife
+Supplied Unity browser edition, separate from the current Candywriter mobile application; source build metadata lists Moana Games. Original engine/data retained. Clean local HTML replaces the ad/analytics wrapper and absent loading images.
+
+POLYTRACK VERSION CHANGE — 0.5.2
+Current files: https://app-polytrack.kodub.com/0.5.2/
+Creator: Kodub. Official game: https://www.crazygames.com/game/polytrack
+Terms: https://www.kodub.com/terms/polytrack
+Replaces the 0.6.3 release listed above. The previous release is preserved outside the repo and in Git history. No engine code or outbound creator links were modified. Versioned source URLs and file hashes: polytrack/SOURCE.json.

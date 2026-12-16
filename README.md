@@ -22,7 +22,7 @@ Open http://127.0.0.1:4173. Use HTTP rather than opening `index.html` directly: 
 
 ### Games that play here
 
-The catalog has 42 games, all played within Jon Arcade. The former Drive Mad outside-site launcher was replaced by a local playable HTML build. Krillion and Happy Wheels publisher launchers remain removed. Getaway Shootout now uses the downloaded Unity build inside the site's game player.
+The catalog has 80 games, all played within Jon Arcade. The former Drive Mad outside-site launcher was replaced by a local playable HTML build. Krillion and Happy Wheels publisher launchers remain removed. Getaway Shootout now uses the downloaded Unity build inside the site's game player.
 
 The imported selection from the downloaded collection is Racer, Hextris, Space Invaders, Chrome Dino, Flappy Bird, BreakLock, Tic Tac Toe, Radius Raid, Stack, and Tetris. Sources and retained license files are recorded under `hosted-games/SOURCES.txt`. Wordle was excluded because the supplied copy did not render a working game; Doodle Jump was excluded because the supplied copy depends on missing external images.
 
@@ -44,13 +44,27 @@ The pack's Blumgi Rocket, Retro Bowl, Table Tennis World Tour, and Big Ice Tower
 
 Every non-Jon card now uses a downloaded image sourced online. Jon's existing cover remains unchanged. Image URLs, source pages, and illustrative-art notes are recorded in `assets/covers/SOURCES.json`. Images are hosted locally, so card rendering does not depend on a third-party image server. Settings show “Created by drbutterr & ChatGPT” and retain original game/image credits.
 
+### Collection edition and visual refresh
+
+The arcade now contains 80 games. The new Discover page features Drive Mad, a dedicated Jon Clicker card, collection shortcuts, recent games, and an organized library with live counts. Collection/category filters combine with search, favorites, sorting, and history. The responsive layout uses a compact navigation rail on tablets and a drawer on phones; Daylight and the existing color themes remain available. Original Clicker controls and save migrations are preserved.
+
+**Papa’s collection (17):** all 14 original restaurant web games — Pizzeria, Burgeria, Taco Mia!, Freezeria, Pancakeria, Wingeria, Hot Doggeria, Cupcakeria, Pastaria, Donuteria, Cheeseria, Bakeria, Sushiria, and Scooperia — plus Papa Louie 1, 2, and 3. Flipline explicitly supplies these games for other sites at https://www.flipline.com/freegames.html. Their original SWFs and gameinfo files are unchanged. A local HTML player uses shared Ruffle 0.8.0, with its MIT/Apache licenses and verified npm package integrity. Start game enables audio; original splash screens, credits, and game menus remain intact. These are classic web editions, not the newer paid mobile or Deluxe releases. Progress is local to the browser and the game’s own save slots.
+
+**Classics collection (20):** Duck Life 1–4; Bloons Tower Defense 1–5; Learn to Fly 1–3; Achievement Unlocked; Bad Ice Cream; Edge Not Found; Just One Boss; Veloce; Bouncy Basketball; Fireboy and Watergirl: Forest Temple; and Run 2. Original downloads remain outside the repository. Hosted HTML removes optional remote decorations/analytics and restricts resource loading to local/data/blob URLs. Flash titles reuse the local Ruffle player; game binaries retain their original credits. Builds with missing resources or runtime errors were excluded from the public catalog.
+
+**BitLife:** a locally hosted legacy Unity browser build from the supplied collection. It is separate from the current mobile app. The engine and game data are unchanged; the wrapper omits unrelated advertising/analytics and broken loading decorations.
+
+**PolyTrack:** switched from 0.6.3 to the older 0.5.2 release at the user’s request. Original files were downloaded from Kodub’s versioned host. The previous 0.6.3 copy is preserved outside the repository, and the pre-update Git backup also retains it. Original creator links and the arcade’s unofficial-version notice remain. PolyTrack saves belong to the version/browser; don’t assume newer tracks or profiles are backward-compatible.
+
+All non-Jon covers are downloaded online images with provenance in assets/covers/SOURCES.json. The homepage uses higher-resolution Drive Mad publisher art. Jon’s image and optional Forrest mode are unchanged.
+
 ### Drive Mad
 
 Drive Mad is hosted under `hosted-games/drive-mad/` from the pinned BluePotato102 web build listed in game credits. Its HTML, engine, WebAssembly, data, font, and original cover are served locally. The unrelated obfuscated monetization loader is omitted and the hosted page restricts resources to local/data/blob URLs. Original Martin Magni attribution remains visible. The arcade now contains 42 games.
 
 ### PolyTrack
 
-PolyTrack 0.6.3 is hosted locally under `hosted-games/polytrack/`, with browser assets downloaded directly from Kodub’s official versioned host. The game retains its original bundles, links, and automatic unofficial notice; its HTML adds the developer-documented reupload configuration and noindex metadata. The arcade displays Kodub attribution, an official-game link, and the terms. WASD/arrows drive, R/Enter resets, and T/Backspace restarts. WebGL is required; online services depend on Kodub and may be unavailable on this host. The cover uses Kodub’s original online artwork. The arcade now has 41 games.
+PolyTrack 0.5.2 is hosted locally under `hosted-games/polytrack/`, with browser assets downloaded directly from Kodub’s official versioned host. The game retains its original bundles, links, and automatic unofficial notice; its HTML adds the developer-documented reupload configuration and noindex metadata. The arcade displays Kodub attribution, an official-game link, and the terms. WASD/arrows drive, R/Enter resets, and T/Backspace restarts. WebGL is required; online services depend on Kodub and may be unavailable on this host. The cover uses Kodub’s original online artwork. The arcade now has 80 games.
 
 ### Jon Clicker Deluxe, restored
 

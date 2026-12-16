@@ -1,0 +1,54 @@
+{
+  "sourceCollection": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc",
+  "additionalGames": [
+    {
+      "id": "duck-life",
+      "url": "https://raw.githubusercontent.com/CoolDude2349/Offline-HTML-Games-Pack/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/duck-life.html",
+      "originalGitBlob": "550b3f41d9b67895663467671e8f4ca175c658f6",
+      "swfSha256": "8a4b700285066913a405e2f1fdc31de0d222c99cb688c20feb57646592513031",
+      "creator": "Wix Games"
+    },
+    {
+      "id": "bloons-TD-3",
+      "url": "https://raw.githubusercontent.com/CoolDude2349/Offline-HTML-Games-Pack/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/bloons-TD-3.html",
+      "originalGitBlob": "267c0d622f756b6ac55a733f251cf1b4fb327558",
+      "swfSha256": "e2153bc68d0742fe83f7757fe67ab51a80cb3f69ab7d2a8cb28a97cd72b257cb",
+      "creator": "Ninja Kiwi"
+    },
+    {
+      "id": "fireboy-and-watergirl",
+      "url": "https://raw.githubusercontent.com/CoolDude2349/Offline-HTML-Games-Pack/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/fireboy-and-watergirl.html",
+      "originalGitBlob": "e797c1aba1335c0584082bd59c174a0c371fb464",
+      "swfSha256": "e46eda9b1004c280aa1ce7e8396d1513d2a98376fbc4f82c2ace5df73fed758e",
+      "creator": "Oslo Albet"
+    },
+    {
+      "id": "learn-to-fly-3",
+      "url": "https://raw.githubusercontent.com/CoolDude2349/Offline-HTML-Games-Pack/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/learn-to-fly-3.html",
+      "originalGitBlob": "b30b6c4346322ffe6a52185d987c58114804b230",
+      "swfSha256": "606d70521aa1bb7ea1183b9b54a3b89209f5b4fa0a093806093602e0ca0fda10",
+      "creator": "Light Bringer Games"
+    },
+    {
+      "id": "bloons-TD-4",
+      "url": "https://raw.githubusercontent.com/CoolDude2349/Offline-HTML-Games-Pack/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/bloons-TD-4.html",
+      "originalGitBlob": "cefd12e865f26c2be347beb8c0573a2ad3e372fc",
+      "swfSha256": "48781d952442bb3d44401259078776850568eab707066549e965910b27e829e4",
+      "creator": "Ninja Kiwi"
+    },
+    {
+      "id": "bloons-TD-5",
+      "url": "https://raw.githubusercontent.com/CoolDude2349/Offline-HTML-Games-Pack/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/bloons-TD-5.html",
+      "originalGitBlob": "bd080e9b7f57e1f8a3c12463a3a8ee49ccea0224",
+      "swfSha256": "5718cdcfb3add86b801b6d9c75a5622dea2ad007da6d90039c969e66c0af0162",
+      "creator": "Ninja Kiwi"
+    },
+    {
+      "id": "run-2",
+      "url": "https://raw.githubusercontent.com/CoolDude2349/Offline-HTML-Games-Pack/db039c7ff23c3d986ab35aebf6feda213485a27c/offline/run-2.html",
+      "originalGitBlob": "9656578c727af03b351b1c14016d0b0a062ea7a5",
+      "swfSha256": "41e03be8f56f637c4bbc5e24bf582e4d5f975e4c3440088f455b8ce88f989273",
+      "creator": "Joseph Cloutier"
+    }
+  ]
+}

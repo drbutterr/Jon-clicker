@@ -290,5 +290,317 @@
     "page": "https://github.com/BluePotato102/drive-mad/tree/8229656e85e8858ff44f6a15bdb46fe305a60714",
     "file": "assets/covers/drivemad.webp",
     "note": "Drive Mad cover included with the downloaded web build."
+  },
+  {
+    "id": "papassushiria",
+    "name": "Papa's Sushiria",
+    "url": "https://i.flipline.com/downloads/papassushiria_101.zip",
+    "page": "https://www.flipline.com/freegames.html",
+    "file": "assets/covers/papassushiria.webp",
+    "note": "Official icon_278x188_papassushiria.jpg artwork included in Flipline’s downloadable game package."
+  },
+  {
+    "id": "papasscooperia",
+    "name": "Papa's Scooperia",
+    "url": "https://i.flipline.com/downloads/papasscooperia_102.zip",
+    "page": "https://www.flipline.com/freegames.html",
+    "file": "assets/covers/papasscooperia.webp",
+    "note": "Official icon_278x188_papasscooperia.jpg artwork included in Flipline’s downloadable game package."
+  },
+  {
+    "id": "papasbakeria",
+    "name": "Papa's Bakeria",
+    "url": "https://i.flipline.com/downloads/papasbakeria_101.zip",
+    "page": "https://www.flipline.com/freegames.html",
+    "file": "assets/covers/papasbakeria.webp",
+    "note": "Official icon_278x188_papasbakeria.jpg artwork included in Flipline’s downloadable game package."
+  },
+  {
+    "id": "papasdonuteria",
+    "name": "Papa's Donuteria",
+    "url": "https://i.flipline.com/downloads/papasdonuteria_102.zip",
+    "page": "https://www.flipline.com/freegames.html",
+    "file": "assets/covers/papasdonuteria.webp",
+    "note": "Official donuteria_278x188.jpg artwork included in Flipline’s downloadable game package."
+  },
+  {
+    "id": "papaspastaria",
+    "name": "Papa's Pastaria",
+    "url": "https://i.flipline.com/downloads/papaspastaria.zip",
+    "page": "https://www.flipline.com/freegames.html",
+    "file": "assets/covers/papaspastaria.webp",
+    "note": "Official papaspastaria_400x226.jpg artwork included in Flipline’s downloadable game package."
+  },
+  {
+    "id": "papascupcakeria",
+    "name": "Papa's Cupcakeria",
+    "url": "https://i.flipline.com/downloads/papascupcakeria.zip",
+    "page": "https://www.flipline.com/freegames.html",
+    "file": "assets/covers/papascupcakeria.webp",
+    "note": "Official papascupcakeria_400x226.jpg artwork included in Flipline’s downloadable game package."
+  },
+  {
+    "id": "papaspancakeria",
+    "name": "Papa's Pancakeria",
+    "url": "https://i.flipline.com/downloads/papaspancakeria.zip",
+    "page": "https://www.flipline.com/freegames.html",
+    "file": "assets/covers/papaspancakeria.webp",
+    "note": "Official papaspancakeria_400x226.jpg artwork included in Flipline’s downloadable game package."
+  },
+  {
+    "id": "papaswingeria",
+    "name": "Papa's Wingeria",
+    "url": "https://i.flipline.com/downloads/papaswingeria.zip",
+    "page": "https://www.flipline.com/freegames.html",
+    "file": "assets/covers/papaswingeria.webp",
+    "note": "Official papaswingeria_400x226.jpg artwork included in Flipline’s downloadable game package."
+  },
+  {
+    "id": "papashotdoggeria",
+    "name": "Papa's Hot Doggeria",
+    "url": "https://i.flipline.com/downloads/papashotdoggeria.zip",
+    "page": "https://www.flipline.com/freegames.html",
+    "file": "assets/covers/papashotdoggeria.webp",
+    "note": "Official papashotdoggeria_400x226.jpg artwork included in Flipline’s downloadable game package."
+  },
+  {
+    "id": "papascheeseria",
+    "name": "Papa's Cheeseria",
+    "url": "https://i.flipline.com/downloads/papascheeseria_102.zip",
+    "page": "https://www.flipline.com/freegames.html",
+    "file": "assets/covers/papascheeseria.webp",
+    "note": "Official cheeseria_278x188.jpg artwork included in Flipline’s downloadable game package."
+  },
+  {
+    "id": "papasfreezeria",
+    "name": "Papa's Freezeria",
+    "url": "https://i.flipline.com/downloads/papasfreezeria.zip",
+    "page": "https://www.flipline.com/freegames.html",
+    "file": "assets/covers/papasfreezeria.webp",
+    "note": "Official papasfreezeria_400x226.jpg artwork included in Flipline’s downloadable game package."
+  },
+  {
+    "id": "papasburgeria",
+    "name": "Papa's Burgeria",
+    "url": "https://i.flipline.com/downloads/papasburgeria.zip",
+    "page": "https://www.flipline.com/freegames.html",
+    "file": "assets/covers/papasburgeria.webp",
+    "note": "Official papasburgeria_400x226.jpg artwork included in Flipline’s downloadable game package."
+  },
+  {
+    "id": "papaspizzeria",
+    "name": "Papa's Pizzeria",
+    "url": "https://i.flipline.com/downloads/papaspizzeria.zip",
+    "page": "https://www.flipline.com/freegames.html",
+    "file": "assets/covers/papaspizzeria.webp",
+    "note": "Official papaspizzeria_400x226.jpg artwork included in Flipline’s downloadable game package."
+  },
+  {
+    "id": "papalouie2",
+    "name": "Papa Louie 2",
+    "url": "https://i.flipline.com/downloads/papalouie2_210.zip",
+    "page": "https://www.flipline.com/freegames.html",
+    "file": "assets/covers/papalouie2.webp",
+    "note": "Official papalouie2_400x226.jpg artwork included in Flipline’s downloadable game package."
+  },
+  {
+    "id": "papalouie3",
+    "name": "Papa Louie 3",
+    "url": "https://i.flipline.com/downloads/papalouie3_110.zip",
+    "page": "https://www.flipline.com/freegames.html",
+    "file": "assets/covers/papalouie3.webp",
+    "note": "Official papalouie3_400x300.jpg artwork included in Flipline’s downloadable game package."
+  },
+  {
+    "id": "papalouie",
+    "name": "Papa Louie",
+    "url": "https://i.flipline.com/downloads/papalouie.zip",
+    "page": "https://www.flipline.com/freegames.html",
+    "file": "assets/covers/papalouie.webp",
+    "note": "Official papalouie_400x226.jpg artwork included in Flipline’s downloadable game package."
+  },
+  {
+    "id": "papastacomia",
+    "name": "Papa's Taco Mia!",
+    "url": "https://i.flipline.com/downloads/papastacomia.zip",
+    "page": "https://www.flipline.com/freegames.html",
+    "file": "assets/covers/papastacomia.webp",
+    "note": "Official papastacomia_400x226.jpg artwork included in Flipline’s downloadable game package."
+  },
+  {
+    "id": "ducklife2",
+    "name": "Duck Life 2",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/ducklife2.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc",
+    "file": "assets/covers/ducklife2.webp",
+    "note": "Cover supplied with the downloaded game collection."
+  },
+  {
+    "id": "ducklife3",
+    "name": "Duck Life 3",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/ducklife3.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc",
+    "file": "assets/covers/ducklife3.webp",
+    "note": "Cover supplied with the downloaded game collection."
+  },
+  {
+    "id": "ducklife4",
+    "name": "Duck Life 4",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/ducklife4.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc",
+    "file": "assets/covers/ducklife4.webp",
+    "note": "Cover supplied with the downloaded game collection."
+  },
+  {
+    "id": "bloonstd",
+    "name": "Bloons Tower Defense",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/bloonstd.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc",
+    "file": "assets/covers/bloonstd.webp",
+    "note": "Cover supplied with the downloaded game collection."
+  },
+  {
+    "id": "bloonstd2",
+    "name": "Bloons Tower Defense 2",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/bloonstd2.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc",
+    "file": "assets/covers/bloonstd2.webp",
+    "note": "Cover supplied with the downloaded game collection."
+  },
+  {
+    "id": "learntofly",
+    "name": "Learn to Fly",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/learntofly.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc",
+    "file": "assets/covers/learntofly.webp",
+    "note": "Cover supplied with the downloaded game collection."
+  },
+  {
+    "id": "learntofly2",
+    "name": "Learn to Fly 2",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/learntofly2.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc",
+    "file": "assets/covers/learntofly2.webp",
+    "note": "Cover supplied with the downloaded game collection."
+  },
+  {
+    "id": "achievementunlocked",
+    "name": "Achievement Unlocked",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/play/achievementunlocked/achievementunlocked.png",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc",
+    "file": "assets/covers/achievementunlocked.webp",
+    "note": "Cover supplied with the downloaded game collection."
+  },
+  {
+    "id": "bad-ice-cream",
+    "name": "Bad Ice Cream",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/bad-ice-cream.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc",
+    "file": "assets/covers/bad-ice-cream.webp",
+    "note": "Cover supplied with the downloaded game collection."
+  },
+  {
+    "id": "edgenotfound",
+    "name": "Edge Not Found",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/edgenotfound.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc",
+    "file": "assets/covers/edgenotfound.webp",
+    "note": "Cover supplied with the downloaded game collection."
+  },
+  {
+    "id": "just-one-boss",
+    "name": "Just One Boss",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/just-one-boss.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc",
+    "file": "assets/covers/just-one-boss.webp",
+    "note": "Cover supplied with the downloaded game collection."
+  },
+  {
+    "id": "veloce",
+    "name": "Veloce",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/VELOCE.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc",
+    "file": "assets/covers/veloce.webp",
+    "note": "Cover supplied with the downloaded game collection."
+  },
+  {
+    "id": "bouncybasketball",
+    "name": "Bouncy Basketball",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/play/bouncybasketball/1-small.jpg",
+    "page": "https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc",
+    "file": "assets/covers/bouncybasketball.webp",
+    "note": "Cover supplied with the downloaded game collection."
+  },
+  {
+    "id": "duck-life",
+    "name": "Duck Life",
+    "url": "https://www.coolmathgames.com/sites/default/files/DuckLife_OG-logo.jpg",
+    "page": "https://www.coolmathgames.com/0-duck-life",
+    "file": "assets/covers/duck-life.webp",
+    "note": "Online game artwork downloaded and resized for the arcade card."
+  },
+  {
+    "id": "bloons-TD-3",
+    "name": "Bloons Tower Defense 3",
+    "url": "https://imgs.crazygames.com/games/bloons-tower-defense-3/cover-1684226806810.png",
+    "page": "https://www.crazygames.com/game/bloons-tower-defense-3",
+    "file": "assets/covers/bloons-TD-3.webp",
+    "note": "Online game artwork downloaded and resized for the arcade card."
+  },
+  {
+    "id": "fireboy-and-watergirl",
+    "name": "Fireboy and Watergirl: Forest Temple",
+    "url": "https://www.coolmathgames.com/sites/default/files/Fireboy-Watergirl-ForestTemple_OG-logo.jpg",
+    "page": "https://www.coolmathgames.com/en/c/fireboy-and-watergirl-games",
+    "file": "assets/covers/fireboy-and-watergirl.webp",
+    "note": "Online game artwork downloaded and resized for the arcade card."
+  },
+  {
+    "id": "learn-to-fly-3",
+    "name": "Learn to Fly 3",
+    "url": "https://www.coolmathgames.com/sites/default/files/learn-to-fly-3.jpg",
+    "page": "https://www.coolmathgames.com/0-learn-to-fly-3",
+    "file": "assets/covers/learn-to-fly-3.webp",
+    "note": "Online game artwork downloaded and resized for the arcade card."
+  },
+  {
+    "id": "bloons-TD-4",
+    "name": "Bloons Tower Defense 4",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/bloonstd4.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames",
+    "file": "assets/covers/bloons-TD-4.webp",
+    "note": "Online game artwork downloaded and resized for the arcade card."
+  },
+  {
+    "id": "bloons-TD-5",
+    "name": "Bloons Tower Defense 5",
+    "url": "https://cdn.akamai.steamstatic.com/steam/apps/306020/header.jpg",
+    "page": "https://store.steampowered.com/app/306020/Bloons_TD_5/",
+    "file": "assets/covers/bloons-TD-5.webp",
+    "note": "Official Bloons TD 5 publisher artwork, illustrating the classic browser edition."
+  },
+  {
+    "id": "run-2",
+    "name": "Run 2",
+    "url": "https://www.coolmathgames.com/sites/default/files/Run%202%20OG%20Image.png",
+    "page": "https://www.coolmathgames.com/0-run-2",
+    "file": "assets/covers/run-2.webp",
+    "note": "Online game artwork downloaded and resized for the arcade card."
+  },
+  {
+    "url": "https://img.poki-cdn.com/cdn-cgi/image/q=78,scq=50,width=1200,height=1200,fit=cover,f=png/591d984dcac4fb694f3f8195bb8f6118/drive-mad-logo.png",
+    "page": "https://poki.com/en/g/drive-mad",
+    "id": "drive-mad-feature",
+    "name": "Drive Mad spotlight",
+    "file": "assets/drive-mad-feature.webp",
+    "note": "Original online publisher artwork used in the homepage spotlight."
+  },
+  {
+    "id": "bitlife",
+    "name": "BitLife",
+    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/bitlife.webp",
+    "page": "https://github.com/brunoiscool2/unblockedgames",
+    "file": "assets/covers/bitlife.webp",
+    "note": "Artwork included with the downloaded browser game collection."
   }
 ]

@@ -11,7 +11,11 @@
     "test:expansion": "node tests/expansion.test.mjs",
     "test:offline-pack": "node tests/offline-pack.test.mjs",
     "test:polytrack": "node tests/polytrack.test.mjs",
-    "test:drive-mad": "node tests/drive-mad.test.mjs"
+    "test:drive-mad": "node tests/drive-mad.test.mjs",
+    "test:collections": "node tests/collections.test.mjs",
+    "test:design": "node tests/arcade-design.test.mjs",
+    "test:versions": "node tests/version-additions.test.mjs",
+    "test:papas": "node tests/papas-play.test.mjs"
   },
   "devDependencies": {
     "playwright-core": "1.65.2"
