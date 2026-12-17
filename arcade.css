@@ -45,3 +45,5 @@ body.theme-light{--bg:#f4f1ec;--surface:#fff;--surface2:#ebe7e0;--line:#d8d4ce;-
 #player-wasd[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}@media(max-width:650px){#player .player-bar{flex-wrap:wrap}#player .player-bar>div:first-child{flex:1 0 100%}#player .player-bar>div:last-child{display:flex;flex-wrap:wrap;gap:5px}#player.browser-fill .player-bar h2{max-width:100%}}
 
 .wasd-control{position:relative;display:inline-flex;flex-shrink:0}#wasd-help{display:none;position:absolute;top:calc(100% + 10px);left:0;z-index:100;width:280px;max-width:calc(100vw - 32px);padding:13px 15px;border:1px solid #647387;border-radius:10px;background:#152131;color:#f4f7fb;box-shadow:0 8px 28px #0008;font:14px/1.55 system-ui;text-align:left;white-space:normal;pointer-events:none}.wasd-control:hover #wasd-help,#player-wasd:focus-visible+#wasd-help{display:block}
+
+#player.browser-fill::backdrop{backdrop-filter:none;background:#080c13} .classic-view .classic-shops .panel{backdrop-filter:none;background:#10141bee} @media(max-width:800px){.topbar{backdrop-filter:none;background:var(--surface)}.classic-view #main{background-attachment:scroll}}
