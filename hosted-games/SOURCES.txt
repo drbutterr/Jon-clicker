@@ -153,3 +153,6 @@ KRILLION ONLINE ROOM SERVICE
 The previous PeerJS direct-connection layer is no longer active. Online Play now uses the owned HTTPS room service documented in services/krillion-room-relay/README.md. Host-side game rules, live typing, turn order, room settings and optional lives are preserved. Public deployment was explicitly authorized by the user.
 
 REMOVAL: Parking Master 5.0 is no longer shipped. Original source and restoration backup remain outside this repository and in Git history.
+
+COMMUNITY DISCOVERY ADDITIONS — 2026-12-16
+Eight local games discovered through chromebookunlocked.github.io and thisisforworktrust.github.io/shooym-unblocked-games/. Source wrappers, site UI, and restricted collection artwork were not copied. Classic SWFs are unchanged; each has its source URL and SHA-256 in community/<id>/SOURCE.json. n-gon retains GPLv3; Missile Game retains AGPLv3 and full served source; Minesweeper retains MIT and local jQuery. Per-game sources, commits, modifications and licenses are retained alongside each game. Retro Bowl domain-redirecting build, missing SWFs and other clicker games excluded.

@@ -1,0 +1,7 @@
+{
+  "source": "https://github.com/thisisforworktrust/missile-game",
+  "commit": "a11582cdb97f7b72123d974cf8f3bf14e3f4afee",
+  "license": "AGPL-3.0",
+  "changes": "Local-resource policy, visible source link; n-gon optional remote controller loader omitted. Full corresponding unminified source is hosted alongside the game.",
+  "discovery": "https://thisisforworktrust.github.io/shooym-unblocked-games/"
+}

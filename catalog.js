@@ -1117,5 +1117,101 @@ export const catalog=[
     "description": "A classic paddle match with an action mode full of surprises.",
     "controls": "Choose a mode and use the on-screen control instructions. Keyboard or mouse.",
     "cover": "assets/covers/retropingpong.webp"
+  },
+  {
+    "id": "yellow",
+    "name": "Yellow",
+    "category": "Puzzle",
+    "tag": "New",
+    "color": "#53778d",
+    "art": "snake",
+    "description": "Solve Bart Bonte’s yellow-themed puzzles.",
+    "controls": "Use the mouse to work out each level’s rules. Classic Flash edition.",
+    "src": "hosted-games/community/yellow/index.html",
+    "cover": "assets/covers/yellow.webp"
+  },
+  {
+    "id": "henryprison",
+    "name": "Henry Stickmin: Escaping the Prison",
+    "category": "Adventure",
+    "tag": "New",
+    "color": "#53778d",
+    "art": "snake",
+    "description": "Pick a plan, escape the prison, and enjoy the spectacular failures.",
+    "controls": "Click choices in the original 2010 browser adventure. Classic edition, separate from the remastered collection.",
+    "src": "hosted-games/community/henryprison/index.html",
+    "cover": "assets/covers/henryprison.webp"
+  },
+  {
+    "id": "portalflash",
+    "name": "Portal: The Flash Version",
+    "category": "Puzzle",
+    "tag": "New",
+    "color": "#53778d",
+    "art": "snake",
+    "description": "Think with portals across a classic two-dimensional puzzle platformer.",
+    "controls": "A/D move, W jumps. Mouse fires portals; Q/E choose portal colors, F grabs objects. Disable WASD mapping for native controls.",
+    "src": "hosted-games/community/portalflash/index.html",
+    "cover": "assets/covers/portalflash.webp"
+  },
+  {
+    "id": "hardestgame",
+    "name": "The World’s Hardest Game",
+    "category": "Arcade",
+    "tag": "New",
+    "color": "#53778d",
+    "art": "snake",
+    "description": "Dodge the blue hazards and guide the red square to safety.",
+    "controls": "Arrow keys move. Collect the yellow coins and reach the green exit. Original Flash edition.",
+    "src": "hosted-games/community/hardestgame/index.html",
+    "cover": "assets/covers/hardestgame.webp"
+  },
+  {
+    "id": "ageofwar",
+    "name": "Age of War",
+    "category": "Strategy",
+    "tag": "New",
+    "color": "#53778d",
+    "art": "snake",
+    "description": "Build an army and evolve your base through the ages.",
+    "controls": "Use the mouse to train units, build defenses, and evolve. Original classic browser edition.",
+    "src": "hosted-games/community/ageofwar/index.html",
+    "cover": "assets/covers/ageofwar.webp"
+  },
+  {
+    "id": "minesweeper",
+    "name": "Minesweeper",
+    "category": "Puzzle",
+    "tag": "New",
+    "color": "#53778d",
+    "art": "snake",
+    "description": "Reveal safe squares and flag mines in this open-source canvas classic.",
+    "controls": "Choose a difficulty. Left click reveals a square; right click marks a suspected mine. Desktop recommended.",
+    "src": "hosted-games/community/minesweeper/index.html",
+    "cover": "assets/covers/minesweeper.webp"
+  },
+  {
+    "id": "missilegame",
+    "name": "Missile Game",
+    "category": "Arcade",
+    "tag": "New",
+    "color": "#53778d",
+    "art": "snake",
+    "description": "Steer through a speeding tunnel of rotating barriers.",
+    "controls": "Click to launch, then move the mouse to steer through gaps. Touch steering is also included.",
+    "src": "hosted-games/community/missilegame/index.html",
+    "cover": "assets/covers/missilegame.webp"
+  },
+  {
+    "id": "ngon",
+    "name": "n-gon",
+    "category": "Action",
+    "tag": "New",
+    "color": "#53778d",
+    "art": "snake",
+    "description": "A physics roguelike full of strange upgrades and geometric enemies.",
+    "controls": "WASD moves, mouse aims/fires, Space uses your field. Choose Play on the title screen. Native keyboard controls recommended.",
+    "src": "hosted-games/community/ngon/index.html",
+    "cover": "assets/covers/ngon.webp"
   }
 ];

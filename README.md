@@ -15,14 +15,14 @@ Open http://127.0.0.1:4173. Use HTTP rather than opening `index.html` directly: 
 ## Current implementation
 
 - Responsive arcade library with categories, search, sorting, favorites and recently played games.
-- Jon Clicker Deluxe with improvements: eight click upgrades, eight auto machines, seven permanent soul upgrades, rebirth and super-rebirth progression, ascensions, twelve achievements, gems, daily gifts, four cosmetic looks, sound effects, click feedback, and offline earnings (50% production, capped at eight hours).
+- Jon Clicker Deluxe with improvements: eight click upgrades, eight auto machines, seven permanent soul upgrades, rebirth and super-rebirth progression, ascensions, twelve achievements, gems, daily gifts, six cosmetic looks, sound effects, click feedback, and offline earnings (50% production, capped at eight hours).
 - Four built-in arcade games: Neon Snake, 2048, Orbit Breaker, and Match Point. Mouse, touch, and keyboard controls are included where appropriate. Games have saved personal bests and fullscreen support.
 - Lime, Violet, Ocean and Daylight themes; reduced-motion and sound controls. Preferences are saved in the browser and synchronized between tabs.
 - The user's original Belmont County desktop weather station is adapted under `weather/`. `wallpaper.html` is its dedicated app, and Customize can enable it as the animated site background. Includes actual radar, station observations, forecasts, forecast details, feed health, and NWS alerts. It requires internet and the upstream services to be available.
 
 ### Games that play here
 
-The catalog has 90 games, all played within Jon Arcade. The former Drive Mad outside-site launcher was replaced by a local playable HTML build. The old outside-site launchers are replaced by locally hosted Happy Wheels classic demo and a clearly labeled Krillion fan edition. Getaway Shootout now uses the downloaded Unity build inside the site's game player.
+The catalog has 98 games, all played within Jon Arcade. The former Drive Mad outside-site launcher was replaced by a local playable HTML build. The old outside-site launchers are replaced by locally hosted Happy Wheels classic demo and a clearly labeled Krillion fan edition. Getaway Shootout now uses the downloaded Unity build inside the site's game player.
 
 The imported selection from the downloaded collection is Racer, Hextris, Space Invaders, Chrome Dino, Flappy Bird, BreakLock, Tic Tac Toe, Radius Raid, Stack, and Tetris. Sources and retained license files are recorded under `hosted-games/SOURCES.txt`. Wordle was excluded because the supplied copy did not render a working game; Doodle Jump was excluded because the supplied copy depends on missing external images.
 
@@ -70,7 +70,7 @@ Covers remain unobstructed, with favorite buttons below their artwork. Subway Su
 
 ### Collection edition and visual refresh
 
-The arcade now contains 90 games. The new Discover page features Drive Mad, a dedicated Jon Clicker card, collection shortcuts, recent games, and an organized library with live counts. Collection/category filters combine with search, favorites, sorting, and history. The responsive layout uses a compact navigation rail on tablets and a drawer on phones; Daylight and the existing color themes remain available. Original Clicker controls and save migrations are preserved.
+The arcade now contains 98 games. The new Discover page features Drive Mad, a dedicated Jon Clicker card, collection shortcuts, recent games, and an organized library with live counts. Collection/category filters combine with search, favorites, sorting, and history. The responsive layout uses a compact navigation rail on tablets and a drawer on phones; Daylight and the existing color themes remain available. Original Clicker controls and save migrations are preserved.
 
 **Papa’s collection (17):** all 14 original restaurant web games — Pizzeria, Burgeria, Taco Mia!, Freezeria, Pancakeria, Wingeria, Hot Doggeria, Cupcakeria, Pastaria, Donuteria, Cheeseria, Bakeria, Sushiria, and Scooperia — plus Papa Louie 1, 2, and 3. Flipline explicitly supplies these games for other sites at https://www.flipline.com/freegames.html. Their original SWFs and gameinfo files are unchanged. A local HTML player uses shared Ruffle 0.8.0, with its MIT/Apache licenses and verified npm package integrity. Start game enables audio; original splash screens, credits, and game menus remain intact. These are classic web editions, not the newer paid mobile or Deluxe releases. Progress is local to the browser and the game’s own save slots.
 
@@ -80,7 +80,7 @@ The arcade now contains 90 games. The new Discover page features Drive Mad, a de
 
 **PolyTrack:** switched from 0.6.3 to the older 0.5.2 release at the user’s request. Original files were downloaded from Kodub’s versioned host. The previous 0.6.3 copy is preserved outside the repository, and the pre-update Git backup also retains it. Original creator links and the arcade’s unofficial-version notice remain. PolyTrack saves belong to the version/browser; don’t assume newer tracks or profiles are backward-compatible.
 
-All non-Jon covers are downloaded online images with provenance in assets/covers/SOURCES.json. The homepage uses higher-resolution Drive Mad publisher art. Jon’s image and optional Forrest mode are unchanged.
+All non-Jon covers are downloaded online images with provenance in assets/covers/SOURCES.json. The homepage uses higher-resolution Drive Mad publisher art. Jon now has a new logo, three supplied photo looks, and a bidirectional Forrest Mode.
 
 ### Drive Mad
 
@@ -138,3 +138,15 @@ npm run test:offline-pack
 On Windows the browser test defaults to the standard Microsoft Edge path. Elsewhere, set `BROWSER_EXECUTABLE` to the installed Chromium or Chrome executable. `PLAYWRIGHT_MODULE` can point to an existing Playwright Core installation. QA screenshots and JSON results are written to ignored `qa-output/`.
 
 Checked locally: legacy save migration and backup, purchases and permanent boosts, rebirths and ascensions, offline caps, achievement rewards, 2048 merge rules, game controls, search, favorites, reload persistence, themes, fullscreen API fallback, 390px responsive layout, weather app and animated background loading. Upstream game and weather availability can change independently of this code.
+
+### Jon photo archive and complete Forrest swap
+
+Jon Clicker is the only clicker allowed in future additions (AGENTS.md). Its new SVG badge and wordmark also appear on the library cover. Three original user-supplied photos are preserved unchanged in assets/jon-lore/: The Board Meeting, Saxophone CEO, and Bluetooth Bumper. Each has a friendly caption, full-photo viewer and free cosmetic look; no production or prices change. Vehicle jokes do not refer to injuries.
+
+Forrest Mode is independent of the equipped look and swaps whole Jon/Forrest names in both directions throughout the clicker, including shops, achievements, captions and accessible labels. Solo portraits, reciprocal cast portraits, rain, backgrounds and the wordmark follow the mode. Group photos and the car remain their original photographs. Mode/Restore controls keep their literal operational names. Repeated refreshes do not swap already-rendered text again. Opt-in survives reload, original saves remain compatible, and the pre-change raw save is exportable in Customize.
+
+### More games from the supplied discovery sites
+
+Eight additional local games bring the catalog to 98: Yellow, Henry Stickmin: Escaping the Prison, Portal: The Flash Version, The World’s Hardest Game, Age of War, Minesweeper, Missile Game, and n-gon. The first five are unchanged classic Flash binaries, not mobile/remastered editions, running through the existing local Ruffle player. The others retain their source licenses and source links. Core play needs no external host. Optional external online extensions/community services are not included in the local-play guarantee.
+
+Chromebook Unlocked was used as a directory of links to separate game builds; its restricted website code, wrappers, and thumbnails were not copied. Shooym discovery led to independently credited source builds. A stuck Stealing the Diamond loader, missing downloads, a redirecting Retro Bowl build, and all other clickers were excluded. Local-game SOURCE.json files record pinned URLs/commits and modifications; online cover provenance is in assets/covers/SOURCES.json.

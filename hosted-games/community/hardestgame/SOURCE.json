@@ -1,0 +1,12 @@
+{
+  "id": "hardestgame",
+  "name": "Worlds Hardest Game",
+  "category": "Arcade",
+  "url": "https://cdn.jsdelivr.net/gh/sonvallhall/x7x@51cffb21c08c2ca9cecbed7aecf10d1afb8b9c72/wordes-hardest-gae.swf",
+  "sha256": "ee125fff640942ee4cb72a4a195e931b8d6a8bb6a3f6fce268fd8c8d7e0f91a8",
+  "listing": "https://chromebookunlocked.github.io/Worlds%20Hardest%20Game.html",
+  "discoveryCommit": "1befb7de0f56380a11bad4ed6a9e8ec55128391f",
+  "size": 744124,
+  "creator": "Snubby Land",
+  "note": "Original classic Flash browser game, not a mobile app or remastered collection. Original binary unchanged; local HTML/Ruffle wrapper by Jon Arcade."
+}

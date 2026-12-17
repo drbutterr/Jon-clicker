@@ -682,5 +682,69 @@
     "page": "https://github.com/negriniainda/block-blast-classic",
     "file": "assets/covers/block-blast.webp",
     "note": "Online Block Blast illustrative game art. Hosted game is the separately credited independent HTML fan edition."
+  },
+  {
+    "id": "yellow",
+    "name": "Yellow",
+    "url": "https://prod.addictinggames.com/sites/default/files/yellow_sp.png",
+    "page": "https://www.addictinggames.com/puzzle/yellow",
+    "file": "assets/covers/yellow.webp",
+    "note": "Downloaded online game image; hosted locally."
+  },
+  {
+    "id": "henryprison",
+    "name": "Henry Stickmin: Escaping the Prison",
+    "url": "https://prod.addictinggames.com/sites/default/files/escaping-the-prison_sp.png",
+    "page": "https://www.addictinggames.com/puzzle/escaping-the-prison",
+    "file": "assets/covers/henryprison.webp",
+    "note": "Downloaded online game image; hosted locally."
+  },
+  {
+    "id": "portalflash",
+    "name": "Portal: The Flash Version",
+    "url": "https://gamemedia.armorgames.com/107/icn_thmb.png",
+    "page": "https://armorgames.com/play/107/portal-the-flash-version",
+    "file": "assets/covers/portalflash.webp",
+    "note": "Downloaded online game image; hosted locally."
+  },
+  {
+    "id": "hardestgame",
+    "name": "The World’s Hardest Game",
+    "url": "https://prod.addictinggames.com/sites/default/files/TheWorldsHardestGame.png",
+    "page": "https://www.addictinggames.com/action/the-worlds-hardest-game",
+    "file": "assets/covers/hardestgame.webp",
+    "note": "Downloaded online game image; hosted locally."
+  },
+  {
+    "id": "ageofwar",
+    "name": "Age of War",
+    "url": "https://prod.addictinggames.com/sites/default/files/age-of-war.jpg",
+    "page": "https://www.addictinggames.com/strategy/age-of-war",
+    "file": "assets/covers/ageofwar.webp",
+    "note": "Downloaded online game image; hosted locally."
+  },
+  {
+    "id": "minesweeper",
+    "name": "Minesweeper",
+    "url": "https://raw.githubusercontent.com/thisisforworktrust/shooym-unblocked-games/9ce409f4df6067a13889e1f58cacd04d395fba4e/zheminesweeper/images/mine.png",
+    "page": "https://github.com/Joeynoh/HTML5-Minesweeper",
+    "file": "assets/covers/minesweeper.webp",
+    "note": "Downloaded online game image; hosted locally."
+  },
+  {
+    "id": "missilegame",
+    "name": "Missile Game",
+    "url": "https://lh4.ggpht.com/cQu-klK6DdZ2FpalLOA_nI1qnLemzJpGn_KI0u8Cju539pv2Lm_d_hS2NQzCspswGXHawYe-PhPUeG_3V0riFZ2f8w83tdtu9AFCPw",
+    "page": "https://experiments.withgoogle.com/missile-game",
+    "file": "assets/covers/missilegame.webp",
+    "note": "Downloaded online game image; hosted locally."
+  },
+  {
+    "id": "ngon",
+    "name": "n-gon",
+    "url": "https://flamepass.com/assets/imgs/g/n_gon.webp",
+    "page": "https://app.flamepass.com/g/n-gon-69f2s",
+    "file": "assets/covers/ngon.webp",
+    "note": "Downloaded online game image; hosted locally."
   }
 ]

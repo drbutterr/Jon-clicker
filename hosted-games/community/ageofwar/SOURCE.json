@@ -1,0 +1,12 @@
+{
+  "id": "ageofwar",
+  "name": "Age Of War",
+  "category": "Strategy",
+  "url": "https://cdn.jsdelivr.net/gh/artyomriseofnations/gs-swf@6ed8a67a935c49240d2a6dc1e8d4fc8466a28aca/Age%20of%20War.swf",
+  "sha256": "d4ae4734842d9d874b009d9097fa9635d424df26128a1a22177126e8e869c4ac",
+  "listing": "https://chromebookunlocked.github.io/Age%20Of%20War.html",
+  "discoveryCommit": "1befb7de0f56380a11bad4ed6a9e8ec55128391f",
+  "size": 3628478,
+  "creator": "Louissi",
+  "note": "Original classic Flash browser game, not a mobile app or remastered collection. Original binary unchanged; local HTML/Ruffle wrapper by Jon Arcade."
+}

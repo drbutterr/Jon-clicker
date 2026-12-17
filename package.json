@@ -23,7 +23,8 @@
     "test:block-blast": "node tests/block-blast.test.mjs",
     "test:player-wasd": "node tests/player-wasd.test.mjs",
     "test:online": "node tests/online-rooms.test.mjs",
-    "test:racing": "node tests/racing.test.mjs"
+    "test:racing": "node tests/racing.test.mjs",
+    "test:jon-cast": "node tests/jon-cast.test.cjs"
   },
   "devDependencies": {
     "playwright-core": "1.65.2"

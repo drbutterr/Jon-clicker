@@ -1,0 +1,7 @@
+{
+  "source": "https://github.com/landgreen/n-gon",
+  "commit": "b5d0311ae22b866f3bbefc1d6e0b370d6e696efd",
+  "license": "GPL-3.0",
+  "changes": "Local-resource policy, visible source link; n-gon optional remote controller loader omitted. Full corresponding unminified source is hosted alongside the game.",
+  "discovery": "https://thisisforworktrust.github.io/shooym-unblocked-games/"
+}

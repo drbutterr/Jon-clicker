@@ -1,0 +1,12 @@
+{
+  "id": "henryprison",
+  "name": "Henry Stickmin Escaping The Prison",
+  "category": "Adventure",
+  "url": "https://cdn.jsdelivr.net/gh/selenite-cc/flasharchive@187e8105c2afdd4dc1c49d36c840e933bef695dc/Henry%20Stickmin%20-%20Escaping%20the%20Prison.swf",
+  "sha256": "8802816b7cd80255e6588c539a70edde61270e7be77b482fc0cdebe385537705",
+  "listing": "https://chromebookunlocked.github.io/Henry%20Stickmin%20Escaping%20The%20Prison.html",
+  "discoveryCommit": "1befb7de0f56380a11bad4ed6a9e8ec55128391f",
+  "size": 9734373,
+  "creator": "PuffballsUnited",
+  "note": "Original classic Flash browser game, not a mobile app or remastered collection. Original binary unchanged; local HTML/Ruffle wrapper by Jon Arcade."
+}

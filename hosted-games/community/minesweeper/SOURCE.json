@@ -1,0 +1,6 @@
+{
+  "source": "https://github.com/Joeynoh/HTML5-Minesweeper",
+  "collection": "https://github.com/thisisforworktrust/shooym-unblocked-games/tree/9ce409f4df6067a13889e1f58cacd04d395fba4e/zheminesweeper",
+  "license": "MIT",
+  "changes": "Vendored jQuery; removed remote fonts and badges; added local-resource policy."
+}

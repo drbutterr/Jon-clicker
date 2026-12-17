@@ -1,0 +1,12 @@
+{
+  "id": "yellow",
+  "name": "Yellow",
+  "category": "Puzzle",
+  "url": "https://cdn.jsdelivr.net/gh/bubbls/UGS-file-encryption@cd9be47be124235eed88551970175458d7b34318/yellow.swf",
+  "sha256": "996943c96f24e1d4f6cf37d0237ad0891b51ffa8da7fac1a476e2ece79002bfd",
+  "listing": "https://chromebookunlocked.github.io/Yellow.html",
+  "discoveryCommit": "1befb7de0f56380a11bad4ed6a9e8ec55128391f",
+  "size": 4138550,
+  "creator": "Bart Bonte",
+  "note": "Original classic Flash browser game, not a mobile app or remastered collection. Original binary unchanged; local HTML/Ruffle wrapper by Jon Arcade."
+}
