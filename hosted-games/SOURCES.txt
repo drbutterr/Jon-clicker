@@ -115,11 +115,7 @@ BITLIFE — legacy browser build
 https://github.com/brunoiscool2/unblockedgames/tree/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/play/bitlife
 Supplied Unity browser edition, separate from the current Candywriter mobile application; source build metadata lists Moana Games. Original engine/data retained. Clean local HTML replaces the ad/analytics wrapper and absent loading images.
 
-POLYTRACK VERSION CHANGE — 0.5.2
-Current files: https://app-polytrack.kodub.com/0.5.2/
-Creator: Kodub. Official game: https://www.crazygames.com/game/polytrack
-Terms: https://www.kodub.com/terms/polytrack
-Replaces the 0.6.3 release listed above. The previous release is preserved outside the repo and in Git history. No engine code or outbound creator links were modified. Versioned source URLs and file hashes: polytrack-0.5.2/SOURCE.json.
+POLYTRACK VERSION CHANGE — 0.3.1 by Kodub replaces 0.5.2. Official HTML, version archive assets and reused Forced Square font. Details: polytrack-0.3.1/SOURCE.json.
 
 HAPPY WHEELS — classic demo v1.10
 Original game: Jim Bonacci / Fancy Force, https://totaljerkface.com/happy_wheels.tjf
@@ -142,8 +138,7 @@ PARKING MASTER 5.0 — original single-player browser game
 https://github.com/Parking-Master/Parking-Master-5.0/tree/716ce4615f38289618c19b5c09c0dd44df417725
 Original creator Parking Master, MIT license retained. Local single-player integration: relative assets, local guest adapter, local start/help page, removed optional analytics and namespaced storage. Original 3D models, physics, levels and credits retained. Online accounts, lobbies, leaderboard and cloud rewards are unavailable. Notiflix 3.2.8 (MIT) is bundled locally with license. Detailed source: parking-master/SOURCE.json.
 
-RACING COLLECTION — six classic browser games
-American Racing; American Racing 2; Formula Racer 2012; Grand Prix Go; Grand Prix Go 2; Heat Rush USA. TurboNuke / LongAnimals / RobotJam. Original binaries downloaded from TurboNuke and AddictingGames distribution URLs. Local HTML player uses the already bundled Ruffle emulator; binaries and original credits are retained. Detailed URLs and SHA-256 hashes: racing/*/SOURCE.json. These are stock-car, circuit and road racing games, not official NASCAR releases or verified Coolmath-hosted editions.
+Belmont Slipstream — original Jon Arcade game. Eggy Car — Beedo Games via https://playgama.com/game/eggy-car (online embed).
 
 BLOCK BLAST — CLASSIC FAN EDITION
 https://github.com/negriniainda/block-blast-classic/tree/632c7b148c83776caa91a203c9f160f9234052c1

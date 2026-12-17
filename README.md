@@ -15,18 +15,18 @@ Open http://127.0.0.1:4173. Use HTTP rather than opening `index.html` directly: 
 ## Current implementation
 
 - Responsive arcade library with categories, search, sorting, favorites and recently played games.
-- Jon Clicker Deluxe with improvements: eight click upgrades, eight auto machines, seven permanent soul upgrades, rebirth and super-rebirth progression, ascensions, twelve achievements, gems, daily gifts, six cosmetic looks, sound effects, click feedback, and offline earnings (50% production, capped at eight hours).
+- Jon Clicker Deluxe with improvements: eight click upgrades, eight auto machines, eight permanent soul upgrades, rebirth and super-rebirth progression, ascensions, twelve achievements, gems, daily gifts, six cosmetic looks, sound effects, click feedback, and offline earnings (50% production, capped at eight hours).
 - Four built-in arcade games: Neon Snake, 2048, Orbit Breaker, and Match Point. Mouse, touch, and keyboard controls are included where appropriate. Games have saved personal bests and fullscreen support.
 - Lime, Violet, Ocean and Daylight themes; reduced-motion and sound controls. Preferences are saved in the browser and synchronized between tabs.
 - The user's original Belmont County desktop weather station is adapted under `weather/`. `wallpaper.html` is its dedicated app, and Customize can enable it as the animated site background. Includes actual radar, station observations, forecasts, forecast details, feed health, and NWS alerts. It requires internet and the upstream services to be available.
 
 ### Games that play here
 
-The catalog has 98 games, all played within Jon Arcade. The former Drive Mad outside-site launcher was replaced by a local playable HTML build. The old outside-site launchers are replaced by locally hosted Happy Wheels classic demo and a clearly labeled Krillion fan edition. Getaway Shootout now uses the downloaded Unity build inside the site's game player.
+The catalog has 94 games, all played within Jon Arcade. The former Drive Mad outside-site launcher was replaced by a local playable HTML build. The old outside-site launchers are replaced by locally hosted Happy Wheels classic demo and a clearly labeled Krillion fan edition. Getaway Shootout now uses the downloaded Unity build inside the site's game player.
 
 The imported selection from the downloaded collection is Racer, Hextris, Space Invaders, Chrome Dino, Flappy Bird, BreakLock, Tic Tac Toe, Radius Raid, Stack, and Tetris. Sources and retained license files are recorded under `hosted-games/SOURCES.txt`. Wordle was excluded because the supplied copy did not render a working game; Doodle Jump was excluded because the supplied copy depends on missing external images.
 
-Imported games use local assets and an in-page player with restart, fullscreen, and per-game controls. Their game assets are local; Krillion Online Play additionally uses the hosted HTTPS room service. Other pages block third-party network resources; optional analytics and remote decorations were removed. Unity's optional analytics attempts are blocked without modifying its engine binaries. Getaway Shootout needs WebGL and a desktop keyboard; Racer, Space Invaders, Radius Raid, and Tetris also expect desktop controls. Games retain their own audio settings.
+Imported games use local assets and an in-page player with restart, fullscreen, and per-game controls. Their game assets are local; Krillion Online Play additionally uses the hosted HTTPS room service. Other locally hosted pages block third-party network resources; optional analytics and remote decorations were removed. Unity's optional analytics attempts are blocked without modifying its engine binaries. Getaway Shootout needs WebGL and a desktop keyboard; Racer, Space Invaders, Radius Raid, and Tetris also expect desktop controls. Games retain their own audio settings.
 
 ### Additional games and Jon / Forrest selection repair
 
@@ -54,7 +54,7 @@ Krillion — Fan Edition is sammypars’s independent question bank and game imp
 
 ### Racing games and Block Blast
 
-Parking Master 5.0 was removed at the user’s request, with restoration backups outside the repo and in Git history. Six classic racers were added: American Racing, American Racing 2, Formula Racer 2012, Grand Prix Go, Grand Prix Go 2, and Heat Rush USA. Original SWFs are unchanged and run in a local Ruffle HTML player; publisher art is downloaded locally. These are stock-car/circuit/road racing games, not official NASCAR games or verified Coolmath-hosted builds. Sources and hashes are in hosted-games/racing/*/SOURCE.json.
+Belmont Slipstream replaces the six December 16 racers. Eggy Car uses Playgama’s online embed. Ari’s Pit Crew costs 640 souls initially (+8× click and +6× auto).
 
 Block Blast — Classic is negriniainda’s MIT-licensed independent HTML fan edition, separate from the official mobile app. It retains original drag/drop puzzle logic, touch input, local scores, pause and restart, with namespaced browser storage. Source commit 632c7b148c83776caa91a203c9f160f9234052c1; source README and MIT license retained.
 
@@ -70,7 +70,7 @@ Covers remain unobstructed, with favorite buttons below their artwork. Subway Su
 
 ### Collection edition and visual refresh
 
-The arcade now contains 98 games. The new Discover page features Drive Mad, a dedicated Jon Clicker card, collection shortcuts, recent games, and an organized library with live counts. Collection/category filters combine with search, favorites, sorting, and history. The responsive layout uses a compact navigation rail on tablets and a drawer on phones; Daylight and the existing color themes remain available. Original Clicker controls and save migrations are preserved.
+The arcade now contains 94 games. The new Discover page features Drive Mad, a dedicated Jon Clicker card, collection shortcuts, recent games, and an organized library with live counts. Collection/category filters combine with search, favorites, sorting, and history. The responsive layout uses a compact navigation rail on tablets and a drawer on phones; Daylight and the existing color themes remain available. Original Clicker controls and save migrations are preserved.
 
 **Papa’s collection (17):** all 14 original restaurant web games — Pizzeria, Burgeria, Taco Mia!, Freezeria, Pancakeria, Wingeria, Hot Doggeria, Cupcakeria, Pastaria, Donuteria, Cheeseria, Bakeria, Sushiria, and Scooperia — plus Papa Louie 1, 2, and 3. Flipline explicitly supplies these games for other sites at https://www.flipline.com/freegames.html. Their original SWFs and gameinfo files are unchanged. A local HTML player uses shared Ruffle 0.8.0, with its MIT/Apache licenses and verified npm package integrity. Start game enables audio; original splash screens, credits, and game menus remain intact. These are classic web editions, not the newer paid mobile or Deluxe releases. Progress is local to the browser and the game’s own save slots.
 
@@ -78,7 +78,7 @@ The arcade now contains 98 games. The new Discover page features Drive Mad, a de
 
 **BitLife:** a locally hosted legacy Unity browser build from the supplied collection. It is separate from the current mobile app. The engine and game data are unchanged; the wrapper omits unrelated advertising/analytics and broken loading decorations.
 
-**PolyTrack:** switched from 0.6.3 to the older 0.5.2 release at the user’s request. Original files were downloaded from Kodub’s versioned host. The previous 0.6.3 copy is preserved outside the repository, and the pre-update Git backup also retains it. Original creator links and the arcade’s unofficial-version notice remain. PolyTrack saves belong to the version/browser; don’t assume newer tracks or profiles are backward-compatible.
+**PolyTrack:** 0.3.1 replaces 0.5.2, preserved in Git. Newer profiles or tracks may not be compatible.
 
 All non-Jon covers are downloaded online images with provenance in assets/covers/SOURCES.json. The homepage uses higher-resolution Drive Mad publisher art. Jon now has a new logo, three supplied photo looks, and a bidirectional Forrest Mode.
 
@@ -88,7 +88,7 @@ Drive Mad is hosted under `hosted-games/drive-mad/` from the pinned BluePotato10
 
 ### PolyTrack
 
-PolyTrack 0.5.2 is hosted locally under `hosted-games/polytrack-0.5.2/`, with browser assets downloaded directly from Kodub’s official versioned host. The game retains its original bundles, links, and automatic unofficial notice; its HTML adds the developer-documented reupload configuration and noindex metadata. The arcade displays Kodub attribution, an official-game link, and the terms. WASD/arrows drive, R/Enter resets, and T/Backspace restarts. WebGL is required; online services depend on Kodub and may be unavailable on this host. The cover uses Kodub’s original online artwork. The arcade now has 80 games.
+PolyTrack 0.3.1 is hosted locally under `hosted-games/polytrack-0.3.1/`, using Kodub’s HTML, version archive files and the Forced Square font from 0.5.2. See SOURCE.json. The arcade displays Kodub attribution, an official-game link, and the terms. WASD/arrows drive, R/Enter resets, and T/Backspace restarts. WebGL is required; online services depend on Kodub and may be unavailable on this host. The cover uses Kodub’s original online artwork. The arcade now has 94 games.
 
 ### Jon Clicker Deluxe, restored
 
@@ -147,6 +147,6 @@ Forrest Mode is independent of the equipped look and swaps whole Jon/Forrest nam
 
 ### More games from the supplied discovery sites
 
-Eight additional local games bring the catalog to 98: Yellow, Henry Stickmin: Escaping the Prison, Portal: The Flash Version, The World’s Hardest Game, Age of War, Minesweeper, Missile Game, and n-gon. The first five are unchanged classic Flash binaries, not mobile/remastered editions, running through the existing local Ruffle player. The others retain their source licenses and source links. Core play needs no external host. Optional external online extensions/community services are not included in the local-play guarantee.
+Eight additional local games brought the catalog to 98: Yellow, Henry Stickmin: Escaping the Prison, Portal: The Flash Version, The World’s Hardest Game, Age of War, Minesweeper, Missile Game, and n-gon. The first five are unchanged classic Flash binaries, not mobile/remastered editions, running through the existing local Ruffle player. The others retain their source licenses and source links. Core play needs no external host. Optional external online extensions/community services are not included in the local-play guarantee.
 
 Chromebook Unlocked was used as a directory of links to separate game builds; its restricted website code, wrappers, and thumbnails were not copied. Shooym discovery led to independently credited source builds. A stuck Stealing the Diamond loader, missing downloads, a redirecting Retro Bowl build, and all other clickers were excluded. Local-game SOURCE.json files record pinned URLs/commits and modifications; online cover provenance is in assets/covers/SOURCES.json.

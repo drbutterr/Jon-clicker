@@ -19,3 +19,10 @@ test('legacy Forrest selection returns to Jon without losing progress or unlocke
 test('explicit Forrest selection survives saves while Jon remains the default',()=>{assert.equal(fresh().skin,'classic');const selected={...fresh(),skins:['classic','forrest'],skin:'forrest',forrestOptIn:true};const loaded=migrate(JSON.parse(JSON.stringify(selected)));assert.equal(loaded.skin,'forrest');assert.equal(loaded.forrestOptIn,true);loaded.skin='classic';loaded.forrestOptIn=false;assert.equal(migrate(loaded).skin,'classic')});
 
 test('Forrest mode is independent of free photo looks and preserves progress on reload',async()=>{const {castText,castPhoto,castProfiles,isForrestMode}=await import('../jon-lore.js');const state={...fresh(),points:54321,perClick:17,souls:9,skin:'band',skins:['classic','band'],forrestOptIn:true,forrestMode:true};const loaded=migrate(JSON.parse(JSON.stringify(state)));assert.equal(loaded.skin,'band');assert.equal(isForrestMode(loaded),true);for(const key of ['points','perClick','souls'])assert.equal(loaded[key],state[key]);assert.equal(castText('Jon and Forrest, JON and FORREST, Jonathan',true),'Forrest and Jon, FORREST and JON, Jonathan');assert.equal(castText('Jon and Forrest',false),'Jon and Forrest');assert.equal(castPhoto({role:'jon',image:'jon.jpg'},true),castProfiles.forrest.image);assert.equal(castPhoto({role:'forrest',image:'old.png'},true),castProfiles.jon.image);assert.equal(castPhoto({role:'group',image:'group.png'},true),'group.png');loaded.forrestMode=false;loaded.forrestOptIn=false;assert.equal(isForrestMode(migrate(loaded)),false)});
+
+test('seven-slot saves can buy Ari and keep the upgrade through rebirth',()=>{
+ const original=fresh();original.soulUpgrades.length=7;original.soulUpgrades[6].count=2;original.souls=640;
+ const s=migrate(original);assert.equal(s.soulUpgrades[6].count,2);assert.match(s.soulUpgrades[7].name,/Ari/);
+ assert.equal(buy(s,'soulUpgrades',7),1);assert.equal(s.souls,0);
+ s.points=s.rebirthCost;rebirth(s);assert.equal(migrate(s).soulUpgrades[7].count,1);
+});

@@ -1,0 +1,7 @@
+{
+  "creator": "Kodub",
+  "version": "0.3.1",
+  "official": "https://app-polytrack.kodub.com/0.3.1/",
+  "archive": "https://github.com/PolyTrack-Archive/PolyTrack-Archive.github.io/tree/77159ef049e5080651e88a522dc3c4a407cc9cea/versions/0.3.1",
+  "notes": "Official HTML with noindex and configuration; archive fallback for assets and bundles. Forced Square font files from Kodub 0.5.2."
+}

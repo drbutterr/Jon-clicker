@@ -1,9 +1,9 @@
 import {lorePhotos,castProfiles,isForrestMode,projectCast,castPhoto,castText} from './jon-lore.js?v=jon-lore-20261216';
-import {attachWasdMapping,releaseMappedKeys} from './keyboard.js?v=jon-cast-20261216';
-import {classicMarkup,classicShopMarkup} from './classic-clicker.js?v=jon-cast-20261216';
-import {catalog} from './catalog.js?v=jon-cast-20261216';
-import {SAVE_KEY,fresh,migrate,multipliers,earn,buy,rebirth,ascend,achievements,checkAchievements,offline,fmt} from './core.js?v=jon-cast-20261216';
-import {launchGame} from './games.js?v=jon-cast-20261216';
+import {attachWasdMapping,releaseMappedKeys} from './keyboard.js?v=belmont-ari-1217';
+import {classicMarkup,classicShopMarkup} from './classic-clicker.js?v=belmont-ari-1217';
+import {catalog} from './catalog.js?v=belmont-ari-1217';
+import {SAVE_KEY,fresh,migrate,multipliers,earn,buy,rebirth,ascend,achievements,checkAchievements,offline,fmt} from './core.js?v=belmont-ari-1217';
+import {launchGame} from './games.js?v=belmont-ari-1217';
 const $=s=>document.querySelector(s),main=$('#main');
 export function toast(message){const el=document.createElement('div');el.className='toast';el.textContent=$('#classic-clicker')?castText(message,isForrestMode(game)):message;$('#toasts').append(el);setTimeout(()=>el.remove(),4500);}
 const read=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key))??fallback}catch{return fallback}};
