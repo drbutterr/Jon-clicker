@@ -1,8 +1,35 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Belmont Slipstream</title>
-<style>
-*{box-sizing:border-box}body{margin:0;background:#15152c;color:white;font:700 16px system-ui;overflow:hidden;touch-action:none;user-select:none}canvas{width:100vw;height:100dvh;display:block}button{font:inherit;color:white;border:1px solid #ffffff55;background:#181632cc;border-radius:12px;padding:12px 18px;cursor:pointer;touch-action:none}button:active{background:#ab4739}#panel{position:absolute;inset:0;display:grid;place-content:center;text-align:center;background:linear-gradient(#18133544,#10091ac9);padding:18px}#panel[hidden]{display:none}h1{font:italic 1000 clamp(34px,8vw,92px)/.88 system-ui;letter-spacing:-.055em;text-shadow:0 6px #6c2444;margin:16px 0}em{color:#ffcb57}p{max-width:480px;justify-self:center;line-height:1.55;font-size:clamp(13px,2vw,17px)}#go{background:#ffbc46;color:#301827;justify-self:center;min-width:180px;box-shadow:0 5px #af4832}#pause{position:absolute;right:12px;top:12px}nav{display:flex;gap:6px;position:absolute;bottom:12px;left:12px;right:12px}nav button{min-height:54px}#brake{margin-left:auto}#boost{color:#72fff9}small{letter-spacing:3px;color:#ffe5bc} @media(max-height:440px){h1{font-size:38px}p{margin:6px}}
-body:has(#panel:not([hidden])) nav,body:has(#panel:not([hidden])) #pause{display:none}#panel{backdrop-filter:blur(3px)}@media(max-width:560px){canvas{height:65dvh;margin-top:10dvh}nav button{padding:10px}} </style><canvas id="track" width="1200" height="720" aria-label="Sunset highway race"></canvas>
-<nav><button data-key="left" aria-label="Steer left">◀</button><button data-key="right" aria-label="Steer right">▶</button><button id="brake" data-key="brake">Brake</button><button id="boost" data-key="boost">Boost</button></nav>
-<button id="pause" aria-label="Pause race">Ⅱ</button>
-<section id="panel"><small>OHIO • 5 KM SPRINT</small><h1 id="title">BELMONT<br><em>SLIPSTREAM</em></h1><p id="hint">Auto throttle. Steer with ← → or A/D. Follow a rival to charge boost, then pull out and press Space to pass. ↓ or S brakes.</p><button id="go">Start race</button></section>
-<script src="race.js"></script></html>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Belmont Slipstream 3D</title>
+<link rel="stylesheet" href="race.css">
+<link rel="preload" as="font" crossorigin href="BarlowCondensed-BlackItalic.ttf">
+</head><body data-phase="grid">
+<canvas id="track" aria-label="A three-dimensional road race through the Belmont hills"></canvas>
+<div id="light"></div>
+<div id="tools">
+<button id="audio" title="Toggle sound (M)" aria-label="Sound" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path id="waves" d="M16 8q4 4 0 8M19 5q7 7 0 14"/><path id="mute" d="m16 10 5 5m0-5-5 5"/></svg></button>
+<button id="camera" title="Change camera (C)" aria-label="Change camera"><svg viewBox="0 0 24 24"><path d="M3 7h5l2-3h4l2 3h5v13H3Z"/><circle cx="12" cy="13" r="4"/></svg></button>
+<button id="pause" title="Pause (P)" aria-label="Pause race"><svg viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14m8-14v14"/></svg></button>
+</div>
+<section id="panel">
+<div id="intro"><div class="kicker"><i></i> BELMONT COUNTY &nbsp; / &nbsp; OHIO</div>
+<h1 id="title">BELMONT<br><em>SLIPSTREAM</em></h1>
+<div id="spec">5 KM SPRINT <b>•</b> 10 DRIVERS <b>•</b> GOLDEN HOUR</div>
+<div id="paint" role="group" aria-label="Choose car paint"></div></div>
+<div id="result" hidden><div class="kicker" id="flag"></div><h2 id="headline"></h2><p id="summary"></p></div>
+<div class="actions"><button id="go">Start race</button><button id="restart" hidden>Restart</button><button id="garage" hidden>Garage</button></div>
+<div id="best"></div>
+</section>
+<div id="help"><span><kbd>←</kbd> <kbd>→</kbd> Steer</span><span><kbd>↓</kbd> Brake</span><span><kbd>Space</kbd> Boost</span><span><kbd>C</kbd> Camera</span></div>
+<div id="hud" hidden>
+<div id="place"><small>POSITION</small><strong id="pos">10</strong><span> / 10</span></div>
+<div id="route"><small id="zone">BELMONT RIDGE</small><div id="line"><div id="progress"></div></div><div class="times"><span id="time">0:00.00</span><span id="left">5.00 KM</span></div></div>
+<div id="meter"><strong id="mph">0</strong> MPH<div id="tach"></div></div>
+<div id="power"><small>⚡ BOOST <span id="percent"></span></small><div id="bar"><div id="fill"></div></div></div>
+<div id="message"></div><div id="count"></div>
+<nav><button data-key="left" aria-label="Steer left">◀</button><button data-key="right" aria-label="Steer right">▶</button><button data-key="brake">Brake</button><button data-key="boost">Boost</button></nav>
+</div>
+<script>if(!document.getElementById('track').getContext('webgl2',{antialias:true,alpha:false})) location.replace('classic.html')</script>
+<script type="module" src="race.js"></script>
+</body></html>

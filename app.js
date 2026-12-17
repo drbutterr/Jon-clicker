@@ -1,7 +1,7 @@
 import {lorePhotos,castProfiles,isForrestMode,projectCast,castPhoto,castText} from './jon-lore.js?v=jon-lore-20261216';
 import {attachWasdMapping,releaseMappedKeys} from './keyboard.js?v=smooth-1217';
 import {classicMarkup,classicShopMarkup} from './classic-clicker.js?v=smooth-1217';
-import {catalog} from './catalog.js?v=belmont-ari-1217';
+import {catalog} from './catalog.js?v=slip3d-1';
 import {SAVE_KEY,fresh,migrate,multipliers,earn,buy,rebirth,ascend,achievements,checkAchievements,offline,fmt} from './core.js?v=belmont-ari-1217';
 import {launchGame} from './games.js?v=belmont-ari-1217';
 const $=s=>document.querySelector(s),main=$('#main');
@@ -9,6 +9,12 @@ export function toast(message){const el=document.createElement('div');el.classNa
 const read=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key))??fallback}catch{return fallback}};
 let storageError=false;function write(key,value){try{localStorage.setItem(key,JSON.stringify(value));return true}catch{if(!storageError){toast('Browser storage is unavailable. Export your save to keep progress.');storageError=true}return false}}
 let prefs={theme:'lime',sound:false,motion:!matchMedia('(prefers-reduced-motion: reduce)').matches,background:'none',wasdArrows:false,...read('jonArcadePrefs',{})};
+// Reset the old mapping once, then honor explicit choices on this release.
+if(prefs.wasdDefaultVersion!==2){
+ prefs.wasdArrows=false;
+ prefs.wasdDefaultVersion=2;
+ write('jonArcadePrefs',prefs);
+}
 let favorites=read('jonArcadeFavorites',[]),recent=read('jonArcadeRecent',[]);if(!Array.isArray(favorites))favorites=[];if(!Array.isArray(recent))recent=[];
 let game=fresh(),saveBlocked=false;
 try{const raw=localStorage.getItem(SAVE_KEY);if(raw){if(!localStorage.getItem('jonClickerBackupBeforeCastSwap'))localStorage.setItem('jonClickerBackupBeforeCastSwap',raw);if(!localStorage.getItem('jonClickerBackupBeforeV2'))localStorage.setItem('jonClickerBackupBeforeV2',raw);const stored=JSON.parse(raw);if(stored.skin==='forrest'&&stored.forrestOptIn!==true&&!localStorage.getItem('jonClickerBackupBeforeJonRepair'))localStorage.setItem('jonClickerBackupBeforeJonRepair',raw);game=migrate(stored);const gain=offline(game);if(gain>1)setTimeout(()=>toast(`Welcome back! Your machines earned ${fmt(gain)} points while away.`),700)}}catch{saveBlocked=true;setTimeout(()=>toast('Your previous save could not be read. It is preserved. Import a valid save or export the backup in Customize.'),800)}

@@ -13,27 +13,15 @@ export const catalog=[
     "cover": "assets/covers/block-blast.webp"
   },
   {
-    "id": "eggy-car",
-    "name": "Eggy Car",
-    "category": "Racing",
-    "tag": "Online",
-    "color": "#bd5142",
-    "art": "racer",
-    "description": "Balance the egg over rolling hills. Online via Playgama.",
-    "controls": "Press Play, then use left and right arrows or touch pedals. Internet required. Use native controls.",
-    "src": "hosted-games/eggy-car/index.html",
-    "cover": "assets/covers/eggy-car.webp"
-  },
-  {
     "id": "belmont",
-    "name": "Belmont Slipstream",
+    "name": "Belmont Slipstream 3D",
     "category": "Racing",
-    "tag": "Original",
+    "tag": "Original 3D",
     "color": "#bd5142",
     "art": "racer",
-    "description": "Draft past nine rivals on a 5 km sunset sprint.",
-    "controls": "Auto throttle. Steer with arrows or A/D. Follow rivals to charge boost. Space boosts, S or down brakes, P pauses. Touch controls included.",
-    "src": "hosted-games/belmont/index.html",
+    "description": "Chase nine rivals over the hills and bridges of Belmont County in a 5 km sunset sprint.",
+    "controls": "Auto throttle. Steer with ← / →, ↓ brakes. Draft to charge boost and hold Space to pass. C changes camera, P pauses, M toggles sound. Enable WASD in the player bar to use A/D and S. Touch buttons on phones. Classic view on devices without WebGL 2.",
+    "src": "hosted-games/belmont/index.html?v=3d1",
     "cover": "assets/covers/belmont.webp"
   },
   {

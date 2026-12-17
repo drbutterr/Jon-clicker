@@ -138,7 +138,7 @@ PARKING MASTER 5.0 — original single-player browser game
 https://github.com/Parking-Master/Parking-Master-5.0/tree/716ce4615f38289618c19b5c09c0dd44df417725
 Original creator Parking Master, MIT license retained. Local single-player integration: relative assets, local guest adapter, local start/help page, removed optional analytics and namespaced storage. Original 3D models, physics, levels and credits retained. Online accounts, lobbies, leaderboard and cloud rewards are unavailable. Notiflix 3.2.8 (MIT) is bundled locally with license. Detailed source: parking-master/SOURCE.json.
 
-Belmont Slipstream — original Jon Arcade game. Eggy Car — Beedo Games via https://playgama.com/game/eggy-car (online embed).
+Belmont Slipstream 3D — original geometry, course and gameplay. Three.js 0.160.1 MIT (THREE-LICENSE.txt), Barlow Condensed Black Italic from Google Fonts (OFL.txt).
 
 BLOCK BLAST — CLASSIC FAN EDITION
 https://github.com/negriniainda/block-blast-classic/tree/632c7b148c83776caa91a203c9f160f9234052c1

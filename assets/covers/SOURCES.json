@@ -706,13 +706,5 @@
     "file": "assets/covers/belmont.webp",
     "page": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&fit=crop&fm=webp",
     "note": "Illustrative car photo"
-  },
-  {
-    "id": "eggy-car",
-    "name": "Eggy Car",
-    "url": "https://raw.githubusercontent.com/brunoiscool2/unblockedgames/8e1b7aacdbb8086d0b4023465602437b52c1c6cc/icons/eggy-car.webp",
-    "file": "assets/covers/eggy-car.webp",
-    "page": "https://playgama.com/game/eggy-car",
-    "note": "Game icon"
   }
 ]

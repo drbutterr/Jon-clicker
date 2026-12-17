@@ -22,7 +22,7 @@ Open http://127.0.0.1:4173. Use HTTP rather than opening `index.html` directly: 
 
 ### Games that play here
 
-The catalog has 94 games, all played within Jon Arcade. The former Drive Mad outside-site launcher was replaced by a local playable HTML build. The old outside-site launchers are replaced by locally hosted Happy Wheels classic demo and a clearly labeled Krillion fan edition. Getaway Shootout now uses the downloaded Unity build inside the site's game player.
+The catalog has 93 games, all played within Jon Arcade. The former Drive Mad outside-site launcher was replaced by a local playable HTML build. The old outside-site launchers are replaced by locally hosted Happy Wheels classic demo and a clearly labeled Krillion fan edition. Getaway Shootout now uses the downloaded Unity build inside the site's game player.
 
 The imported selection from the downloaded collection is Racer, Hextris, Space Invaders, Chrome Dino, Flappy Bird, BreakLock, Tic Tac Toe, Radius Raid, Stack, and Tetris. Sources and retained license files are recorded under `hosted-games/SOURCES.txt`. Wordle was excluded because the supplied copy did not render a working game; Doodle Jump was excluded because the supplied copy depends on missing external images.
 
@@ -54,7 +54,7 @@ Krillion — Fan Edition is sammypars’s independent question bank and game imp
 
 ### Racing games and Block Blast
 
-Belmont Slipstream replaces the six December 16 racers. Eggy Car uses Playgama’s online embed. Ari’s Pit Crew costs 640 souls initially (+8× click and +6× auto).
+Belmont Slipstream 3D is a local 5 km race with nine rivals, drafting, three camera angles and a classic fallback for browsers without WebGL 2. The WASD mapper defaults to off, resetting older choices once. Ari’s Pit Crew costs 640 souls initially (+8× click and +6× auto).
 
 Block Blast — Classic is negriniainda’s MIT-licensed independent HTML fan edition, separate from the official mobile app. It retains original drag/drop puzzle logic, touch input, local scores, pause and restart, with namespaced browser storage. Source commit 632c7b148c83776caa91a203c9f160f9234052c1; source README and MIT license retained.
 
@@ -70,7 +70,7 @@ Covers remain unobstructed, with favorite buttons below their artwork. Subway Su
 
 ### Collection edition and visual refresh
 
-The arcade now contains 94 games. The new Discover page features Drive Mad, a dedicated Jon Clicker card, collection shortcuts, recent games, and an organized library with live counts. Collection/category filters combine with search, favorites, sorting, and history. The responsive layout uses a compact navigation rail on tablets and a drawer on phones; Daylight and the existing color themes remain available. Original Clicker controls and save migrations are preserved.
+The arcade now contains 93 games. The new Discover page features Drive Mad, a dedicated Jon Clicker card, collection shortcuts, recent games, and an organized library with live counts. Collection/category filters combine with search, favorites, sorting, and history. The responsive layout uses a compact navigation rail on tablets and a drawer on phones; Daylight and the existing color themes remain available. Original Clicker controls and save migrations are preserved.
 
 **Papa’s collection (17):** all 14 original restaurant web games — Pizzeria, Burgeria, Taco Mia!, Freezeria, Pancakeria, Wingeria, Hot Doggeria, Cupcakeria, Pastaria, Donuteria, Cheeseria, Bakeria, Sushiria, and Scooperia — plus Papa Louie 1, 2, and 3. Flipline explicitly supplies these games for other sites at https://www.flipline.com/freegames.html. Their original SWFs and gameinfo files are unchanged. A local HTML player uses shared Ruffle 0.8.0, with its MIT/Apache licenses and verified npm package integrity. Start game enables audio; original splash screens, credits, and game menus remain intact. These are classic web editions, not the newer paid mobile or Deluxe releases. Progress is local to the browser and the game’s own save slots.
 
@@ -88,7 +88,7 @@ Drive Mad is hosted under `hosted-games/drive-mad/` from the pinned BluePotato10
 
 ### PolyTrack
 
-PolyTrack 0.3.1 is hosted locally under `hosted-games/polytrack-0.3.1/`, using Kodub’s HTML, version archive files and the Forced Square font from 0.5.2. See SOURCE.json. The arcade displays Kodub attribution, an official-game link, and the terms. WASD/arrows drive, R/Enter resets, and T/Backspace restarts. WebGL is required; online services depend on Kodub and may be unavailable on this host. The cover uses Kodub’s original online artwork. The arcade now has 94 games.
+PolyTrack 0.3.1 is hosted locally under `hosted-games/polytrack-0.3.1/`, using Kodub’s HTML, version archive files and the Forced Square font from 0.5.2. See SOURCE.json. The arcade displays Kodub attribution, an official-game link, and the terms. WASD/arrows drive, R/Enter resets, and T/Backspace restarts. WebGL is required; online services depend on Kodub and may be unavailable on this host. The cover uses Kodub’s original online artwork. The arcade now has 93 games.
 
 ### Jon Clicker Deluxe, restored
 
