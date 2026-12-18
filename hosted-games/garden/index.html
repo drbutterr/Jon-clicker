@@ -19,6 +19,12 @@ button{margin-top:12px;background:#23664a;color:#fffbea;cursor:pointer;border:0;
 button:hover{background:#347f50}
 #status{font-size:13px;margin:13px 0 0;min-height:18px}
 @media(max-height:450px){main{padding:12px 20px 4px}#badge{display:none}h1{margin-bottom:12px}}
+
+#gate{background:linear-gradient(#13435c,#ae6841 52%,#db862f)}
+#farm{filter:brightness(.68) saturate(1.35)}
+#gate main{background:#131d1b;border:1px solid #745a3b;color:#fff3dd;border-radius:15px;box-shadow:0 14px 60px #05090799}
+#gate small{color:#ffba58}#badge{background:#eda239}#gate input{color:#fffae9;background:#242c27;border-color:#504e3e}#gate input::placeholder{color:#b9b49e}
+#gate button{color:#181d16;background:#f8a837;box-shadow:0 4px #a9561c}
 </style>
 <div id="gate">
 <svg id="farm" viewBox="0 0 1440 850" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
@@ -66,7 +72,7 @@ button.onclick=async()=>{
     field.value='';
     const material=await crypto.subtle.importKey('raw',raw,'PBKDF2',false,['deriveKey']);
     raw.fill(0);
-    const response=await fetch('garden.bin?v=1');
+    const response=await fetch('garden.bin?v=roam2');
     if(!response.ok)throw Error();
     const bytes=new Uint8Array(await response.arrayBuffer());
     const key=await crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:bytes.slice(0,16),iterations:600000},material,{name:'AES-GCM',length:256},false,['decrypt']);
@@ -80,7 +86,7 @@ button.onclick=async()=>{
     css.textContent=game.css;
     document.head.append(css);
     document.body.innerHTML=game.html;
-    await start(game.images);
+    await start(game.images,Uint8Array.from(atob(game.mesh),c=>c.charCodeAt(0)).buffer);
   }catch(e){
     if(status.isConnected){status.textContent=error;field.focus()}
     else {document.body.textContent=error;console.error(e)}
