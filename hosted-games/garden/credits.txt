@@ -1,0 +1,20 @@
+Garden of Jon | Photo references
+
+The garden uses AI-assisted background removal and photo adaptations.
+No endorsement by the companies pictured is implied.
+
+2002 Buick Regal in silver gray
+https://www.consumerreports.org/cars/buick/regal/2002/overview
+
+Crunchy taco | Taco Bell
+https://www.tacobell.com/food/menuitem/Crunchy-Taco
+
+ChipotleBurritoBowl.jpg | Bremps
+https://commons.wikimedia.org/wiki/File:ChipotleBurritoBowl.jpg
+Bowl cutout adapted from the original by removing the background and spoon.
+This adaptation is shared under CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Orange cap | Afalite product photograph
+
+Three.js | MIT license in ../belmont/THREE-LICENSE.txt

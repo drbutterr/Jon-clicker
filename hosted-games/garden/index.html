@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Garden of Jon</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#a1e4ee;color:#193f34;font:600 16px "Trebuchet MS",system-ui,sans-serif}
+#gate{height:100dvh;overflow:auto;display:grid;place-items:center;padding:16px;background:linear-gradient(#7fd3f2,#e2f6de 64%,#f6e7a7)}
+#farm{position:fixed;inset:auto 0 0;width:100%;height:100%;pointer-events:none}
+main{position:relative;width:min(392px,100%);padding:32px 30px 18px;background:#fffbea;border:4px solid white;border-radius:28px;text-align:center;box-shadow:0 7px #dfc991,0 20px 46px #143b3460}
+#badge{width:72px;height:72px;border-radius:24px;background:#daee9e;margin:0 auto 16px;display:grid;place-items:center;transform:rotate(-6deg)}
+small{font-size:11px;letter-spacing:2.4px;text-transform:uppercase;color:#417458;font-weight:900}
+h1{font:bold clamp(30px,8vw,44px)/1.04 Georgia,serif;letter-spacing:-2px;margin:6px 0 26px}
+input,button{font:inherit;color:inherit;border-radius:15px;width:100%;padding:14px 12px}
+input{border:2px solid #d6d9bf;background:white}
+input:focus{outline:3px solid #84bb71}
+button{margin-top:12px;background:#23664a;color:#fffbea;cursor:pointer;border:0;box-shadow:0 4px #143f32;font-weight:bold}
+button:hover{background:#347f50}
+#status{font-size:13px;margin:13px 0 0;min-height:18px}
+@media(max-height:450px){main{padding:12px 20px 4px}#badge{display:none}h1{margin-bottom:12px}}
+</style>
+<div id="gate">
+<svg id="farm" viewBox="0 0 1440 850" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs>
+<g id="cloud" fill="#fffdeb"><rect x="-95" y="0" width="202" height="34" rx="17"/><circle r="45"/><circle cx="-48" cy="8" r="23"/><circle cx="50" cy="10" r="29"/></g>
+<g id="elm"><path stroke="#765338" stroke-width="16" d="M0 0V-118"/><ellipse cy="-129" rx="56" ry="91" fill="#418963"/><ellipse cy="-145" cx="-11" rx="43" ry="74" fill="#75b64f"/></g>
+<g id="fence" fill="#fff4cc"><path id="p" d="M-12 0v-109l12-10 12 10V0z"/><use href="#p" x="96"/><use href="#p" x="192"/><use href="#p" x="288"/><path d="M0-88h310v15H0zm0 45h310v15H0z"/></g>
+<g id="flower"><path d="M0 0v40" stroke="#488532" stroke-width="6"/><path d="M0 32Q-24 37-23 14Q-6 14 0 32" fill="#418963"/><path fill="ivory" d="M0-6c-21-24-32 9-10 9-25 7 1 31 10 9 10 22 34-2 10-9 24 0 11-33-10-9"/><circle r="7" cy="4" fill="#ffb329"/></g>
+</defs>
+<circle cx="1084" cy="196" r="107" fill="#fffac1" stroke="#fff7b3" stroke-opacity=".3" stroke-width="32"/>
+<use href="#cloud" x="190" y="183"/><use href="#cloud" x="1200" y="263"/><use href="#cloud" x="540" y="65"/>
+<path d="M0 452Q300 309 725 510T1440 420V850H0" fill="#90c383"/>
+<path d="M0 521Q320 360 661 538Q1190 310 1440 493V850H0" fill="#b6d965"/>
+<use href="#elm" x="130" y="563"/><use href="#elm" x="1253" y="566"/>
+<path d="M165 570V431l39-67 77-46 82 58 37 60v134" fill="#d65c40"/><path d="M153 438l47-78 81-49 87 55 44 73" stroke="#354f4a" stroke-width="18" fill="none"/>
+<path d="M222 565V447h120v118M222 447l120 118m0-118L222 565" fill="#aa4536" stroke="#fff5d5" stroke-width="10"/><rect x="259" y="363" width="43" height="43" fill="#345453" stroke="#fff5d5" stroke-width="8"/>
+<use href="#elm" x="1100" y="522"/>
+<path d="M0 579Q431 486 720 614Q1260 452 1440 510V850H0" fill="#8cc34f"/>
+<use href="#fence" transform="translate(0 690) rotate(-6)"/><use href="#fence" transform="translate(1440 688) scale(-1 1) rotate(-6)"/>
+<path d="M0 642Q330 587 785 732Q1220 605 1440 626V850H0" fill="#639e42"/>
+<path d="M0 791Q217 651 604 759T1440 702V850H0" fill="#4e8c47"/>
+<use href="#flower" x="170" y="703"/><use href="#flower" x="222" y="735"/><use href="#flower" x="1180" y="712"/><use href="#flower" x="1250" y="744"/>
+</svg>
+<main>
+<div id="badge"><svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><path d="M26 15Q9 18 9 3Q24 1 26 15M26 15Q43 16 44 2Q28 2 26 15" fill="#478637"/><rect x="16" y="16" width="20" height="26" rx="10" fill="none" stroke="#184638" stroke-width="5"/><rect x="9" y="26" width="34" height="24" rx="7" fill="#184638"/><circle cx="26" cy="36" r="4" fill="#ffe397"/><path stroke="#ffe397" stroke-width="4" d="M26 36v8"/></svg></div>
+<small>Private garden</small>
+<h1>Garden of Jon</h1>
+<input id="key" type="password" placeholder="Garden password" aria-label="Garden password" autocomplete="off" spellcheck="false" autocapitalize="none">
+<button id="unlock">Open the gate &nbsp; →</button>
+<p id="status" role="status"></p>
+</main>
+</div>
+<script type="module">
+const field=document.querySelector('#key'), button=document.querySelector('#unlock'), status=document.querySelector('#status');
+field.onkeydown=e=>{if(e.key==='Enter')button.click()};
+button.onclick=async()=>{
+  if(!field.value){status.textContent='Enter the garden password.';return}
+  if(!crypto.subtle){status.textContent='Open the garden using HTTPS.';return}
+  button.disabled=true;
+  status.textContent='Opening the gate…';
+  let error='Could not load the garden. Try again.';
+  let url;
+  try{
+    const raw=new TextEncoder().encode(field.value);
+    field.value='';
+    const material=await crypto.subtle.importKey('raw',raw,'PBKDF2',false,['deriveKey']);
+    raw.fill(0);
+    const response=await fetch('garden.bin?v=1');
+    if(!response.ok)throw Error();
+    const bytes=new Uint8Array(await response.arrayBuffer());
+    const key=await crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:bytes.slice(0,16),iterations:600000},material,{name:'AES-GCM',length:256},false,['decrypt']);
+    error='That password didn’t work. Try again.';
+    const data=await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes.slice(16,28)},key,bytes.subarray(28));
+    error='Garden could not start. Reload and try again.';
+    const game=JSON.parse(new TextDecoder().decode(data));
+    url=URL.createObjectURL(new Blob([game.js],{type:'text/javascript'}));
+    const {default:start}=await import(url);
+    const css=document.createElement('style');
+    css.textContent=game.css;
+    document.head.append(css);
+    document.body.innerHTML=game.html;
+    await start(game.images);
+  }catch(e){
+    if(status.isConnected){status.textContent=error;field.focus()}
+    else {document.body.textContent=error;console.error(e)}
+  }finally{button.disabled=false;if(url)URL.revokeObjectURL(url)}
+};
+</script>
+</html>
