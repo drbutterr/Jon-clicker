@@ -60,37 +60,51 @@ button:hover{background:#347f50}
 <script type="module">
 const field=document.querySelector('#key'), button=document.querySelector('#unlock'), status=document.querySelector('#status');
 field.onkeydown=e=>{if(e.key==='Enter')button.click()};
-button.onclick=async()=>{
-  if(!field.value){status.textContent='Enter the garden password.';return}
+button.onclick=async()=>openGarden(null);
+async function openGarden(resume){
+  if(!resume&&!field.value){status.textContent='Enter the garden password.';return}
   if(!crypto.subtle){status.textContent='Open the garden using HTTPS.';return}
   button.disabled=true;
   status.textContent='Opening the gate…';
   let error='Could not load the garden. Try again.';
   let url;
   try{
+    let game=resume;
+    if(!game){
     const raw=new TextEncoder().encode(field.value);
     field.value='';
     const material=await crypto.subtle.importKey('raw',raw,'PBKDF2',false,['deriveKey']);
     raw.fill(0);
-    const response=await fetch('garden.bin?v=crew1821');
+    const response=await fetch('garden.bin?v=garage190');
     if(!response.ok)throw Error();
     const bytes=new Uint8Array(await response.arrayBuffer());
     const key=await crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:bytes.slice(0,16),iterations:600000},material,{name:'AES-GCM',length:256},false,['decrypt']);
     error='That password didn’t work. Try again.';
     const data=await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes.slice(16,28)},key,bytes.subarray(28));
     error='Garden could not start. Reload and try again.';
-    const game=JSON.parse(new TextDecoder().decode(data));
+    game=JSON.parse(new TextDecoder().decode(data));
+    }
     url=URL.createObjectURL(new Blob([game.js],{type:'text/javascript'}));
     const {default:start}=await import(url);
     const css=document.createElement('style');
     css.textContent=game.css;
     document.head.append(css);
     document.body.innerHTML=game.html;
-    await start(game.images,Uint8Array.from(atob(game.mesh),c=>c.charCodeAt(0)).buffer);
+    // One navigation within this unlocked iframe. Nothing persists across closing or locking it.
+    const reenter=()=>{
+      if(window.frameElement)window.frameElement.nextGarden={data:JSON.stringify(game),until:Date.now()+15000};
+      location.reload();
+    };
+    await start(game.images,Uint8Array.from(atob(game.mesh),c=>c.charCodeAt(0)).buffer,reenter);
   }catch(e){
     if(status.isConnected){status.textContent=error;field.focus()}
     else {document.body.textContent=error;console.error(e)}
   }finally{button.disabled=false;if(url)URL.revokeObjectURL(url)}
 };
+const next=window.frameElement?.nextGarden;
+if(next){
+  delete window.frameElement.nextGarden;
+  if(Date.now()<next.until)openGarden(JSON.parse(next.data));
+}
 </script>
 </html>
