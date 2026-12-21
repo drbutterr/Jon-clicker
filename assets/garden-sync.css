@@ -1,0 +1,9 @@
+#garden-login{margin:auto;width:min(400px,92vw);background:#191c23;color:#fafafa;border:1px solid #ffffff26;border-radius:22px;padding:26px;box-shadow:0 20px 80px #0007}
+#garden-login::backdrop{background:#080b12bd}
+#garden-login form{float:right}
+#garden-login h2{margin:10px 0;font-size:26px}
+#garden-login p{line-height:1.55;color:#d0d4de;margin:14px 0 22px}
+#garden-login [hidden],#garden-account[hidden]{display:none}
+#garden-account{flex:none;white-space:nowrap;padding:10px 14px}
+.topbar:has(#garden-account:not([hidden])) .search{min-width:0;flex-shrink:1}
+@media(max-width:540px){#garden-account{padding:8px;font-size:12px}.topbar:has(#garden-account:not([hidden])) .search input{min-width:0;width:100%}}
