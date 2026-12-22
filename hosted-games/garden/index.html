@@ -75,7 +75,7 @@ async function openGarden(resume){
     field.value='';
     const material=await crypto.subtle.importKey('raw',raw,'PBKDF2',false,['deriveKey']);
     raw.fill(0);
-    const response=await fetch('garden.bin?v=steady204');
+    const response=await fetch('garden.bin?v=classic205');
     if(!response.ok)throw Error();
     const bytes=new Uint8Array(await response.arrayBuffer());
     const key=await crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:bytes.slice(0,16),iterations:600000},material,{name:'AES-GCM',length:256},false,['decrypt']);
